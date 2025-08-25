@@ -1,0 +1,283 @@
+{
+  "_lease_deal_id": 202385011,
+  "_collected_at": "2025-08-22T15:18:38.937226",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39047,
+        "CompanyKey": "62e2tcs",
+        "Name": "The Irvine Company",
+        "DisplayAddress": {
+          "Lines": [
+            "550 Newport Center Dr",
+            "Newport Beach, CA 92660-7010"
+          ],
+          "Location": {
+            "Latitude": 33.616647,
+            "Longitude": -117.871747
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "550",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "A-B",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "550 Newport Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 720-2122",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompany.com/",
+          "HostName": "www.irvinecompany.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 600,
+          "Height": 60,
+          "AttachmentMasterId": 428789307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zDfWJ7fy-Gt5U7yddhDdSvJwXeXGcbgXckpbZBKn15Y/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 1396197,
+        "CompanyKey": "w8znl4l",
+        "Name": "Alliant",
+        "DisplayAddress": {
+          "Lines": [
+            "18100 Von Karman Ave, Suite 10th Floor",
+            "Irvine, CA 92612-0169"
+          ],
+          "Location": {
+            "Latitude": 33.677808,
+            "Longitude": -117.850647
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18100",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": "1",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18100 Von Karman Ave",
+          "Suite": "10th Floor"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 756-0271",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 756-2713",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://alliant.com/",
+          "HostName": "alliant.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 1396197,
+              "CompanyKey": "w8znl4l",
+              "Name": "Alliant",
+              "DisplayAddress": {
+                "Lines": [
+                  "18100 Von Karman Ave, Suite 10th Floor",
+                  "Irvine, CA 92612-0169"
+                ],
+                "Location": {
+                  "Latitude": 33.677808,
+                  "Longitude": -117.850647
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18100",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": "1",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18100 Von Karman Ave",
+                "Suite": "10th Floor"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 756-0271",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 756-2713",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://alliant.com/",
+                "HostName": "alliant.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 500,
+                "Height": 109,
+                "AttachmentMasterId": 418606307,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/k8_r9-OjIe64vA7E7-EG8SKhxkCWYY3r99geYj796B4/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 467,
+              "NAICId": 979,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 94858091,
+            "PersonKey": "rcnl032",
+            "Name": "Ilene Anders",
+            "Title": "Chief Financial Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 660-8186",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 756-2713",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "ianders@alliant.com",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 200,
+              "Height": 200,
+              "AttachmentMasterId": 579055322,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/vVn1sAKirY00bTrb29KkqsIqe-g-M6nhAOLKHJ5wB3o/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 500,
+          "Height": 109,
+          "AttachmentMasterId": 418606307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/k8_r9-OjIe64vA7E7-EG8SKhxkCWYY3r99geYj796B4/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 467,
+        "NAICId": 979,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

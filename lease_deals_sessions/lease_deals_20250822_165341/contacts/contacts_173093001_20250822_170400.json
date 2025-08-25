@@ -1,0 +1,569 @@
+{
+  "_lease_deal_id": 173093001,
+  "_collected_at": "2025-08-22T17:04:00.901742",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 575495,
+        "CompanyKey": "82gnlr1",
+        "Name": "Sayago & Pardon, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17666 Fitch",
+            "Irvine, CA 92614-6022"
+          ],
+          "Location": {
+            "Latitude": 33.69475,
+            "Longitude": -117.858556
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17666",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Fitch",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17666 Fitch",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 426-4500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 563,
+        "NAICId": 1136,
+        "IndustryTypeId": 9,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 95908261,
+        "CompanyKey": "b7xbdt9",
+        "Name": "Far West Commercial",
+        "DisplayAddress": {
+          "Lines": [
+            "18012 Cowan, Suite 200",
+            "Irvine, CA 92614-6800"
+          ],
+          "Location": {
+            "Latitude": 33.691087,
+            "Longitude": -117.864844
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18012",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Cowan",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18012 Cowan",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 677-9704",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.farwestcommercial.com/",
+          "HostName": "www.farwestcommercial.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 95908261,
+              "CompanyKey": "b7xbdt9",
+              "Name": "Far West Commercial",
+              "DisplayAddress": {
+                "Lines": [
+                  "18012 Cowan, Suite 200",
+                  "Irvine, CA 92614-6800"
+                ],
+                "Location": {
+                  "Latitude": 33.691087,
+                  "Longitude": -117.864844
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18012",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Cowan",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18012 Cowan",
+                "Suite": "200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 677-9704",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.farwestcommercial.com/",
+                "HostName": "www.farwestcommercial.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 829,
+                "Height": 1024,
+                "AttachmentMasterId": 318959944,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dw1vB4eYlsVqXYnLyflLhjVXqi8_ULRLSuUMa_8ulfo/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 42139511,
+            "PersonKey": "pc6bn9t",
+            "Name": "Ethan Alvidrez",
+            "Title": "Commercial Real Estate Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 677-9704",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 677-9704",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "ethan@farwestcommercial.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 900,
+              "Height": 600,
+              "AttachmentMasterId": 316700444,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/7oaSjkd5S1CSW6pCYKnqyxi3gnTf3OOqphoZsk1jCRg/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 829,
+          "Height": 1024,
+          "AttachmentMasterId": 318959944,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dw1vB4eYlsVqXYnLyflLhjVXqi8_ULRLSuUMa_8ulfo/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 174774851,
+        "CompanyKey": "ytkmkls",
+        "Name": "TruAbutment Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17666 Fitch",
+            "Irvine, CA 92614-6022"
+          ],
+          "Location": {
+            "Latitude": 33.69475,
+            "Longitude": -117.858556
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17666",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Fitch",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17666 Fitch",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 956-1488",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://truabutment.com/",
+          "HostName": "truabutment.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 174774851,
+              "CompanyKey": "ytkmkls",
+              "Name": "TruAbutment Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17666 Fitch",
+                  "Irvine, CA 92614-6022"
+                ],
+                "Location": {
+                  "Latitude": 33.69475,
+                  "Longitude": -117.858556
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17666",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Fitch",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17666 Fitch",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 956-1488",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://truabutment.com/",
+                "HostName": "truabutment.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 311,
+                "Height": 162,
+                "AttachmentMasterId": 543571523,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/y_j5d48OVAPhqidqw-IxMuqqybukKI9OubQvG7XLaas/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 828,
+              "NAICId": 420,
+              "IndustryTypeId": 5,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 205008661,
+            "PersonKey": "by7fve9",
+            "Name": "John Kim",
+            "Title": "Chief Executive Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 956-1488",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 311,
+          "Height": 162,
+          "AttachmentMasterId": 543571523,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/y_j5d48OVAPhqidqw-IxMuqqybukKI9OubQvG7XLaas/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 828,
+        "NAICId": 420,
+        "IndustryTypeId": 5,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 113964831,
+        "CompanyKey": "dkmwl1h",
+        "Name": "TruAbutment",
+        "DisplayAddress": {
+          "Lines": [
+            "17742 Cowan",
+            "Irvine, CA 92614-6012"
+          ],
+          "Location": {
+            "Latitude": 33.6955332,
+            "Longitude": -117.8605808
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17742",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Cowan",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17742 Cowan",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 956-1488",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://truabutment.com",
+          "HostName": "truabutment.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 113964831,
+              "CompanyKey": "dkmwl1h",
+              "Name": "TruAbutment",
+              "DisplayAddress": {
+                "Lines": [
+                  "17742 Cowan",
+                  "Irvine, CA 92614-6012"
+                ],
+                "Location": {
+                  "Latitude": 33.6955332,
+                  "Longitude": -117.8605808
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17742",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Cowan",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17742 Cowan",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 956-1488",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://truabutment.com",
+                "HostName": "truabutment.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 104,
+                "Height": 60,
+                "AttachmentMasterId": 193862589,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/56R2P1Ha_evCGEuKM4rvKw3x3R96Pxi8DcQ2hQddp9c/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 325,
+              "NAICId": 810,
+              "IndustryTypeId": 5,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 72003011,
+            "PersonKey": "dxb8gyj",
+            "Name": "Sang Yoo",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 956-1488",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "info@truabutment.com ",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 104,
+          "Height": 60,
+          "AttachmentMasterId": 193862589,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/56R2P1Ha_evCGEuKM4rvKw3x3R96Pxi8DcQ2hQddp9c/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 325,
+        "NAICId": 810,
+        "IndustryTypeId": 5,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

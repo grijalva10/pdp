@@ -1,0 +1,442 @@
+{
+  "_lease_deal_id": 254077711,
+  "_collected_at": "2025-08-22T17:03:04.995175",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 145531621,
+        "CompanyKey": "zjqwtbw",
+        "Name": "A-Won Company",
+        "DisplayAddress": {
+          "Lines": [
+            "2152 DuPont Dr, Suite 200",
+            "Irvine, CA 92612-1325"
+          ],
+          "Location": {
+            "Latitude": 33.675839,
+            "Longitude": -117.858517
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2152",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "DuPont",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2152 DuPont Dr",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 851-1555",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 469,
+        "NAICId": 987,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 43780,
+        "CompanyKey": "r4trqb3",
+        "Name": "PRES Companies",
+        "DisplayAddress": {
+          "Lines": [
+            "4350 Von Karman Ave, Suite 200",
+            "Newport Beach, CA 92660-2043"
+          ],
+          "Location": {
+            "Latitude": 33.664796,
+            "Longitude": -117.860876
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4350",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4350 Von Karman Ave",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 261-7737",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 442-1925",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://prescompanies.com/",
+          "HostName": "prescompanies.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 43780,
+              "CompanyKey": "r4trqb3",
+              "Name": "PRES Companies",
+              "DisplayAddress": {
+                "Lines": [
+                  "4350 Von Karman Ave, Suite 200",
+                  "Newport Beach, CA 92660-2043"
+                ],
+                "Location": {
+                  "Latitude": 33.664796,
+                  "Longitude": -117.860876
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4350",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4350 Von Karman Ave",
+                "Suite": "200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 261-7737",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 442-1925",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://prescompanies.com/",
+                "HostName": "prescompanies.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 417,
+                "Height": 417,
+                "AttachmentMasterId": 943594,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jTPQFizArTShr4LZ2y7p58_HnAGL9pkCDJqR01kJiUQ/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1740596,
+            "PersonKey": "w0n37cj",
+            "Name": "Holly Forsythe",
+            "Title": "Executive Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 283-0036",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 283-0036",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 442-1925",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "hforsythe@prescompanies.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 430,
+              "Height": 640,
+              "AttachmentMasterId": 381703102,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/ACPbWKXnHiwDUsmhC-21rjhZPoXcVfOqj7ZENKnkLKo/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 417,
+          "Height": 417,
+          "AttachmentMasterId": 943594,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jTPQFizArTShr4LZ2y7p58_HnAGL9pkCDJqR01kJiUQ/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 296074901,
+        "CompanyKey": "q0hplvx",
+        "Name": "TrueDoor Property Management",
+        "DisplayAddress": {
+          "Lines": [
+            "2152 DuPont Dr, Suite 178",
+            "Irvine, CA 92612-1325"
+          ],
+          "Location": {
+            "Latitude": 33.675839,
+            "Longitude": -117.858517
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2152",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "DuPont",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2152 DuPont Dr",
+          "Suite": "178"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 874-9219",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.truedoorpm.com/",
+          "HostName": "www.truedoorpm.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 296074901,
+              "CompanyKey": "q0hplvx",
+              "Name": "TrueDoor Property Management",
+              "DisplayAddress": {
+                "Lines": [
+                  "2152 DuPont Dr, Suite 178",
+                  "Irvine, CA 92612-1325"
+                ],
+                "Location": {
+                  "Latitude": 33.675839,
+                  "Longitude": -117.858517
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2152",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "DuPont",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2152 DuPont Dr",
+                "Suite": "178"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 874-9219",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.truedoorpm.com/",
+                "HostName": "www.truedoorpm.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 570,
+                "Height": 166,
+                "AttachmentMasterId": 572148928,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/w7bENSe4-ZrK8OYgR6GXkuJZIx_hG5MKBe7CPoBA1lg/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 984,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 238057221,
+            "PersonKey": "t8w4m68",
+            "Name": "Alisha Gutierrez",
+            "Title": "Chief Executive Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 874-9219",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 273,
+              "Height": 273,
+              "AttachmentMasterId": 572149620,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/T04TZqtRuMYV0vjYpExeCaNAd5O9cWvmaILresIY5jI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 570,
+          "Height": 166,
+          "AttachmentMasterId": 572148928,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/w7bENSe4-ZrK8OYgR6GXkuJZIx_hG5MKBe7CPoBA1lg/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 984,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

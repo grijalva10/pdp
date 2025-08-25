@@ -1,0 +1,455 @@
+{
+  "_lease_deal_id": 206264121,
+  "_collected_at": "2025-08-22T17:00:43.405022",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 1823121,
+        "CompanyKey": "nl6ntsq",
+        "Name": "Ring Financial, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "1880 Century Park E, Suite 716",
+            "Los Angeles, CA 90067-1600"
+          ],
+          "Location": {
+            "Latitude": 34.0620034,
+            "Longitude": -118.4140717
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1880",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Century",
+          "StreetType": "Park",
+          "StreetSuffix": "E",
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90067",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1880 Century Park E",
+          "Suite": "716"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(310) 458-0458",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(310) 458-9241",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 145,
+          "Height": 25,
+          "AttachmentMasterId": 128712047,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LGvtCTPlwVTpGKUlOQILsA6e4I9jHXx0D4mjdPwMavI/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 574,
+        "NAICId": 1149,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 45665,
+        "CompanyKey": "s3tqgt6",
+        "Name": "Flinn West",
+        "DisplayAddress": {
+          "Lines": [
+            "129 Cabrillo St, Suite 202",
+            "Costa Mesa, CA 92627"
+          ],
+          "Location": {
+            "Latitude": 33.637779,
+            "Longitude": -117.9199664
+          },
+          "City": "Costa Mesa",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "129",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Cabrillo",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92627",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "129 Cabrillo St",
+          "Suite": "202"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 722-1131",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 722-9244",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.flinnwest.com/",
+          "HostName": "www.flinnwest.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 45665,
+              "CompanyKey": "s3tqgt6",
+              "Name": "Flinn West",
+              "DisplayAddress": {
+                "Lines": [
+                  "129 Cabrillo St, Suite 202",
+                  "Costa Mesa, CA 92627"
+                ],
+                "Location": {
+                  "Latitude": 33.637779,
+                  "Longitude": -117.9199664
+                },
+                "City": "Costa Mesa",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "129",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Cabrillo",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92627",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "129 Cabrillo St",
+                "Suite": "202"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 722-1131",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 722-9244",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.flinnwest.com/",
+                "HostName": "www.flinnwest.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 249,
+                "Height": 129,
+                "AttachmentMasterId": 290839774,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/D-RnBsYGp9Z88yD889HbaZNtUT1muuKJOEqjaLAAA78/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2062265,
+            "PersonKey": "kwqzsl9",
+            "Name": "Jill Welton",
+            "Title": "Director Leasing/Property Management",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 722-1131",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 463-3679",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 722-9244",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "jwelton@flinnwest.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 249,
+          "Height": 129,
+          "AttachmentMasterId": 290839774,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/D-RnBsYGp9Z88yD889HbaZNtUT1muuKJOEqjaLAAA78/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 28194309,
+        "CompanyKey": "01yj5d2",
+        "Name": "Integrity Legal Corp",
+        "DisplayAddress": {
+          "Lines": [
+            "17900 Sky Park Cir, Suite 106",
+            "Irvine, CA 92614-6436"
+          ],
+          "Location": {
+            "Latitude": 33.690357,
+            "Longitude": -117.858716
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17900",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17900 Sky Park Cir",
+          "Suite": "106"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 296-1243",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 296-1242",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.integritylegalcorp.com",
+          "HostName": "www.integritylegalcorp.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 28194309,
+              "CompanyKey": "01yj5d2",
+              "Name": "Integrity Legal Corp",
+              "DisplayAddress": {
+                "Lines": [
+                  "17900 Sky Park Cir, Suite 106",
+                  "Irvine, CA 92614-6436"
+                ],
+                "Location": {
+                  "Latitude": 33.690357,
+                  "Longitude": -117.858716
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17900",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17900 Sky Park Cir",
+                "Suite": "106"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 296-1243",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 296-1242",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.integritylegalcorp.com",
+                "HostName": "www.integritylegalcorp.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 396,
+                "Height": 152,
+                "AttachmentMasterId": 80511148,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/OA7LHIStiExmukm2HeHOq75GiCcHo96PjPsC6Du6oBY/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 964,
+              "NAICId": 283,
+              "IndustryTypeId": 18,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 36641321,
+            "PersonKey": "jfs4yq5",
+            "Name": "Ed Brody",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 296-1243",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "ed@integritylegalcorp.com",
+            "SortOrder": 0,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 396,
+          "Height": 152,
+          "AttachmentMasterId": 80511148,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/OA7LHIStiExmukm2HeHOq75GiCcHo96PjPsC6Du6oBY/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 964,
+        "NAICId": 283,
+        "IndustryTypeId": 18,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "Location": null,
+  "MarketingAddress": {
+    "BuildingNumber": null,
+    "BuildingName": null,
+    "BuildingPark": null,
+    "Building": null,
+    "CityName": "Irvine",
+    "DeliveryAddress": "19800 MacArthur Blvd",
+    "Subaddress": null,
+    "CrossStreetDescription": null,
+    "OneLine": "19800 MacArthur Blvd, Irvine, CA 92612",
+    "AllLines": [
+      "19800 MacArthur Blvd",
+      "Irvine, CA 92612"
+    ],
+    "Locality": "Irvine, CA",
+    "PostalCode": "92612",
+    "LocalityAndPostalCode": "Irvine, CA 92612",
+    "LocalityAndFullPostalCode": "Irvine, CA 92612",
+    "PostalCodeAndLocality": "92612, Irvine, CA",
+    "CountryCode": "US",
+    "CountryName": "United States",
+    "Subdivision": null,
+    "SubdivisionCode": "CA",
+    "SubdivisionDescription": "California",
+    "RegionName": null,
+    "CountyName": "Orange",
+    "CityId": 25931,
+    "StateId": 5,
+    "StreetDirectionId": null,
+    "StreetName": "MacArthur",
+    "StreetNumber": "19800",
+    "StreetNumberEndRange": null,
+    "StreetSuffixId": null,
+    "StreetTypeId": 6
+  },
+  "PropertyId": 279790,
+  "Suite": "900",
+  "IsVerified": false,
+  "IsConfidential": null,
+  "LeaseDealSourceTypeId": 7,
+  "DateAvailable": null,
+  "ExpirationDate": {
+    "Year": "2026",
+    "Month": "Dec 2026",
+    "Full": "Dec 1, 2026",
+    "Raw": "2026-12-01"
+  },
+  "IsMonthToMonth": "No",
+  "MoveInDate": {
+    "Year": "2025",
+    "Month": "May 2025",
+    "Full": "May 22, 2025",
+    "Raw": "2025-05-22"
+  },
+  "SignDate": {
+    "Year": "2025",
+    "Month": "Apr 2025",
+    "Full": "Apr 22, 2025",
+    "Raw": "2025-04-22"
+  },
+  "StartDate": {
+    "Year": "2025",
+    "Month": "May 2025",
+    "Full": "May 22, 2025",
+    "Raw": "2025-05-22"
+  },
+  "Term": {
+    "Display": null,
+    "Value": "",
+    "Code": null,
+    "Raw": 0
+  },
+  "TimeOnMarket": {
+    "Display": "9 Mos",
+    "Value": "9",
+    "Code": "mo",
+    "Raw": 9
+  },
+  "TimeVacant": null,
+  "CreatedDate": {
+    "Year": "2025",
+    "Month": "Apr 22, 2025",
+    "Full": "Apr 22, 2025",
+    "Raw": "2025-04-22"
+  },
+  "LastUpdated": "Apr 22, 2025",
+  "LastUpdatedRaw": {
+    "Year": "2025",
+    "Month": "April 2025",
+    "Full": null,
+    "Raw": "2025-04-22"
+  },
+  "LastUpdatedByName": "CoStar Staff",
+  "AskingRent": {
+    "Display": "$2.00",
+    "AlternateDisplay": null,
+    "Minimum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$24.00",
+          "Raw": 24,
+          "Value": "24.00",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    },
+    "Maximum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$24.00",
+          "Raw": 24,
+          "Value": "24.00",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    }
+  },
+  "AskingRentPerYear": null,
+  "BestAvailableRent": {
+    "DisplayValue": "$2.00",
+    "Rate": null,
+    "Services": null
+  },
+  "BestAvailableRentType": "Asking",
+  "BestAvailableRentTypeId": 1,
+  "RentPlus": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "GrossRent": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "BusinessRates": {
+    "Display": null,
+    "Raw": 0,
+    "Value": null,
+    "Code": null,
+    "Symbol": null
+  },
+  "BusinessRatesAreaCode": null,
+  "BusinessRatesPerYear": null,
+  "EffectiveRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "EffectiveRentPerYear": null,
+  "FirstYearCashFlow": null,
+  "RentDiscount": null,
+  "StartingRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "StartingRentPerYear": null,
+  "HasServiceCharge": null,
+  "ServiceRate": {
+    "DisplayValue": null,
+    "Amount": {
+      "Display": null,
+      "Raw": 0,
+      "Value": null,
+      "Code": null,
+      "Symbol": null
+    },
+    "AreaCode": null
+  },
+  "ServiceRatePerYear": null,
+  "TotalCashFlow": null,
+  "ZoneARent": null,
+  "LandAreaSmallUnits": null,
+  "LandAreaLargeUnits": {
+    "AlternateDisplay": "0.17",
+    "Display": "0.17 AC",
+    "Value": "0.17",
+    "Code": "[acr_us]",
+    "Raw": 0.169398531125601
+  },
+  "LeasedArea": {
+    "AlternateDisplay": "7,379",
+    "Display": "7,379 SF",
+    "Value": "7,379",
+    "Code": "[sft_i]",
+    "Raw": 7379
+  },
+  "UseableArea": null,
+  "MainSalesArea": null,
+  "OtherSalesArea": null,
+  "AncillarySalesArea": null,
+  "CeilingHeight": null,
+  "OfficeInUnit": null,
+  "UnitDriveIns": null,
+  "HasUnitDriveIns": null,
+  "NumberofUnitDriveIns": null,
+  "UnitDocks": null,
+  "HasUnitDocks": null,
+  "ExternalUnitDocks": null,
+  "InternalUnitDocks": null,
+  "Condition": "Excellent",
+  "BuildOutConditionId": 4,
+  "LeedInteriors": null,
+  "LeedTypeId": null,
+  "DealType": "New Lease",
+  "LeaseDealTypeId": 1,
+  "LeaseStatus": "Executed",
+  "LeaseDealStatusId": 1,
+  "LeaseType": "Sublease",
+  "LeaseTypeId": 2,
+  "ServiceType": {
+    "DisplayValue": null,
+    "DisplayShortValue": null
+  },
+  "ServiceTypeId": 0,
+  "SpaceType": "Sublet",
+  "SpaceTypeId": 3,
+  "SpaceUse": "Office",
+  "SpaceUseId": 1,
+  "UseClass": null,
+  "UseClassId": null,
+  "OwnerContactName": null,
+  "LandlordRepresentative": "The Irvine Company",
+  "TenantName": null,
+  "TenantIndustry": null,
+  "TenantIndustryType": 0,
+  "TenantSIC": null,
+  "TenantSICId": null,
+  "TenantNAICS": null,
+  "TenantNAICSCode": null,
+  "TenantNAICSId": null,
+  "ResearcherCompanyContact": null,
+  "OwnerCompanyContact": null,
+  "BuildOut": "Standard Office",
+  "BuildOutId": 1,
+  "BuildOutStatus": "Full Build-Out",
+  "BuildOutStatusId": 4,
+  "Layout": null,
+  "SpaceLayoutId": null,
+  "EpcRating": null,
+  "EpcRatingId": null,
+  "CanEdit": false,
+  "CanDelete": false,
+  "IndustryTypeId": null,
+  "ExternalNote": null,
+  "InternalNote": null,
+  "Features": {
+    "Summary": "Conference Rooms, Kitchen",
+    "Items": [
+      {
+        "Id": 170,
+        "Name": null
+      },
+      {
+        "Id": 347,
+        "Name": null
+      }
+    ]
+  },
+  "LandlordConcessions": {
+    "Summary": null,
+    "Items": []
+  },
+  "Floors": {
+    "Summary": "9th",
+    "SpacePositionSummary": null,
+    "Items": [
+      {
+        "Floor": "9th",
+        "FloorNameId": 33,
+        "FullFloor": null,
+        "FloorSortOrder": 90000,
+        "FloorCoverage": null,
+        "SpacePosition": null,
+        "SpacePositionIds": null
+      }
+    ]
+  },
+  "FreeRents": {
+    "FreeRentMethodType": 0,
+    "MonthsFree": null,
+    "Summary": null,
+    "Items": []
+  },
+  "Reviews": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseBreaks": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseTermOptions": {
+    "Items": []
+  },
+  "PropertyOperatingExpenses": {
+    "Summary": null,
+    "SummaryRaw": null,
+    "OperatingExpense": null,
+    "OperatingExpenseRaw": null,
+    "Taxes": null,
+    "TaxesRaw": null,
+    "Items": [
+      {
+        "ExpenseYear": {
+          "Display": "2021",
+          "Value": "2021",
+          "Code": null,
+          "Raw": 2021
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$71,597.54",
+          "Raw": 71597.5383,
+          "Value": "71,597.54",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$2.33/SF",
+          "Raw": {
+            "amount": 2.33316168834167
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2020",
+          "Value": "2020",
+          "Code": null,
+          "Raw": 2020
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$71,781.34",
+          "Raw": 71781.3366,
+          "Value": "71,781.34",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$2.34/SF",
+          "Raw": {
+            "amount": 2.3391511561659
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2019",
+          "Value": "2019",
+          "Code": null,
+          "Raw": 2019
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$70,268.67",
+          "Raw": 70268.6683,
+          "Value": "70,268.67",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$2.29/SF",
+          "Raw": {
+            "amount": 2.28985756579215
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2018",
+          "Value": "2018",
+          "Code": null,
+          "Raw": 2018
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$48,614.74",
+          "Raw": 48614.7383,
+          "Value": "48,614.74",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.58/SF",
+          "Raw": {
+            "amount": 1.58421710555258
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2017",
+          "Value": "2017",
+          "Code": null,
+          "Raw": 2017
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$48,229.65",
+          "Raw": 48229.65,
+          "Value": "48,229.65",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.57/SF",
+          "Raw": {
+            "amount": 1.57166816477163
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2016",
+          "Value": "2016",
+          "Code": null,
+          "Raw": 2016
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$47,244.73",
+          "Raw": 47244.73,
+          "Value": "47,244.73",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.54/SF",
+          "Raw": {
+            "amount": 1.53957240191938
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2015",
+          "Value": "2015",
+          "Code": null,
+          "Raw": 2015
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$46,668.78",
+          "Raw": 46668.7816,
+          "Value": "46,668.78",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.52/SF",
+          "Raw": {
+            "amount": 1.52080386918421
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2014",
+          "Value": "2014",
+          "Code": null,
+          "Raw": 2014
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$31,822.35",
+          "Raw": 31822.3483,
+          "Value": "31,822.35",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.04/SF",
+          "Raw": {
+            "amount": 1.03700051216181
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2013",
+          "Value": "2013",
+          "Code": null,
+          "Raw": 2013
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$29,201.63",
+          "Raw": 29201.63,
+          "Value": "29,201.63",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$0.95/SF",
+          "Raw": {
+            "amount": 0.951598699771618
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2012",
+          "Value": "2012",
+          "Code": null,
+          "Raw": 2012
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$28,705.70",
+          "Raw": 28705.705,
+          "Value": "28,705.70",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$0.94/SF",
+          "Raw": {
+            "amount": 0.935437903775496
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2011",
+          "Value": "2011",
+          "Code": null,
+          "Raw": 2011
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$27,971.80",
+          "Raw": 27971.7966,
+          "Value": "27,971.80",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$0.91/SF",
+          "Raw": {
+            "amount": 0.911521900484191
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2010",
+          "Value": "2010",
+          "Code": null,
+          "Raw": 2010
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$27,766.46",
+          "Raw": 27766.4633,
+          "Value": "27,766.46",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$0.90/SF",
+          "Raw": {
+            "amount": 0.904830667792735
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2009",
+          "Value": "2009",
+          "Code": null,
+          "Raw": 2009
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$37,408.46",
+          "Raw": 37408.455,
+          "Value": "37,408.46",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "368,243 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 368243
+        },
+        "AnnualizedRate": {
+          "Display": "$1.22/SF",
+          "Raw": {
+            "amount": 1.21903596266596
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      }
+    ]
+  },
+  "LeaseDealOperatingExpenses": {
+    "TotalOperatingExpenses": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "HasVariableRateOperatingExpenses": false,
+    "Items": []
+  },
+  "RentEscalations": {
+    "EscalationTypes": null,
+    "Summary": null,
+    "Items": []
+  },
+  "TenantImprovements": {
+    "Allowance": null,
+    "AllowanceRate": null,
+    "Items": []
+  },
+  "SourceGroupTypes": {
+    "Items": [
+      {
+        "SortOrder": 1,
+        "SourceGroup": "Third Party",
+        "SourceGroupType": 4,
+        "SourceType": "Third Party - Landlord Rep",
+        "SourceTypeId": 7
+      }
+    ]
+  },
+  "TenantReps": {
+    "Items": [
+      {
+        "CompanyId": 28193325,
+        "CompanyKey": "g9c871x",
+        "Name": "Lincoln Property Company",
+        "RoleId": 0,
+        "Address": {
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "BuildingPark": null,
+          "Building": null,
+          "CityName": "Newport Beach",
+          "DeliveryAddress": "4041 MacArthur Blvd, Suite 150",
+          "Subaddress": null,
+          "CrossStreetDescription": null,
+          "OneLine": "4041 MacArthur Blvd, Newport Beach, CA 92660",
+          "AllLines": [
+            "4041 MacArthur Blvd",
+            "Newport Beach, CA 92660"
+          ],
+          "Locality": "Newport Beach, CA",
+          "PostalCode": "92660",
+          "LocalityAndPostalCode": "Newport Beach, CA 92660",
+          "LocalityAndFullPostalCode": "Newport Beach, CA 92660-2512",
+          "PostalCodeAndLocality": "92660, Newport Beach, CA",
+          "CountryCode": "US",
+          "CountryName": "United States",
+          "Subdivision": null,
+          "SubdivisionCode": "CA",
+          "SubdivisionDescription": "California",
+          "RegionName": null,
+          "CountyName": "Orange",
+          "CityId": 29208,
+          "StateId": 5,
+          "StreetDirectionId": null,
+          "StreetName": "MacArthur",
+          "StreetNumber": "4041",
+          "StreetNumberEndRange": null,
+          "StreetSuffixId": null,
+          "StreetTypeId": 6
+        },
+        "AvailableInProfessionalDirectory": false,
+        "SortableAddress": null,
+        "DisplayAddress": null,
+        "PhoneNumbers": {
+          "Items": [
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(949) 333-2111",
+              "NumberRaw": "9493332111",
+              "Desc": "(p)"
+            }
+          ]
+        },
+        "Website": {
+          "Uri": "https://www.lpc.com/",
+          "HostName": "www.lpc.com"
+        },
+        "Contacts": {
+          "Items": [
+            {
+              "PersonId": 42848951,
+              "PersonKey": "bgcel1b",
+              "Name": "Robin Singh",
+              "Title": "Vice President",
+              "Role": null,
+              "RoleId": 0,
+              "AvailableInProfessionalDirectory": false,
+              "ExistsInEnterprise": null,
+              "IsBestLeasingContact": false,
+              "IsDedicatedRealEstateContact": false,
+              "PhoneNumbers": {
+                "Items": [
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 1,
+                    "Number": "(949) 415-5026",
+                    "NumberRaw": "9494155026",
+                    "Desc": "(p)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 2,
+                    "Number": "(704) 975-9130",
+                    "NumberRaw": "7049759130",
+                    "Desc": "(m)"
+                  }
+                ]
+              },
+              "SortablePhoneNumbers": null,
+              "EmailAddress": "rsingh@lpc.com",
+              "FaceTimeId": null,
+              "ManagerEmailAddress": null,
+              "Thumbnail": {
+                "Width": 113,
+                "Height": 110,
+                "AttachmentMasterId": 591546370,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/pl676KxJeEI97m4inDVlEgjYjOATdMU0J_z3kQrCDOQ/105/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 32,
+                "AttachmentTypeDescription": "Primary Contact Photo",
+                "Description": "Primary Contact Photo",
+                "FileExtension": null,
+                "EncryptedUri": true
+              },
+              "SortOrder": 0,
+              "ContactMethods": null
+            }
+          ]
+        },
+        "InCoStarRealEstate": false,
+        "IndustryTypeId": null,
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 535,
+          "AttachmentMasterId": 585911250,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qdyAYj4OTt2N1hNt1bLVYyUDA8121Dy0hQLiSiwOFKQ/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": null,
+          "EncryptedUri": true
+        },
+        "CoStarResearchContact": null,
+        "DateAssumedRole": null,
+        "Suite": null,
+        "BuyerOrSellerType": null,
+        "PreviousActivity": null,
+        "ExistsInEnterprise": null,
+        "OwnerTypeId": null,
+        "OwnerSuperTypeId": null,
+        "OriginCountyCode": null,
+        "OwnerType": null,
+        "OwnerSuperType": null,
+        "OriginCountry": null,
+        "OriginType": null
+      }
+    ]
+  },
+  "LeasingReps": {
+    "Items": [
+      {
+        "CompanyId": 605,
+        "CompanyKey": "ym7fxkt",
+        "Name": "CBRE",
+        "RoleId": 0,
+        "Address": {
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "BuildingPark": null,
+          "Building": null,
+          "CityName": "Irvine",
+          "DeliveryAddress": "18565-18575 Jamboree Rd",
+          "Subaddress": null,
+          "CrossStreetDescription": null,
+          "OneLine": "18565-18575 Jamboree Rd, Irvine, CA 92612",
+          "AllLines": [
+            "18565-18575 Jamboree Rd",
+            "Irvine, CA 92612"
+          ],
+          "Locality": "Irvine, CA",
+          "PostalCode": "92612",
+          "LocalityAndPostalCode": "Irvine, CA 92612",
+          "LocalityAndFullPostalCode": "Irvine, CA 92612",
+          "PostalCodeAndLocality": "92612, Irvine, CA",
+          "CountryCode": "US",
+          "CountryName": "United States",
+          "Subdivision": null,
+          "SubdivisionCode": "CA",
+          "SubdivisionDescription": "California",
+          "RegionName": null,
+          "CountyName": "Orange",
+          "CityId": 25931,
+          "StateId": 5,
+          "StreetDirectionId": null,
+          "StreetName": "Jamboree",
+          "StreetNumber": "18565",
+          "StreetNumberEndRange": "18575",
+          "StreetSuffixId": null,
+          "StreetTypeId": 71
+        },
+        "AvailableInProfessionalDirectory": false,
+        "SortableAddress": null,
+        "DisplayAddress": null,
+        "PhoneNumbers": {
+          "Items": [
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(949) 725-8500",
+              "NumberRaw": "9497258500",
+              "Desc": "(p)"
+            },
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 3,
+              "Number": "(949) 725-8545",
+              "NumberRaw": "9497258545",
+              "Desc": "(f)"
+            }
+          ]
+        },
+        "Website": {
+          "Uri": "https://www.cbre.com/",
+          "HostName": "www.cbre.com"
+        },
+        "Contacts": {
+          "Items": [
+            {
+              "PersonId": 2153873,
+              "PersonKey": "dmdpzgh",
+              "Name": "Cameran Lindee",
+              "Title": "First Vice President",
+              "Role": null,
+              "RoleId": 0,
+              "AvailableInProfessionalDirectory": false,
+              "ExistsInEnterprise": null,
+              "IsBestLeasingContact": false,
+              "IsDedicatedRealEstateContact": false,
+              "PhoneNumbers": {
+                "Items": [
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 1,
+                    "Number": "(949) 725-8653",
+                    "NumberRaw": "9497258653",
+                    "Desc": "(p)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 2,
+                    "Number": "(714) 473-2021",
+                    "NumberRaw": "7144732021",
+                    "Desc": "(m)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 3,
+                    "Number": "(949) 725-8545",
+                    "NumberRaw": "9497258545",
+                    "Desc": "(f)"
+                  }
+                ]
+              },
+              "SortablePhoneNumbers": null,
+              "EmailAddress": "cameran.lindee@cbre.com",
+              "FaceTimeId": null,
+              "ManagerEmailAddress": null,
+              "Thumbnail": {
+                "Width": 110,
+                "Height": 110,
+                "AttachmentMasterId": 458749666,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/58mUVknA8qM_o_6VRiHCLidVJvF7KRQ3rmU68RMbCyI/105/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 32,
+                "AttachmentTypeDescription": "Primary Contact Photo",
+                "Description": "Primary Contact Photo",
+                "FileExtension": null,
+                "EncryptedUri": true
+              },
+              "SortOrder": 0,
+              "ContactMethods": null
+            }
+          ]
+        },
+        "InCoStarRealEstate": false,
+        "IndustryTypeId": null,
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 338,
+          "Height": 85,
+          "AttachmentMasterId": 429765097,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Sent from client.",
+          "Description": "Sent from client.",
+          "FileExtension": null,
+          "EncryptedUri": true
+        },
+        "CoStarResearchContact": null,
+        "DateAssumedRole": null,
+        "Suite": null,
+        "BuyerOrSellerType": null,
+        "PreviousActivity": null,
+        "ExistsInEnterprise": null,
+        "OwnerTypeId": null,
+        "OwnerSuperTypeId": null,
+        "OriginCountyCode": null,
+        "OwnerType": null,
+        "OwnerSuperType": null,
+        "OriginCountry": null,
+        "OriginType": null
+      }
+    ]
+  },
+  "LeaseDealId": 277406961,
+  "LeaseOriginId": 1,
+  "AclId": 0,
+  "OwnerContactId": null,
+  "OwnerContactKey": null,
+  "IsShared": false,
+  "_lease_deal_id": 277406961,
+  "_collected_at": "2025-08-22T16:55:38.282303"
+}

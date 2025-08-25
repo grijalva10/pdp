@@ -1,0 +1,269 @@
+{
+  "_lease_deal_id": 200877081,
+  "_collected_at": "2025-08-22T17:01:58.092622",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 293175,
+        "CompanyKey": "yjj49ts",
+        "Name": "Westwood Holding Corp.",
+        "DisplayAddress": {
+          "Lines": [
+            "1680 Michigan Ave",
+            "Miami Beach, FL 33139"
+          ],
+          "Location": {
+            "Latitude": 25.7916651,
+            "Longitude": -80.1392056
+          },
+          "City": "Miami Beach",
+          "Subdivision": "FL",
+          "SubdivisionName": "Florida",
+          "CountryCode": "US",
+          "StreetNumber": "1680",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Michigan",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "FL",
+          "PostalCode": "33139",
+          "County": "Miami/Dade",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1680 Michigan Ave",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(310) 474-6497",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 29711632,
+        "CompanyKey": "fbrq34s",
+        "Name": "Windwater",
+        "DisplayAddress": {
+          "Lines": [
+            "19762 Macarthur Blvd, Suite 100",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.656828,
+            "Longitude": -117.862022
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "19762",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Macarthur",
+          "StreetType": "Blvd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "19762 Macarthur Blvd",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 288-5448",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 379-3227",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.windwater.com/",
+          "HostName": "www.windwater.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 29711632,
+              "CompanyKey": "fbrq34s",
+              "Name": "Windwater",
+              "DisplayAddress": {
+                "Lines": [
+                  "19762 Macarthur Blvd, Suite 100",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.656828,
+                  "Longitude": -117.862022
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "19762",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Macarthur",
+                "StreetType": "Blvd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "19762 Macarthur Blvd",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 288-5448",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 379-3227",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.windwater.com/",
+                "HostName": "www.windwater.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 218,
+                "AttachmentMasterId": 502670034,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/9FGRVL8d69oH7Td8LzMPlmRwybCuwIWm6qIqZ1wPJsw/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 987,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1994007,
+            "PersonKey": "g8nsv2w",
+            "Name": "Chris Shea",
+            "Title": "Principal - Office, Investment",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 404-5727",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 404-5727",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 854-7378",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "cshea@Shea-commercial.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 819,
+              "Height": 1024,
+              "AttachmentMasterId": 4510611,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/yAChu_EZ5qvI-6WiLLVdM1552H06OrRqJJMtkV3dsWo/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 218,
+          "AttachmentMasterId": 502670034,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/9FGRVL8d69oH7Td8LzMPlmRwybCuwIWm6qIqZ1wPJsw/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 987,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

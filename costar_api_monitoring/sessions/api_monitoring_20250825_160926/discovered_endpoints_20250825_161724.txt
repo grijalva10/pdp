@@ -1,0 +1,44 @@
+CoStar API Endpoints Discovered
+==================================================
+
+GET https://product.costar.com/LeaseComps/PageStateItemReadOnly/GetPageStateItem?key=ForLeaseMoreButtonClicked
+GET https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/property-context/280576
+GET https://product.costar.com/bff2/alert-counts
+GET https://product.costar.com/bff2/demographics/resources/USA/1
+GET https://product.costar.com/bff2/properties/280576/news/15/1/10
+GET https://product.costar.com/bff2/track/property/279717
+GET https://product.costar.com/bff2/track/property/280576
+GET https://product.costar.com/bff2/user/costarContacts/USA/13799/41607621
+GET https://product.costar.com/bff2/user/country
+GET https://product.costar.com/bff2/user/data/favorites/1
+GET https://product.costar.com/bff2/user/storageGet/SuiteUserChoice
+GET https://product.costar.com/pds/properties/280576/detailPageContext
+GET https://product.costar.com/pds/search/filters/LeaseDealRentType/US/en-US
+GET https://product.costar.com/pds/search/filters/LeaseDealSourceType/US/en-US
+GET https://product.costar.com/pds/search/filters/LeaseDealStatus/US/en-US
+GET https://product.costar.com/pds/search/filters/LeaseType/US/en-US
+GET https://product.costar.com/pds/search/filters/market/US/en-US
+GET https://product.costar.com/pds/search/lookupvalues/US/en-US
+GET https://product.costar.com/pds/user/appFeatures
+GET https://product.costar.com/pds/user/current/info
+GET https://product.costar.com/pds/user/location
+GET https://product.costar.com/pds/user/preferences
+GET https://product.costar.com/pds/user/storage/AnalyticTabUserSettings
+POST https://product.costar.com/app/suite-analytics-mfe/api/analytic-results/time-series
+POST https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/geography-detail
+POST https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/property-detail
+POST https://product.costar.com/bff2/ads/geo
+POST https://product.costar.com/bff2/log/event/news-read
+POST https://product.costar.com/bff2/log/event/placard-results-viewed
+POST https://product.costar.com/bff2/log/event/property-detail-viewed
+POST https://product.costar.com/bff2/news/impression/93586
+POST https://product.costar.com/bff2/property/detail/detail-header
+POST https://product.costar.com/bff2/property/search/count
+POST https://product.costar.com/bff2/property/search/placards
+POST https://product.costar.com/bff2/surveys
+POST https://product.costar.com/bff2/user/TermsOfUseDate
+POST https://product.costar.com/graphql
+POST https://product.costar.com/home/api/log-error
+POST https://product.costar.com/mfe-universal-ui/api/graphql
+POST https://product.costar.com/pds/leasedeal/search
+PUT https://product.costar.com/bff2/user/recents/recents/product/1

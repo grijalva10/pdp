@@ -1,0 +1,470 @@
+{
+  "_lease_deal_id": 185110771,
+  "_collected_at": "2025-08-22T17:04:15.985788",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 436291,
+        "CompanyKey": "rkcntd0",
+        "Name": "Steiner Investments",
+        "DisplayAddress": {
+          "Lines": [
+            "1560 Superior Ave, Suite A-2",
+            "Costa Mesa, CA 92627-3676"
+          ],
+          "Location": {
+            "Latitude": 33.632896,
+            "Longitude": -117.925558
+          },
+          "City": "Costa Mesa",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1560",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Superior",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": "BLDG #11",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92627",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1560 Superior Ave",
+          "Suite": "A-2"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 642-9666",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 436291,
+              "CompanyKey": "rkcntd0",
+              "Name": "Steiner Investments",
+              "DisplayAddress": {
+                "Lines": [
+                  "1560 Superior Ave, Suite A-2",
+                  "Costa Mesa, CA 92627-3676"
+                ],
+                "Location": {
+                  "Latitude": 33.632896,
+                  "Longitude": -117.925558
+                },
+                "City": "Costa Mesa",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1560",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Superior",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": "BLDG #11",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92627",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1560 Superior Ave",
+                "Suite": "A-2"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 642-9666",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2000",
+                "Month": "10",
+                "Full": "Oct 2000",
+                "Raw": "2000-10-26"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2139967,
+            "PersonKey": "98khhh7",
+            "Name": "Michael Steiner",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 642-9666",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 25463603,
+        "CompanyKey": "74gr4nz",
+        "Name": "The Dana Group",
+        "DisplayAddress": {
+          "Lines": [
+            "6892 S Yosemitte Ct, Suite 2-105",
+            "Centennial, CO 80112"
+          ],
+          "Location": {
+            "Latitude": 39.59239,
+            "Longitude": -104.885479
+          },
+          "City": "Centennial",
+          "Subdivision": "CO",
+          "SubdivisionName": "Colorado",
+          "CountryCode": "US",
+          "StreetNumber": "6892",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "S",
+          "StreetName": "Yosemitte",
+          "StreetType": "Ct",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CO",
+          "PostalCode": "80112",
+          "County": "Arapahoe",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "6892 S Yosemitte Ct",
+          "Suite": "2-105"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(303) 694-7100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.danainvestments.com/index.htm",
+          "HostName": "www.danainvestments.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 25463603,
+              "CompanyKey": "74gr4nz",
+              "Name": "The Dana Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "6892 S Yosemitte Ct, Suite 2-105",
+                  "Centennial, CO 80112"
+                ],
+                "Location": {
+                  "Latitude": 39.59239,
+                  "Longitude": -104.885479
+                },
+                "City": "Centennial",
+                "Subdivision": "CO",
+                "SubdivisionName": "Colorado",
+                "CountryCode": "US",
+                "StreetNumber": "6892",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "S",
+                "StreetName": "Yosemitte",
+                "StreetType": "Ct",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CO",
+                "PostalCode": "80112",
+                "County": "Arapahoe",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "6892 S Yosemitte Ct",
+                "Suite": "2-105"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(303) 694-7100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.danainvestments.com/index.htm",
+                "HostName": "www.danainvestments.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5023375,
+            "PersonKey": "5d68kvp",
+            "Name": "Matthew Soussa",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(303) 694-7100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 280-7775",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "msoussa@danainvestments.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 254584481,
+        "CompanyKey": "lwhnr0g",
+        "Name": "EPTDESIGN",
+        "DisplayAddress": {
+          "Lines": [
+            "14988 Sand Canyon Ave, Suite 8",
+            "Irvine, CA 92618-2103"
+          ],
+          "Location": {
+            "Latitude": 33.674494,
+            "Longitude": -117.757527
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "14988",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sand Canyon",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "14988 Sand Canyon Ave",
+          "Suite": "8"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 502-4500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://eptdesign.com/",
+          "HostName": "eptdesign.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 254584481,
+              "CompanyKey": "lwhnr0g",
+              "Name": "EPTDESIGN",
+              "DisplayAddress": {
+                "Lines": [
+                  "14988 Sand Canyon Ave, Suite 8",
+                  "Irvine, CA 92618-2103"
+                ],
+                "Location": {
+                  "Latitude": 33.674494,
+                  "Longitude": -117.757527
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "14988",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sand Canyon",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "14988 Sand Canyon Ave",
+                "Suite": "8"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 502-4500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://eptdesign.com/",
+                "HostName": "eptdesign.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 202,
+                "Height": 80,
+                "AttachmentMasterId": 462818045,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/JClbQGxdMIZV8kxPg4tzG5TT-os1NZnRVB5ai5BJ7U4/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 616,
+              "NAICId": 211,
+              "IndustryTypeId": 12,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 204751881,
+            "PersonKey": "q4bm8dw",
+            "Name": "Scott Horsley",
+            "Title": "Managing Principal",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(626) 795-2008",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 254,
+              "Height": 330,
+              "AttachmentMasterId": 462818285,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hfIhYU494v7_odAAdXhQP4u1SFbJKE7GCRFfJP4t55w/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 202,
+          "Height": 80,
+          "AttachmentMasterId": 462818045,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/JClbQGxdMIZV8kxPg4tzG5TT-os1NZnRVB5ai5BJ7U4/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 616,
+        "NAICId": 211,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

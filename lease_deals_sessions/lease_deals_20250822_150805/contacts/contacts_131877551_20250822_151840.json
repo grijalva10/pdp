@@ -1,0 +1,328 @@
+{
+  "_lease_deal_id": 131877551,
+  "_collected_at": "2025-08-22T15:18:40.286592",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 104743,
+        "CompanyKey": "sn5csp5",
+        "Name": "Boureston Todd Development Inc",
+        "DisplayAddress": {
+          "Lines": [
+            "3146 RED HILL Ave, Suite 120   ",
+            "Costa Mesa, CA 92626-3415"
+          ],
+          "Location": {
+            "Latitude": 33.6783405,
+            "Longitude": -117.8745956
+          },
+          "City": "Costa Mesa",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "3146",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "RED HILL",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92626",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "3146 RED HILL Ave",
+          "Suite": "120   "
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 387-4667",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.bamaps.net",
+          "HostName": "www.bamaps.net"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 104743,
+              "CompanyKey": "sn5csp5",
+              "Name": "Boureston Todd Development Inc",
+              "DisplayAddress": {
+                "Lines": [
+                  "3146 RED HILL Ave, Suite 120   ",
+                  "Costa Mesa, CA 92626-3415"
+                ],
+                "Location": {
+                  "Latitude": 33.6783405,
+                  "Longitude": -117.8745956
+                },
+                "City": "Costa Mesa",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "3146",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "RED HILL",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92626",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "3146 RED HILL Ave",
+                "Suite": "120   "
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 387-4667",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.bamaps.net",
+                "HostName": "www.bamaps.net"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2013",
+                "Month": "7",
+                "Full": "Jul 2013",
+                "Raw": "2013-07-15"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2502711,
+            "PersonKey": "1zxrq55",
+            "Name": "Richard Boureston",
+            "Title": "President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 545-2078",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 105678131,
+        "CompanyKey": "6ldb5tv",
+        "Name": "New Skin and Body",
+        "DisplayAddress": {
+          "Lines": [
+            "4980 Barranca Pky, Suite 201",
+            "Irvine, CA 92604-8645"
+          ],
+          "Location": {
+            "Latitude": 33.675764,
+            "Longitude": -117.794064
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4980",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Barranca",
+          "StreetType": "Pky",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92604",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4980 Barranca Pky",
+          "Suite": "201"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 216-7755",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.newskinandbody.com/",
+          "HostName": "www.newskinandbody.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 105678131,
+              "CompanyKey": "6ldb5tv",
+              "Name": "New Skin and Body",
+              "DisplayAddress": {
+                "Lines": [
+                  "4980 Barranca Pky, Suite 201",
+                  "Irvine, CA 92604-8645"
+                ],
+                "Location": {
+                  "Latitude": 33.675764,
+                  "Longitude": -117.794064
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4980",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Barranca",
+                "StreetType": "Pky",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92604",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4980 Barranca Pky",
+                "Suite": "201"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 216-7755",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.newskinandbody.com/",
+                "HostName": "www.newskinandbody.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 296,
+                "Height": 121,
+                "AttachmentMasterId": 136208871,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/t9_Cn70cu83lF8SmF7VsyF897NiHb8ASSZ21Vj6pubA/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 533,
+              "NAICId": 268,
+              "IndustryTypeId": 15,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 48923991,
+            "PersonKey": "bnz519c",
+            "Name": "Nader Mirhoseni",
+            "Title": "Owner and Medical Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 485-2100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 225,
+              "Height": 288,
+              "AttachmentMasterId": 136209024,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/xq4qp-zvc3-kknIZEvcfMDrDiWVvZ77wShO7rLTqoS4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 296,
+          "Height": 121,
+          "AttachmentMasterId": 136208871,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/t9_Cn70cu83lF8SmF7VsyF897NiHb8ASSZ21Vj6pubA/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 533,
+        "NAICId": 268,
+        "IndustryTypeId": 15,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

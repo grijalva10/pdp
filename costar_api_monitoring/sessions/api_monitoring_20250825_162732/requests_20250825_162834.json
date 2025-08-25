@@ -1,0 +1,220 @@
+[
+  {
+    "request_id": "48968.553",
+    "timestamp": "2025-08-25T16:28:32.435857",
+    "method": "POST",
+    "url": "https://product.costar.com/graphql",
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/?new_search=true&r=hmenu",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "accept": "*/*",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "content-type": "application/json",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c"
+    },
+    "post_data": "{\"operationName\":\"GetLocationFilterPreferences\",\"variables\":{},\"query\":\"query GetLocationFilterPreferences {\\n  getLocationFilterPreferences {\\n    locationFilterPreferences {\\n      continent\\n      subContinent\\n      countryCode\\n      marketType\\n      market\\n      submarketCluster\\n      city\\n      propertyType\\n      tier1\\n      countryDivisionType\\n      countryDivisionNarrowSearchBy\\n      tier2\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}"
+  },
+  {
+    "request_id": "48968.554",
+    "timestamp": "2025-08-25T16:28:32.436409",
+    "method": "POST",
+    "url": "https://product.costar.com/bff2/user/TermsOfUseDate",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "4156771635077380906",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "14929725911060396549",
+      "traceparent": "00-0000000000000000cf310a9d72b33a05-39afd1c75134fb2a-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": null
+  },
+  {
+    "request_id": "48968.555",
+    "timestamp": "2025-08-25T16:28:32.437131",
+    "method": "GET",
+    "url": "https://product.costar.com/bff2/demographics/resources/USA/5",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "4085966116966028181",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "693056694265996448",
+      "traceparent": "00-0000000000000000099e3b6436ee64a0-38b44488f60ad395-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": null
+  },
+  {
+    "request_id": "48968.556",
+    "timestamp": "2025-08-25T16:28:32.437734",
+    "method": "GET",
+    "url": "https://product.costar.com/bff2/user/data/favorites/5",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "2441611587322117729",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "15573253153596971176",
+      "traceparent": "00-0000000000000000d81f4f3b896118a8-21e258cd6dcffe61-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": null
+  },
+  {
+    "request_id": "48968.557",
+    "timestamp": "2025-08-25T16:28:32.438342",
+    "method": "GET",
+    "url": "https://product.costar.com/bff2/user/storageGet/SuiteUserChoice",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "5178469042892896311",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "14532653071054593508",
+      "traceparent": "00-0000000000000000c9ae5af88832dde4-47dd9e2865fcf837-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": null
+  },
+  {
+    "request_id": "48968.588",
+    "timestamp": "2025-08-25T16:28:33.039945",
+    "method": "POST",
+    "url": "https://product.costar.com/bff2/sale-comps/search/placards",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "7562143944449047019",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "17704190611551655416",
+      "traceparent": "00-0000000000000000f5b1eb8f755795f8-68f221d9fd41b9eb-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "content-type": "application/json",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": "{\"0\":{\"BoundingBox\":{\"UpperLeft\":{\"Latitude\":33.73687215592905,\"Longitude\":-117.95989083666991},\"LowerRight\":{\"Latitude\":33.574837569458616,\"Longitude\":-117.77621316333007}},\"Sale\":{\"SaleComp\":{\"ReturnPortfoliosAsIndividuals\":true,\"ExcludeNonArmsLength\":true,\"SaleStatuses\":[5,4,3,2],\"SoldDate\":{\"Minimum\":\"2023-08-25T23:00:00.000Z\"}}},\"ListingType\":0},\"1\":{\"RateBasis\":\"month\",\"CurrencyCode\":\"USD\",\"BuildingAreaUnit\":\"SF\",\"secondaryAreaUnit\":\"SF\",\"AreaUom\":\"AC\",\"lengthUnit\":\"FT\"},\"2\":20,\"3\":1}"
+  },
+  {
+    "request_id": "48968.589",
+    "timestamp": "2025-08-25T16:28:33.040675",
+    "method": "POST",
+    "url": "https://product.costar.com/bff2/sale-comps/search/count",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "753713272269732425",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "139461053537155249",
+      "traceparent": "00-000000000000000001ef7716dc1578b1-0a75ba3a50227a49-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "content-type": "application/json",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": "{\"0\":{\"BoundingBox\":{\"UpperLeft\":{\"Latitude\":33.73687215592905,\"Longitude\":-117.95989083666991},\"LowerRight\":{\"Latitude\":33.574837569458616,\"Longitude\":-117.77621316333007}},\"Sale\":{\"SaleComp\":{\"ReturnPortfoliosAsIndividuals\":true,\"ExcludeNonArmsLength\":true,\"SaleStatuses\":[5,4,3,2],\"SoldDate\":{\"Minimum\":\"2023-08-25T23:00:00.000Z\"}}},\"ListingType\":0}}"
+  },
+  {
+    "request_id": "48968.590",
+    "timestamp": "2025-08-25T16:28:33.041495",
+    "method": "GET",
+    "url": "https://product.costar.com/bff2/alert-counts",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "9161987949986278966",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "1108392448041912590",
+      "traceparent": "00-00000000000000000f61cd0f1943890e-7f25eb7f8b576e36-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": null
+  },
+  {
+    "request_id": "48968.837",
+    "timestamp": "2025-08-25T16:28:33.323830",
+    "method": "POST",
+    "url": "https://product.costar.com/bff2/log/event/sale-comps/placard-results-viewed",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "7897188111406876765",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "csbuild": "local",
+      "x-datadog-trace-id": "3982302635986477931",
+      "traceparent": "00-00000000000000003743fb25f613636b-6d9872bf08d8485d-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "csappfeaturescontrol": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25maWRlbnRpYWxpdHlBZ3JlZW1lbnRGZWF0dXJlcyI6dHJ1ZSwic2hvcHBpbmdDZW50ZXJzQWRkaXRpb25zIjpmYWxzZSwibWFya2V0RmluYW5jaWFsc0ZlYXR1cmUiOnRydWUsIm93bmVyc0Nsb3VkRmVhdHVyZSI6dHJ1ZSwibW9kZXJuVGVuYW50RmVhdHVyZSI6dHJ1ZSwiYnV5Tm93RmVhdHVyZSI6dHJ1ZSwibW9kZXJuTGVhc2VDb21wcyI6ZmFsc2V9.zTaj4CYnBuvpjqJMcH0tLQLLGVb4AE66KjsfG6eg7nw",
+      "content-type": "application/json",
+      "csformattingprefs": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcmVhVW5pdCI6IkFDIiwic2Vjb25kYXJ5QXJlYVVuaXQiOiJTRiIsImJ1aWxkaW5nQXJlYVVuaXQiOiJTRiIsInJhdGVCYXNpcyI6Im1vbnRoIiwicmVsZXRTcGFjZU5hbWUiOiJEaXJlY3QiLCJkaXN0YW5jZVVuaXQiOiJNSSIsImN1cnJlbmN5Q29kZSI6IlVTRCIsInBob25lRGlhbGluZ0NvdW50cnkiOiJVU0EiLCJsZW5ndGhVbml0IjoiRlQiLCJsb2NhdGlvblRvb2x0aXAiOmZhbHNlfQ.rbgK3IAIRTzgufXUyWXt3S73xMUnRG-BdWEtoctzY2c",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": "{\"0\":{\"compIds\":[7308482,7308140,7302936,7297358,7295743,7307602,7296843,7296838,7296834,7285040,7293621,7291915,7287007,7266194,7264319,7276323,7272451,7270577,7269091,7269080]}}"
+  },
+  {
+    "request_id": "48968.859",
+    "timestamp": "2025-08-25T16:28:33.555606",
+    "method": "POST",
+    "url": "https://product.costar.com/home/api/log-error",
+    "headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "8882857600654867828",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://product.costar.com/search/sale-comps/",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "1142198046259315495",
+      "traceparent": "00-00000000000000000fd9e7124a6e8327-7b463feca5697d74-01",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "Content-Type": "application/json",
+      "x-datadog-sampling-priority": "1"
+    },
+    "post_data": "[{\"stack\":\"\",\"message\":\"[Plugin with name TextCapture already exists. Skipping registration.]\",\"source\":\"\",\"level\":\"warn\",\"timestamp\":\"2025-08-25T23:28:32.494Z\",\"id\":\"7d55de37-42f5-4287-b2ca-f9d942ef24c9\",\"payload\":\"{\\\"url\\\":\\\"https://product.costar.com/search/sale-comps/\\\",\\\"screen\\\":{\\\"width\\\":1037,\\\"height\\\":739},\\\"clientRequestId\\\":\\\"816906a9-ca9b-4326-b324-82c9f66a31a3\\\"}\",\"url\":\"https://product.costar.com/search/sale-comps/\",\"productCookies\":\"\",\"hasAuthCookie\":\"\"},{\"stack\":\"\",\"message\":\"[Plugin with name GuideMarkdown already exists. Skipping registration.]\",\"source\":\"\",\"level\":\"warn\",\"timestamp\":\"2025-08-25T23:28:32.495Z\",\"id\":\"9016142e-e423-4b29-b36a-208db2bac272\",\"payload\":\"{\\\"url\\\":\\\"https://product.costar.com/search/sale-comps/\\\",\\\"screen\\\":{\\\"width\\\":1037,\\\"height\\\":739},\\\"clientRequestId\\\":\\\"816906a9-ca9b-4326-b324-82c9f66a31a3\\\"}\",\"url\":\"https://product.costar.com/search/sale-comps/\",\"productCookies\":\"\",\"hasAuthCookie\":\"\"},{\"stack\":\"\",\"message\":\"[Plugin with name VocPortal already exists. Skipping registration.]\",\"source\":\"\",\"level\":\"warn\",\"timestamp\":\"2025-08-25T23:28:32.495Z\",\"id\":\"77661a7c-d8d4-4051-a220-4d26fea91acc\",\"payload\":\"{\\\"url\\\":\\\"https://product.costar.com/search/sale-comps/\\\",\\\"screen\\\":{\\\"width\\\":1037,\\\"height\\\":739},\\\"clientRequestId\\\":\\\"816906a9-ca9b-4326-b324-82c9f66a31a3\\\"}\",\"url\":\"https://product.costar.com/search/sale-comps/\",\"productCookies\":\"\",\"hasAuthCookie\":\"\"}]"
+  }
+]

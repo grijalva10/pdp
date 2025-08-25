@@ -1,0 +1,661 @@
+{
+  "_lease_deal_id": 172470891,
+  "_collected_at": "2025-08-22T15:18:29.752769",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39047,
+        "CompanyKey": "62e2tcs",
+        "Name": "The Irvine Company",
+        "DisplayAddress": {
+          "Lines": [
+            "550 Newport Center Dr",
+            "Newport Beach, CA 92660-7010"
+          ],
+          "Location": {
+            "Latitude": 33.616647,
+            "Longitude": -117.871747
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "550",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "A-B",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "550 Newport Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 720-2122",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompany.com/",
+          "HostName": "www.irvinecompany.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 600,
+          "Height": 60,
+          "AttachmentMasterId": 428789307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zDfWJ7fy-Gt5U7yddhDdSvJwXeXGcbgXckpbZBKn15Y/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 39046,
+        "CompanyKey": "2mn6wrc",
+        "Name": "Irvine Company Office Properties",
+        "DisplayAddress": {
+          "Lines": [
+            "111 Innovation Dr",
+            "Irvine, CA 92617"
+          ],
+          "Location": {
+            "Latitude": 33.645942,
+            "Longitude": -117.855754
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "111",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Innovation",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92617",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "111 Innovation Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2550",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 721-1125",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompanyoffice.com/",
+          "HostName": "www.irvinecompanyoffice.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 39046,
+              "CompanyKey": "2mn6wrc",
+              "Name": "Irvine Company Office Properties",
+              "DisplayAddress": {
+                "Lines": [
+                  "111 Innovation Dr",
+                  "Irvine, CA 92617"
+                ],
+                "Location": {
+                  "Latitude": 33.645942,
+                  "Longitude": -117.855754
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "111",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Innovation",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92617",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "111 Innovation Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 720-2550",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 721-1125",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.irvinecompanyoffice.com/",
+                "HostName": "www.irvinecompanyoffice.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 211,
+                "Height": 58,
+                "AttachmentMasterId": 316917819,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/5uJfWmNNP-gWXVEI_EhXTVyy5eF8K0lOoCyc1H_h45U/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 468,
+              "NAICId": 982,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 6834388,
+            "PersonKey": "pzhqk1r",
+            "Name": "Michael Page",
+            "Title": "Leasing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 720-2554",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 720-2554",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 721-1125",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "mpage@irvinecompany.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 360,
+              "Height": 360,
+              "AttachmentMasterId": 317150062,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/fVyBpVN05Oli0HmbJ6VbLTqzVuBuD1h8i8YNmMTQD4Q/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 211,
+          "Height": 58,
+          "AttachmentMasterId": 316917819,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/5uJfWmNNP-gWXVEI_EhXTVyy5eF8K0lOoCyc1H_h45U/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 468,
+        "NAICId": 982,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 172203991,
+        "CompanyKey": "3ls1jsd",
+        "Name": "Thrivent Financial",
+        "DisplayAddress": {
+          "Lines": [
+            "49 Discovery, Suite 140",
+            "Irvine, CA 92618-3150"
+          ],
+          "Location": {
+            "Latitude": 33.665498,
+            "Longitude": -117.757425
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "49",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Discovery",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "49 Discovery",
+          "Suite": "140"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 835-4001",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.thrivent.com",
+          "HostName": "www.thrivent.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 3493873,
+              "CompanyKey": "3ls1jsd",
+              "Name": "Thrivent",
+              "DisplayAddress": {
+                "Lines": [
+                  "901 Marquette Ave, Suite 2500",
+                  "Minneapolis, MN 55402"
+                ],
+                "Location": {
+                  "Latitude": 44.973896,
+                  "Longitude": -93.272377
+                },
+                "City": "Minneapolis",
+                "Subdivision": "MN",
+                "SubdivisionName": "Minnesota",
+                "CountryCode": "US",
+                "StreetNumber": "901",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Marquette",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": "D_1",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "MN",
+                "PostalCode": "55402",
+                "County": "Hennepin",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "901 Marquette Ave",
+                "Suite": "2500"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(800) 847-4836",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.thrivent.com",
+                "HostName": "www.thrivent.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 441,
+                "Height": 114,
+                "AttachmentMasterId": 531574424,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/o4xsL5YFB-RrjFvPWda1SPX9Ls7u9fBAFE_VKlepjCI/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 464,
+              "NAICId": 1287,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 115668871,
+            "PersonKey": "8m5xrg2",
+            "Name": "Eric Merriman",
+            "Title": "Director of Real Estate, Workplace, & Facilities",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(612) 205-6467",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "eric.merriman@thrivent.com",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 200,
+              "Height": 200,
+              "AttachmentMasterId": 318455180,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/aDF6jRWIJjOR2WAFNfzgPTBUseCTi8EC5Aggu-RIhto/114/image.png",
+              "ContentType": "image/png",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "PNG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 963,
+          "Height": 250,
+          "AttachmentMasterId": 531574321,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/yg0XEAutHl6dZ63HjhnpBWAl-r8ijgObBJ0vt7-EQUc/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 34048593,
+        "CompanyKey": "x7glq0m",
+        "Name": "Avison Young",
+        "DisplayAddress": {
+          "Lines": [
+            "601 S Figueroa St, Suite 4450",
+            "Los Angeles, CA 90017"
+          ],
+          "Location": {
+            "Latitude": 34.0509816,
+            "Longitude": -118.2593176
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "601",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "S",
+          "StreetName": "Figueroa",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90017",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "601 S Figueroa St",
+          "Suite": "4450"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(213) 935-7430",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(213) 935-7429",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.avisonyoung.com",
+          "HostName": "www.avisonyoung.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 34048593,
+              "CompanyKey": "x7glq0m",
+              "Name": "Avison Young",
+              "DisplayAddress": {
+                "Lines": [
+                  "601 S Figueroa St, Suite 4450",
+                  "Los Angeles, CA 90017"
+                ],
+                "Location": {
+                  "Latitude": 34.0509816,
+                  "Longitude": -118.2593176
+                },
+                "City": "Los Angeles",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "601",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "S",
+                "StreetName": "Figueroa",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "90017",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "601 S Figueroa St",
+                "Suite": "4450"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(213) 935-7430",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(213) 935-7429",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.avisonyoung.com",
+                "HostName": "www.avisonyoung.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1009,
+                "Height": 732,
+                "AttachmentMasterId": 556444498,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hbjk-5if-Lzx-Gwqc9B2mBvexgmAt3O53dMpog86_3s/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 336973,
+            "PersonKey": "y0rlrxr",
+            "Name": "Jonathan Larsen",
+            "Title": "Principal | Managing Director & US Executive Comm.",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(213) 471-1069",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(213) 925-6924",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "jonathan.larsen@avisonyoung.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 731,
+              "Height": 1024,
+              "AttachmentMasterId": 5540137,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/BvDouTnv730lBO-7C90ieXjW9YL6Zvko5msrcU47uKM/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1009,
+          "Height": 732,
+          "AttachmentMasterId": 556444498,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hbjk-5if-Lzx-Gwqc9B2mBvexgmAt3O53dMpog86_3s/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

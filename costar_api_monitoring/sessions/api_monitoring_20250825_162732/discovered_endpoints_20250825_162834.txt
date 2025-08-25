@@ -1,0 +1,13 @@
+CoStar API Endpoints Discovered
+==================================================
+
+GET https://product.costar.com/bff2/alert-counts
+GET https://product.costar.com/bff2/demographics/resources/USA/5
+GET https://product.costar.com/bff2/user/data/favorites/5
+GET https://product.costar.com/bff2/user/storageGet/SuiteUserChoice
+POST https://product.costar.com/bff2/log/event/sale-comps/placard-results-viewed
+POST https://product.costar.com/bff2/sale-comps/search/count
+POST https://product.costar.com/bff2/sale-comps/search/placards
+POST https://product.costar.com/bff2/user/TermsOfUseDate
+POST https://product.costar.com/graphql
+POST https://product.costar.com/home/api/log-error

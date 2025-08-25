@@ -1,0 +1,535 @@
+{
+  "Location": null,
+  "MarketingAddress": {
+    "BuildingNumber": null,
+    "BuildingName": null,
+    "BuildingPark": null,
+    "Building": null,
+    "CityName": "Irvine",
+    "DeliveryAddress": "3400 Michelson Dr",
+    "Subaddress": null,
+    "CrossStreetDescription": null,
+    "OneLine": "3400 Michelson Dr, Irvine, CA 92612",
+    "AllLines": [
+      "3400 Michelson Dr",
+      "Irvine, CA 92612"
+    ],
+    "Locality": "Irvine, CA",
+    "PostalCode": "92612",
+    "LocalityAndPostalCode": "Irvine, CA 92612",
+    "LocalityAndFullPostalCode": "Irvine, CA 92612",
+    "PostalCodeAndLocality": "92612, Irvine, CA",
+    "CountryCode": "US",
+    "CountryName": "United States",
+    "Subdivision": null,
+    "SubdivisionCode": "CA",
+    "SubdivisionDescription": "California",
+    "RegionName": null,
+    "CountyName": "Orange",
+    "CityId": 25931,
+    "StateId": 5,
+    "StreetDirectionId": null,
+    "StreetName": "Michelson",
+    "StreetNumber": "3400",
+    "StreetNumberEndRange": null,
+    "StreetSuffixId": null,
+    "StreetTypeId": 26
+  },
+  "PropertyId": 8053055,
+  "Suite": "200",
+  "IsVerified": false,
+  "IsConfidential": false,
+  "LeaseDealSourceTypeId": 7,
+  "DateAvailable": {
+    "Year": "2017",
+    "Month": "Dec 2017",
+    "Full": "Dec 1, 2017",
+    "Raw": "2017-12-01"
+  },
+  "ExpirationDate": {
+    "Year": "2026",
+    "Month": "Aug 2026",
+    "Full": "Aug 31, 2026",
+    "Raw": "2026-08-31"
+  },
+  "IsMonthToMonth": "No",
+  "MoveInDate": {
+    "Year": "2019",
+    "Month": "Sep 2019",
+    "Full": "Sep 1, 2019",
+    "Raw": "2019-09-01"
+  },
+  "SignDate": {
+    "Year": "2018",
+    "Month": "Nov 2018",
+    "Full": "Nov 26, 2018",
+    "Raw": "2018-11-26"
+  },
+  "StartDate": {
+    "Year": "2019",
+    "Month": "Sep 2019",
+    "Full": "Sep 1, 2019",
+    "Raw": "2019-09-01"
+  },
+  "Term": {
+    "Display": "7 Years",
+    "Value": "7",
+    "Code": "a",
+    "Raw": 7
+  },
+  "TimeOnMarket": {
+    "Display": "16 Mos",
+    "Value": "16",
+    "Code": "mo",
+    "Raw": 16
+  },
+  "TimeVacant": {
+    "Display": "21 Months",
+    "Value": "9",
+    "Code": "mo",
+    "Raw": 9
+  },
+  "CreatedDate": {
+    "Year": "2018",
+    "Month": "Nov 26, 2018",
+    "Full": "Nov 26, 2018",
+    "Raw": "2018-11-26"
+  },
+  "LastUpdated": "Aug 15, 2019",
+  "LastUpdatedRaw": {
+    "Year": "2019",
+    "Month": "August 2019",
+    "Full": null,
+    "Raw": "2019-08-15"
+  },
+  "LastUpdatedByName": "CoStar Staff",
+  "AskingRent": {
+    "Display": "$2.35-$2.50/FS",
+    "AlternateDisplay": null,
+    "Minimum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$28.20",
+          "Raw": 28.2,
+          "Value": "28.20",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    },
+    "Maximum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$30.00",
+          "Raw": 30,
+          "Value": "30.00",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    }
+  },
+  "AskingRentPerYear": null,
+  "BestAvailableRent": {
+    "DisplayValue": "$2.50/FS",
+    "Rate": null,
+    "Services": null
+  },
+  "BestAvailableRentType": "Asking",
+  "BestAvailableRentTypeId": 1,
+  "RentPlus": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "GrossRent": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "BusinessRates": {
+    "Display": null,
+    "Raw": 0,
+    "Value": null,
+    "Code": null,
+    "Symbol": null
+  },
+  "BusinessRatesAreaCode": null,
+  "BusinessRatesPerYear": null,
+  "EffectiveRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "EffectiveRentPerYear": null,
+  "FirstYearCashFlow": null,
+  "RentDiscount": null,
+  "StartingRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "StartingRentPerYear": null,
+  "HasServiceCharge": null,
+  "ServiceRate": {
+    "DisplayValue": null,
+    "Amount": {
+      "Display": null,
+      "Raw": 0,
+      "Value": null,
+      "Code": null,
+      "Symbol": null
+    },
+    "AreaCode": null
+  },
+  "ServiceRatePerYear": null,
+  "TotalCashFlow": null,
+  "ZoneARent": null,
+  "LandAreaSmallUnits": null,
+  "LandAreaLargeUnits": {
+    "AlternateDisplay": "0.30",
+    "Display": "0.30 AC",
+    "Value": "0.30",
+    "Code": "[acr_us]",
+    "Raw": 0.29843893544285305
+  },
+  "LeasedArea": {
+    "AlternateDisplay": "13,000",
+    "Display": "13,000 SF",
+    "Value": "13,000",
+    "Code": "[sft_i]",
+    "Raw": 13000
+  },
+  "UseableArea": null,
+  "MainSalesArea": null,
+  "OtherSalesArea": null,
+  "AncillarySalesArea": null,
+  "CeilingHeight": null,
+  "OfficeInUnit": null,
+  "UnitDriveIns": null,
+  "HasUnitDriveIns": null,
+  "NumberofUnitDriveIns": null,
+  "UnitDocks": null,
+  "HasUnitDocks": null,
+  "ExternalUnitDocks": null,
+  "InternalUnitDocks": null,
+  "Condition": null,
+  "BuildOutConditionId": null,
+  "LeedInteriors": null,
+  "LeedTypeId": null,
+  "DealType": "New Lease",
+  "LeaseDealTypeId": 1,
+  "LeaseStatus": "Executed",
+  "LeaseDealStatusId": 1,
+  "LeaseType": "Sublease",
+  "LeaseTypeId": 2,
+  "ServiceType": {
+    "DisplayValue": "Full Service",
+    "DisplayShortValue": "FS"
+  },
+  "ServiceTypeId": 7,
+  "SpaceType": "Sublet",
+  "SpaceTypeId": 3,
+  "SpaceUse": "Office",
+  "SpaceUseId": 1,
+  "UseClass": null,
+  "UseClassId": null,
+  "OwnerContactName": null,
+  "LandlordRepresentative": "Southcoast Reconstructionist H",
+  "TenantName": "The Children's School",
+  "TenantIndustry": null,
+  "TenantIndustryType": 0,
+  "TenantSIC": null,
+  "TenantSICId": null,
+  "TenantNAICS": null,
+  "TenantNAICSCode": null,
+  "TenantNAICSId": null,
+  "ResearcherCompanyContact": null,
+  "OwnerCompanyContact": null,
+  "BuildOut": null,
+  "BuildOutId": null,
+  "BuildOutStatus": "Shell Space",
+  "BuildOutStatusId": 2,
+  "Layout": null,
+  "SpaceLayoutId": null,
+  "EpcRating": null,
+  "EpcRatingId": null,
+  "CanEdit": false,
+  "CanDelete": false,
+  "IndustryTypeId": null,
+  "ExternalNote": null,
+  "InternalNote": null,
+  "Features": {
+    "Summary": "After Hours HVAC Available",
+    "Items": [
+      {
+        "Id": 344,
+        "Name": null
+      }
+    ]
+  },
+  "LandlordConcessions": {
+    "Summary": null,
+    "Items": []
+  },
+  "Floors": {
+    "Summary": "1st",
+    "SpacePositionSummary": null,
+    "Items": [
+      {
+        "Floor": "1st",
+        "FloorNameId": 24,
+        "FullFloor": null,
+        "FloorSortOrder": 10000,
+        "FloorCoverage": null,
+        "SpacePosition": null,
+        "SpacePositionIds": null
+      }
+    ]
+  },
+  "FreeRents": {
+    "FreeRentMethodType": 0,
+    "MonthsFree": null,
+    "Summary": null,
+    "Items": []
+  },
+  "Reviews": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseBreaks": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseTermOptions": {
+    "Items": []
+  },
+  "PropertyOperatingExpenses": {
+    "Summary": null,
+    "SummaryRaw": null,
+    "OperatingExpense": null,
+    "OperatingExpenseRaw": null,
+    "Taxes": null,
+    "TaxesRaw": null,
+    "Items": []
+  },
+  "LeaseDealOperatingExpenses": {
+    "TotalOperatingExpenses": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "HasVariableRateOperatingExpenses": false,
+    "Items": []
+  },
+  "RentEscalations": {
+    "EscalationTypes": null,
+    "Summary": null,
+    "Items": []
+  },
+  "TenantImprovements": {
+    "Allowance": null,
+    "AllowanceRate": null,
+    "Items": []
+  },
+  "SourceGroupTypes": {
+    "Items": [
+      {
+        "SortOrder": 1,
+        "SourceGroup": "Third Party",
+        "SourceGroupType": 4,
+        "SourceType": "Third Party - Landlord Rep",
+        "SourceTypeId": 7
+      }
+    ]
+  },
+  "TenantReps": {
+    "Items": []
+  },
+  "LeasingReps": {
+    "Items": [
+      {
+        "CompanyId": 39002,
+        "CompanyKey": "9j3q116",
+        "Name": "Karen A Sunday & Associates",
+        "RoleId": 0,
+        "Address": {
+          "BuildingNumber": "15",
+          "BuildingName": null,
+          "BuildingPark": null,
+          "Building": null,
+          "CityName": "Newport Beach",
+          "DeliveryAddress": "23 Corporate Plaza Dr, Suite 15",
+          "Subaddress": null,
+          "CrossStreetDescription": null,
+          "OneLine": "23 Corporate Plaza Dr, Newport Beach, CA 92660",
+          "AllLines": [
+            "23 Corporate Plaza Dr",
+            "Newport Beach, CA 92660"
+          ],
+          "Locality": "Newport Beach, CA",
+          "PostalCode": "92660",
+          "LocalityAndPostalCode": "Newport Beach, CA 92660",
+          "LocalityAndFullPostalCode": "Newport Beach, CA 92660-7911",
+          "PostalCodeAndLocality": "92660, Newport Beach, CA",
+          "CountryCode": "US",
+          "CountryName": "United States",
+          "Subdivision": null,
+          "SubdivisionCode": "CA",
+          "SubdivisionDescription": "California",
+          "RegionName": null,
+          "CountyName": "Orange",
+          "CityId": 29208,
+          "StateId": 5,
+          "StreetDirectionId": null,
+          "StreetName": "Corporate Plaza",
+          "StreetNumber": "23",
+          "StreetNumberEndRange": null,
+          "StreetSuffixId": null,
+          "StreetTypeId": 26
+        },
+        "AvailableInProfessionalDirectory": false,
+        "SortableAddress": null,
+        "DisplayAddress": null,
+        "PhoneNumbers": {
+          "Items": [
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(949) 632-7727",
+              "NumberRaw": "9496327727",
+              "Desc": "(p)"
+            },
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 3,
+              "Number": "(949) 737-1420",
+              "NumberRaw": "9497371420",
+              "Desc": "(f)"
+            }
+          ]
+        },
+        "Website": {
+          "Uri": "http://www.karensunday.com",
+          "HostName": "www.karensunday.com"
+        },
+        "Contacts": {
+          "Items": [
+            {
+              "PersonId": 333288,
+              "PersonKey": "8l09wq0",
+              "Name": "Karen Sunday",
+              "Title": "Karen A. Sunday & Associates, Inc., Broker",
+              "Role": null,
+              "RoleId": 0,
+              "AvailableInProfessionalDirectory": false,
+              "ExistsInEnterprise": null,
+              "IsBestLeasingContact": false,
+              "IsDedicatedRealEstateContact": false,
+              "PhoneNumbers": {
+                "Items": [
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 1,
+                    "Number": "(949) 632-7727",
+                    "NumberRaw": "9496327727",
+                    "Desc": "(p)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 2,
+                    "Number": "(949) 632-7727",
+                    "NumberRaw": "9496327727",
+                    "Desc": "(m)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 3,
+                    "Number": "(949) 737-1420",
+                    "NumberRaw": "9497371420",
+                    "Desc": "(f)"
+                  }
+                ]
+              },
+              "SortablePhoneNumbers": null,
+              "EmailAddress": "karen@karensunday.com",
+              "FaceTimeId": null,
+              "ManagerEmailAddress": null,
+              "Thumbnail": {
+                "Width": 83,
+                "Height": 110,
+                "AttachmentMasterId": 490482484,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/2kLUJ6c0I-zLC3Y2n75r2n-0qZIc2l4GDwySpOj18cA/105/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 32,
+                "AttachmentTypeDescription": "Primary Contact Photo",
+                "Description": "Primary Contact Photo",
+                "FileExtension": null,
+                "EncryptedUri": true
+              },
+              "SortOrder": 0,
+              "ContactMethods": null
+            }
+          ]
+        },
+        "InCoStarRealEstate": false,
+        "IndustryTypeId": null,
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 450,
+          "Height": 121,
+          "AttachmentMasterId": 16533086,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/BtyRGsVGlC7r_iTZyfyjTGNzN4ipmVC2WiI6bZ0u7M8/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": null,
+          "EncryptedUri": true
+        },
+        "CoStarResearchContact": null,
+        "DateAssumedRole": null,
+        "Suite": null,
+        "BuyerOrSellerType": null,
+        "PreviousActivity": null,
+        "ExistsInEnterprise": null,
+        "OwnerTypeId": null,
+        "OwnerSuperTypeId": null,
+        "OriginCountyCode": null,
+        "OwnerType": null,
+        "OwnerSuperType": null,
+        "OriginCountry": null,
+        "OriginType": null
+      }
+    ]
+  },
+  "LeaseDealId": 160370941,
+  "LeaseOriginId": 1,
+  "AclId": 0,
+  "OwnerContactId": null,
+  "OwnerContactKey": null,
+  "IsShared": false,
+  "_lease_deal_id": 160370941,
+  "_collected_at": "2025-08-22T16:59:35.312168"
+}

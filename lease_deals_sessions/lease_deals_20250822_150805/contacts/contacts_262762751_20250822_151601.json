@@ -1,0 +1,260 @@
+{
+  "_lease_deal_id": 262762751,
+  "_collected_at": "2025-08-22T15:16:01.922768",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 256120241,
+        "CompanyKey": "6tqf6ws",
+        "Name": "Business Center Partners Lp",
+        "DisplayAddress": {
+          "Lines": [
+            "4300 Von Karman Av",
+            "Newport Beach, CA 92660-2004"
+          ],
+          "Location": {
+            "Latitude": 33.663425,
+            "Longitude": -117.861367
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4300",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Av",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4300 Von Karman Av",
+          "Suite": null
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 43780,
+        "CompanyKey": "r4trqb3",
+        "Name": "PRES Companies",
+        "DisplayAddress": {
+          "Lines": [
+            "4350 Von Karman Ave, Suite 200",
+            "Newport Beach, CA 92660-2043"
+          ],
+          "Location": {
+            "Latitude": 33.664796,
+            "Longitude": -117.860876
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4350",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4350 Von Karman Ave",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 261-7737",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 442-1925",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://prescompanies.com/",
+          "HostName": "prescompanies.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 43780,
+              "CompanyKey": "r4trqb3",
+              "Name": "PRES Companies",
+              "DisplayAddress": {
+                "Lines": [
+                  "4350 Von Karman Ave, Suite 200",
+                  "Newport Beach, CA 92660-2043"
+                ],
+                "Location": {
+                  "Latitude": 33.664796,
+                  "Longitude": -117.860876
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4350",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4350 Von Karman Ave",
+                "Suite": "200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 261-7737",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 442-1925",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://prescompanies.com/",
+                "HostName": "prescompanies.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 417,
+                "Height": 417,
+                "AttachmentMasterId": 943594,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jTPQFizArTShr4LZ2y7p58_HnAGL9pkCDJqR01kJiUQ/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1740596,
+            "PersonKey": "w0n37cj",
+            "Name": "Holly Forsythe",
+            "Title": "Executive Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 283-0036",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 283-0036",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 442-1925",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "hforsythe@prescompanies.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 430,
+              "Height": 640,
+              "AttachmentMasterId": 381703102,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/ACPbWKXnHiwDUsmhC-21rjhZPoXcVfOqj7ZENKnkLKo/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 417,
+          "Height": 417,
+          "AttachmentMasterId": 943594,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jTPQFizArTShr4LZ2y7p58_HnAGL9pkCDJqR01kJiUQ/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "_lease_deal_id": 186379101,
+  "_collected_at": "2025-08-22T17:04:46.473130",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 64168381,
+        "CompanyKey": "jpzbe75",
+        "Name": "Manulife US Real Estate Investment Trust",
+        "DisplayAddress": {
+          "Lines": [
+            "51 Bras Basah Rd, Suite Level 11",
+            "189554",
+            "SGP"
+          ],
+          "Location": null,
+          "City": null,
+          "Subdivision": null,
+          "SubdivisionName": null,
+          "CountryCode": null,
+          "StreetNumber": "51",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Bras Basah",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": null,
+          "PostalCode": "189554",
+          "County": null,
+          "Country": "SGP",
+          "PoBox": null,
+          "DeliveryAddress": "51 Bras Basah Rd",
+          "Suite": "Level 11"
+        },
+        "PhoneNumbers": [],
+        "Website": {
+          "Uri": "https://www.manulifeusreit.sg/",
+          "HostName": "www.manulifeusreit.sg"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 200,
+          "Height": 200,
+          "AttachmentMasterId": 297836612,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/utdFLMxD1qQCUWcd4BQ3cQP-Zy-aiwE8boHKaTH29ho/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 477,
+        "NAICId": 995,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 605,
+        "CompanyKey": "ym7fxkt",
+        "Name": "CBRE",
+        "DisplayAddress": {
+          "Lines": [
+            "18565-18575 Jamboree Rd",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.6701347,
+            "Longitude": -117.8508778
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18565",
+          "StreetNumberEndRange": "18575",
+          "StreetDirection": null,
+          "StreetName": "Jamboree",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18565-18575 Jamboree Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 725-8500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 725-8545",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.cbre.com/",
+          "HostName": "www.cbre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1988720,
+            "PersonKey": "vlg52ed",
+            "Name": "Matt Didier",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 725-8431",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 500-5402",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "matt.didier@cbre.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 683,
+              "Height": 1024,
+              "AttachmentMasterId": 407247977,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/bFQnLGewCAbxQTAZD7JZSD7MN1yxZ_vnUPLdK4WzGc4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2017804,
+            "PersonKey": "sm4s4b7",
+            "Name": "Jake Stickel",
+            "Title": "Executive Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 725-8513",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 677-5185",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 725-8545",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "jacob.stickel@cbre.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 288,
+              "Height": 284,
+              "AttachmentMasterId": 453378020,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UGirf-XLoG8N4L2saqVlC3JDS9RmCK37QZN4xYQ-5fc/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 386570,
+            "PersonKey": "5kvw4qq",
+            "Name": "Rickey Warner",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 371-9250",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 624-9060",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "rick.warner@cbre.com",
+            "SortOrder": 3,
+            "Thumbnail": {
+              "Width": 876,
+              "Height": 1024,
+              "AttachmentMasterId": 379258571,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/eHJ3aTghtf1HTWMRMnIzG-nXE6sk9LhdRHRB0dM0Les/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          },
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 13039721,
+            "PersonKey": "33txjpe",
+            "Name": "Jessie Tichelaar",
+            "Title": "Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 725-8470",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 396-5076",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 725-8545",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "Jessie.Tichelaar@cbre.com",
+            "SortOrder": 4,
+            "Thumbnail": {
+              "Width": 760,
+              "Height": 1024,
+              "AttachmentMasterId": 407248777,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/wlvE7gXrtLv-vkmTcgUA7-W1tKArQdriHHOehKd7woI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 338,
+          "Height": 85,
+          "AttachmentMasterId": 429765097,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Sent from client.",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 89967221,
+        "CompanyKey": "2zwgvqb",
+        "Name": "Insight Global",
+        "DisplayAddress": {
+          "Lines": [
+            "3161 Michelson Dr, Suite 1000",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.6751681,
+            "Longitude": -117.8434112
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "3161",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Michelson",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "3161 Michelson Dr",
+          "Suite": "1000"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 975-1825",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://insightglobal.com/",
+          "HostName": "insightglobal.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 342,
+          "AttachmentMasterId": 520164244,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/vFUdfEHVZl-shxTrmoj1596u5w4Z9t3M06oY30uhDCE/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 25144131,
+        "CompanyKey": "7gjqwvx",
+        "Name": "Stream Realty Partners, LP",
+        "DisplayAddress": {
+          "Lines": [
+            "19200 Von Karman Ave, Suite 800",
+            "Irvine, CA 92612-8553"
+          ],
+          "Location": {
+            "Latitude": 33.6704194,
+            "Longitude": -117.858025
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "19200",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "19200 Von Karman Ave",
+          "Suite": "800"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 203-3030",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://streamrealty.com",
+          "HostName": "streamrealty.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 921,
+              "CompanyKey": "7gjqwvx",
+              "Name": "Savills",
+              "DisplayAddress": {
+                "Lines": [
+                  "520 Newport Center Dr, Suite 800",
+                  "Newport Beach, CA 92660-7020"
+                ],
+                "Location": {
+                  "Latitude": 33.6163743,
+                  "Longitude": -117.8711267
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "520 Newport Center Dr",
+                "Suite": "800"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 706-6600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 660-3556",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.savills.com",
+                "HostName": "www.savills.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 1024,
+                "AttachmentMasterId": 585420958,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 3870385,
+            "PersonKey": "kgcdlq8",
+            "Name": "Brett Kluewer",
+            "Title": "Senior Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 706-6647",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 330-8787",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "bkluewer@savills.us",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 683,
+              "AttachmentMasterId": 586543686,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Z-gF7z9DzF8x-Sy0Pfna3Y7AvYSVNZbT_L8yOWWI1p4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 316,
+          "AttachmentMasterId": 76107465,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-VquwNil8fmsifKTQqK60sKBWKn_CH93GDwKiWchiy8/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "_lease_deal_id": 203119781,
+  "_collected_at": "2025-08-22T17:05:00.956009",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 29960521,
+        "CompanyKey": "dxs9xml",
+        "Name": "Jn Holdings Llc",
+        "DisplayAddress": {
+          "Lines": [
+            "2808 Willis St",
+            "Santa Ana, CA 92705"
+          ],
+          "Location": {
+            "Latitude": 33.705495,
+            "Longitude": -117.848002
+          },
+          "City": "Santa Ana",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2808",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Willis                   ",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92705",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2808 Willis St",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 697-0177",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 29960521,
+              "CompanyKey": "dxs9xml",
+              "Name": "Jn Holdings Llc",
+              "DisplayAddress": {
+                "Lines": [
+                  "2808 Willis St",
+                  "Santa Ana, CA 92705"
+                ],
+                "Location": {
+                  "Latitude": 33.705495,
+                  "Longitude": -117.848002
+                },
+                "City": "Santa Ana",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2808",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Willis                   ",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92705",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2808 Willis St",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 697-0177",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2018",
+                "Month": "8",
+                "Full": "Aug 2018",
+                "Raw": "2018-08-01"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 67013721,
+            "PersonKey": "k8kn8w9",
+            "Name": "Amir Hashemian",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 697-0177",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "alan@dreamworksknitting.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 13801,
+        "CompanyKey": "m9pq04l",
+        "Name": "Lee & Associates Commercial Real Estate Service",
+        "DisplayAddress": {
+          "Lines": [
+            "9838 Research Dr",
+            "Irvine, CA 92618"
+          ],
+          "Location": {
+            "Latitude": 33.631675,
+            "Longitude": -117.727824
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "9838",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Research",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "BLDG #41",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "9838 Research Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 727-1200",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 727-1299",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.lee-associates.com/",
+          "HostName": "www.lee-associates.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 13801,
+              "CompanyKey": "m9pq04l",
+              "Name": "Lee & Associates Commercial Real Estate Service",
+              "DisplayAddress": {
+                "Lines": [
+                  "9838 Research Dr",
+                  "Irvine, CA 92618"
+                ],
+                "Location": {
+                  "Latitude": 33.631675,
+                  "Longitude": -117.727824
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "9838",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Research",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": "BLDG #41",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "9838 Research Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 727-1200",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 727-1299",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.lee-associates.com/",
+                "HostName": "www.lee-associates.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 862,
+                "Height": 262,
+                "AttachmentMasterId": 455389216,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/4nFa_hPLCyTrY5GXLONEV1fAE6N3JmIkGpA8SVXYdUg/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4176023,
+            "PersonKey": "0r0ms72",
+            "Name": "Skyler Serrano",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 790-3180",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 892-7666",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "sserrano@leeirvine.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 346,
+              "Height": 523,
+              "AttachmentMasterId": 455406428,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/bDN6Fb5URD1dUHa-aSXRXtxrj61rwwrqc45lSLmpF70/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 13801,
+              "CompanyKey": "m9pq04l",
+              "Name": "Lee & Associates Commercial Real Estate Service",
+              "DisplayAddress": {
+                "Lines": [
+                  "9838 Research Dr",
+                  "Irvine, CA 92618"
+                ],
+                "Location": {
+                  "Latitude": 33.631675,
+                  "Longitude": -117.727824
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "9838",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Research",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": "BLDG #41",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "9838 Research Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 727-1200",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 727-1299",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.lee-associates.com/",
+                "HostName": "www.lee-associates.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 862,
+                "Height": 262,
+                "AttachmentMasterId": 455389216,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/4nFa_hPLCyTrY5GXLONEV1fAE6N3JmIkGpA8SVXYdUg/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1929564,
+            "PersonKey": "2yqcvb9",
+            "Name": "Allen Basso",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 790-3130",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 293-1997",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 727-1299",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "abasso@leeirvine.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 343,
+              "Height": 522,
+              "AttachmentMasterId": 455402054,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/3R0Xgm-KoNYxnxKDJdCVmdPDHBG0dMOruimW2b2r3JA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 862,
+          "Height": 262,
+          "AttachmentMasterId": 455389216,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/4nFa_hPLCyTrY5GXLONEV1fAE6N3JmIkGpA8SVXYdUg/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 232250011,
+        "CompanyKey": "27m03e8",
+        "Name": "Mirion Technologies (GDS), Inc",
+        "DisplayAddress": {
+          "Lines": [
+            "25 Edelman, Suite 100",
+            "Irvine, CA 92618"
+          ],
+          "Location": {
+            "Latitude": 33.637886,
+            "Longitude": -117.73645
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "25",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Edelman",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "25 Edelman",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 32191,
+        "CompanyKey": "jyjchs4",
+        "Name": "Colliers",
+        "DisplayAddress": {
+          "Lines": [
+            "3 Park Plaza, Suite 1200",
+            "Irvine, CA 92614"
+          ],
+          "Location": {
+            "Latitude": 33.677492,
+            "Longitude": -117.838458
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "3",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Park Plaza",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "3 Park Plaza",
+          "Suite": "1200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 724-5500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 724-5600",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.colliers.com/",
+          "HostName": "www.colliers.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 32191,
+              "CompanyKey": "jyjchs4",
+              "Name": "Colliers",
+              "DisplayAddress": {
+                "Lines": [
+                  "3 Park Plaza, Suite 1200",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.677492,
+                  "Longitude": -117.838458
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "3",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park Plaza",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "3 Park Plaza",
+                "Suite": "1200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 724-5500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 724-5600",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.colliers.com/",
+                "HostName": "www.colliers.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 584,
+                "AttachmentMasterId": 589794131,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/AkDe-FU_dZ3WmFkhzaoPLPZGk-aIjquhAUOb1fu5Irk/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 377545,
+            "PersonKey": "kpp3k6c",
+            "Name": "Chuck Wilson",
+            "Title": "Senior Executive Vice President, Industrial",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 724-5502",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 624-7023",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 724-5600",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "chuck.wilson@colliers.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 928,
+              "Height": 928,
+              "AttachmentMasterId": 272035177,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/f60apE0MljvrTLE_LrOJ86vCp9XPAMOT1DZOTV3gW5E/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 32191,
+              "CompanyKey": "jyjchs4",
+              "Name": "Colliers",
+              "DisplayAddress": {
+                "Lines": [
+                  "3 Park Plaza, Suite 1200",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.677492,
+                  "Longitude": -117.838458
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "3",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park Plaza",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "3 Park Plaza",
+                "Suite": "1200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 724-5500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 724-5600",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.colliers.com/",
+                "HostName": "www.colliers.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 584,
+                "AttachmentMasterId": 589794131,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/AkDe-FU_dZ3WmFkhzaoPLPZGk-aIjquhAUOb1fu5Irk/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4416490,
+            "PersonKey": "cl31j8d",
+            "Name": "Brian Chastain",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 724-5520",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 636-8938",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 724-5600",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "brian.chastain@colliers.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 144,
+              "Height": 144,
+              "AttachmentMasterId": 20973199,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/S5RuCvRpRWPpoD0SE_Cn7UAcIiIyQakkG4It7yI6cHg/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 584,
+          "AttachmentMasterId": 589794131,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/AkDe-FU_dZ3WmFkhzaoPLPZGk-aIjquhAUOb1fu5Irk/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

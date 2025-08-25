@@ -1,0 +1,732 @@
+{
+  "_lease_deal_id": 175435561,
+  "_collected_at": "2025-08-22T17:05:03.615276",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 124481751,
+        "CompanyKey": "wlz7thj",
+        "Name": "16531 Scientific Way Llc",
+        "DisplayAddress": {
+          "Lines": [
+            "9850 Irvine Center Dr",
+            "Irvine, CA 92618"
+          ],
+          "Location": {
+            "Latitude": 33.63118,
+            "Longitude": -117.731057
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "9850",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Irvine Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "9850 Irvine Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 679-6880",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 124481751,
+              "CompanyKey": "wlz7thj",
+              "Name": "16531 Scientific Way Llc",
+              "DisplayAddress": {
+                "Lines": [
+                  "9850 Irvine Center Dr",
+                  "Irvine, CA 92618"
+                ],
+                "Location": {
+                  "Latitude": 33.63118,
+                  "Longitude": -117.731057
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "9850",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Irvine Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "9850 Irvine Center Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 679-6880",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2018",
+                "Month": "11",
+                "Full": "Nov 2018",
+                "Raw": "2018-11-07"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 72210181,
+            "PersonKey": "2bwng09",
+            "Name": "Jeffrey S. Osborn",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 679-6880",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 627283,
+        "CompanyKey": "y5yfxes",
+        "Name": "Madison Street Partners",
+        "DisplayAddress": {
+          "Lines": [
+            "4100 MacArthur Blvd, Suite 350",
+            "Newport Beach, CA 92660-2069"
+          ],
+          "Location": {
+            "Latitude": 33.6632582,
+            "Longitude": -117.862437
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4100",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "MacArthur",
+          "StreetType": "Blvd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4100 MacArthur Blvd",
+          "Suite": "350"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 585-9865",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 468-2231",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.madisonstreetpartners.net",
+          "HostName": "www.madisonstreetpartners.net"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 627283,
+              "CompanyKey": "y5yfxes",
+              "Name": "Madison Street Partners",
+              "DisplayAddress": {
+                "Lines": [
+                  "4100 MacArthur Blvd, Suite 350",
+                  "Newport Beach, CA 92660-2069"
+                ],
+                "Location": {
+                  "Latitude": 33.6632582,
+                  "Longitude": -117.862437
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4100",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "MacArthur",
+                "StreetType": "Blvd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4100 MacArthur Blvd",
+                "Suite": "350"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 585-9865",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 468-2231",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.madisonstreetpartners.net",
+                "HostName": "www.madisonstreetpartners.net"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 400,
+                "Height": 160,
+                "AttachmentMasterId": 947023,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/SVneHRw7Z5JVsKXTUCEiOK1K7S0F2MSgTyE71fUz4H4/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2290497,
+            "PersonKey": "c839l3f",
+            "Name": "Greg O. Endsley, CPM, CCIM",
+            "Title": "Partner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 397-4526",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 397-4526",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 468-2234",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "gendsley@madisonstreetpartners.net",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 293,
+              "Height": 437,
+              "AttachmentMasterId": 461773183,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/pZ6ADMUyQkbVHYdgTrB9nVNHzD2L_U0X1DsIci7xLS4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 400,
+          "Height": 160,
+          "AttachmentMasterId": 947023,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/SVneHRw7Z5JVsKXTUCEiOK1K7S0F2MSgTyE71fUz4H4/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 182380231,
+        "CompanyKey": "sm7z5z5",
+        "Name": "Review Wave, LLC",
+        "DisplayAddress": {
+          "Lines": [
+            "16531 Scientific Way",
+            "Irvine, CA 92618"
+          ],
+          "Location": {
+            "Latitude": 33.630218,
+            "Longitude": -117.732785
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "16531",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Scientific",
+          "StreetType": "Way",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "16531 Scientific Way",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(800) 563-0469",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.reviewwave.com/",
+          "HostName": "www.reviewwave.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 182380231,
+              "CompanyKey": "sm7z5z5",
+              "Name": "Review Wave, LLC",
+              "DisplayAddress": {
+                "Lines": [
+                  "16531 Scientific Way",
+                  "Irvine, CA 92618"
+                ],
+                "Location": {
+                  "Latitude": 33.630218,
+                  "Longitude": -117.732785
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "16531",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Scientific",
+                "StreetType": "Way",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "16531 Scientific Way",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(800) 563-0469",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.reviewwave.com/",
+                "HostName": "www.reviewwave.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 224,
+                "Height": 95,
+                "AttachmentMasterId": 374216095,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LTS8T6j3uJbRqJLoOl2PBfNVaiTz8hK060qArZEV4Nk/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 499,
+              "NAICId": 1025,
+              "IndustryTypeId": 12,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 158799511,
+            "PersonKey": "xs6ht0n",
+            "Name": "Gianna Cipollone",
+            "Title": "Chief Operating Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(800) 563-0469",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 283,
+              "Height": 378,
+              "AttachmentMasterId": 374216577,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UvJaSk0KMFuPWsVFzNv6-OOlu89suCMj2VhC99LvHCM/114/image.png",
+              "ContentType": "image/png",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "PNG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 224,
+          "Height": 95,
+          "AttachmentMasterId": 374216095,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LTS8T6j3uJbRqJLoOl2PBfNVaiTz8hK060qArZEV4Nk/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 499,
+        "NAICId": 1025,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 13800,
+        "CompanyKey": "wggz6kj",
+        "Name": "Lee & Associates Commercial Real Estate Service",
+        "DisplayAddress": {
+          "Lines": [
+            "1004 W Taft Ave, Suite 150",
+            "Orange, CA 92865-4143"
+          ],
+          "Location": {
+            "Latitude": 33.815164,
+            "Longitude": -117.863046
+          },
+          "City": "Orange",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1004",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "Taft",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92865",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1004 W Taft Ave",
+          "Suite": "150"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 647-9100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 543-5285",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.lee-associates.com/",
+          "HostName": "www.lee-associates.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 13800,
+              "CompanyKey": "wggz6kj",
+              "Name": "Lee & Associates Commercial Real Estate Service",
+              "DisplayAddress": {
+                "Lines": [
+                  "1004 W Taft Ave, Suite 150",
+                  "Orange, CA 92865-4143"
+                ],
+                "Location": {
+                  "Latitude": 33.815164,
+                  "Longitude": -117.863046
+                },
+                "City": "Orange",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1004",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "Taft",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92865",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1004 W Taft Ave",
+                "Suite": "150"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 647-9100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 543-5285",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.lee-associates.com/",
+                "HostName": "www.lee-associates.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 862,
+                "Height": 262,
+                "AttachmentMasterId": 455389216,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/4nFa_hPLCyTrY5GXLONEV1fAE6N3JmIkGpA8SVXYdUg/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2212009,
+            "PersonKey": "ny66ywq",
+            "Name": "Jeff Gahagan, SIOR",
+            "Title": "Principal - Industrial",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 564-7174",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 294-0409",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 543-5285",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "jgahagan@lee-associates.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 819,
+              "Height": 1024,
+              "AttachmentMasterId": 420647873,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/sadx1MXEavR0-ZwpZ7ja7LjaLTltUv3FAXWGG1kMGOw/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 862,
+          "Height": 262,
+          "AttachmentMasterId": 455389216,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/4nFa_hPLCyTrY5GXLONEV1fAE6N3JmIkGpA8SVXYdUg/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

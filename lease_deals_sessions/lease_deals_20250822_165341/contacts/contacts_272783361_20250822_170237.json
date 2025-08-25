@@ -1,0 +1,658 @@
+{
+  "_lease_deal_id": 272783361,
+  "_collected_at": "2025-08-22T17:02:37.724745",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39047,
+        "CompanyKey": "62e2tcs",
+        "Name": "The Irvine Company",
+        "DisplayAddress": {
+          "Lines": [
+            "550 Newport Center Dr",
+            "Newport Beach, CA 92660-7010"
+          ],
+          "Location": {
+            "Latitude": 33.616647,
+            "Longitude": -117.871747
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "550",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "A-B",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "550 Newport Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 720-2122",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompany.com/",
+          "HostName": "www.irvinecompany.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 600,
+          "Height": 60,
+          "AttachmentMasterId": 428789307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zDfWJ7fy-Gt5U7yddhDdSvJwXeXGcbgXckpbZBKn15Y/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 605,
+        "CompanyKey": "ym7fxkt",
+        "Name": "CBRE",
+        "DisplayAddress": {
+          "Lines": [
+            "18565-18575 Jamboree Rd",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.6701347,
+            "Longitude": -117.8508778
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18565",
+          "StreetNumberEndRange": "18575",
+          "StreetDirection": null,
+          "StreetName": "Jamboree",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18565-18575 Jamboree Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 725-8500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 725-8545",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.cbre.com/",
+          "HostName": "www.cbre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2153873,
+            "PersonKey": "dmdpzgh",
+            "Name": "Cameran Lindee",
+            "Title": "First Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 725-8653",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 473-2021",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 725-8545",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "cameran.lindee@cbre.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 512,
+              "Height": 511,
+              "AttachmentMasterId": 458749666,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/58mUVknA8qM_o_6VRiHCLidVJvF7KRQ3rmU68RMbCyI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 338,
+          "Height": 85,
+          "AttachmentMasterId": 429765097,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Sent from client.",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 291823361,
+        "CompanyKey": "ptkp02s",
+        "Name": "American Home Loans",
+        "DisplayAddress": {
+          "Lines": [
+            "4 Park Plaza, Suite 730",
+            "Irvine, CA 92614"
+          ],
+          "Location": {
+            "Latitude": 33.678269,
+            "Longitude": -117.837726
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Park Plaza",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": "216",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4 Park Plaza",
+          "Suite": "730"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(844) 285-2711",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://ahlconnect.mymortgage-online.com/",
+          "HostName": "ahlconnect.mymortgage-online.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 291823361,
+              "CompanyKey": "ptkp02s",
+              "Name": "American Home Loans",
+              "DisplayAddress": {
+                "Lines": [
+                  "4 Park Plaza, Suite 730",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.678269,
+                  "Longitude": -117.837726
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park Plaza",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": "216",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4 Park Plaza",
+                "Suite": "730"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(844) 285-2711",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://ahlconnect.mymortgage-online.com/",
+                "HostName": "ahlconnect.mymortgage-online.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 263,
+                "Height": 60,
+                "AttachmentMasterId": 573722305,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UmIdkLDBWIY-WpwDfqv_IxKCGCH8CC_e3qoHcdwAUmo/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 460,
+              "NAICId": 970,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 238692351,
+            "PersonKey": "f37cnmr",
+            "Name": "Brent McElwee",
+            "Title": "President  NMLS#290501",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(844) 285-2711",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 263,
+          "Height": 60,
+          "AttachmentMasterId": 573722305,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UmIdkLDBWIY-WpwDfqv_IxKCGCH8CC_e3qoHcdwAUmo/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 460,
+        "NAICId": 970,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 145874,
+        "CompanyKey": "1xhte77",
+        "Name": "ORION Property Partners, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "2010 Main St, Suite 340",
+            "Irvine, CA 92614-7203"
+          ],
+          "Location": {
+            "Latitude": 33.6836817,
+            "Longitude": -117.8517002
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2010",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Main",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2010 Main St",
+          "Suite": "340"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 721-6981",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 721-6989",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://orionpropertypartners.com/",
+          "HostName": "orionpropertypartners.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 145874,
+              "CompanyKey": "1xhte77",
+              "Name": "ORION Property Partners, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "2010 Main St, Suite 340",
+                  "Irvine, CA 92614-7203"
+                ],
+                "Location": {
+                  "Latitude": 33.6836817,
+                  "Longitude": -117.8517002
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2010",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Main",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2010 Main St",
+                "Suite": "340"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 721-6981",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 721-6989",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://orionpropertypartners.com/",
+                "HostName": "orionpropertypartners.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 963,
+                "AttachmentMasterId": 943182,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/aWu2DoV5m1dxw5z04r6L1lgkTPVZmIoM2KpcPLhjWo4/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 386617,
+            "PersonKey": "mttqdxj",
+            "Name": "Barry Gail",
+            "Title": "Partner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 290-3051",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 290-3051",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 721-6989",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "barryg@oppre.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 150,
+              "Height": 200,
+              "AttachmentMasterId": 16515165,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dI9Kls4bzEHIwoFklKMVLpa4JZJ9qYd30LHTZ6qYw2I/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 963,
+          "AttachmentMasterId": 943182,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/aWu2DoV5m1dxw5z04r6L1lgkTPVZmIoM2KpcPLhjWo4/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "_lease_deal_id": 274878351,
+  "_collected_at": "2025-08-22T17:05:06.235172",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 48446481,
+        "CompanyKey": "e3rv5nm",
+        "Name": "Brighton Investment Llc",
+        "DisplayAddress": {
+          "Lines": [
+            "17506 Colima Rd",
+            "Rowland Heights, CA 91748"
+          ],
+          "Location": {
+            "Latitude": 33.9901919,
+            "Longitude": -117.9240505
+          },
+          "City": "Rowland Heights",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17506",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Colima",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "91748",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17506 Colima Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(626) 912-0688",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 48446481,
+              "CompanyKey": "e3rv5nm",
+              "Name": "Brighton Investment Llc",
+              "DisplayAddress": {
+                "Lines": [
+                  "17506 Colima Rd",
+                  "Rowland Heights, CA 91748"
+                ],
+                "Location": {
+                  "Latitude": 33.9901919,
+                  "Longitude": -117.9240505
+                },
+                "City": "Rowland Heights",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17506",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Colima",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "91748",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17506 Colima Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(626) 912-0688",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2015",
+                "Month": "6",
+                "Full": "Jun 2015",
+                "Raw": "2015-06-24"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 11868361,
+            "PersonKey": "qdygmky",
+            "Name": "Benson Liao",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(626) 912-0688",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 76797711,
+        "CompanyKey": "ksmwy99",
+        "Name": "Pacific Sterling Realty",
+        "DisplayAddress": {
+          "Lines": [
+            "980 Roosevelt Ave, Suite 220",
+            "Irvine, CA 92620"
+          ],
+          "Location": {
+            "Latitude": 33.6935444,
+            "Longitude": -117.7655021
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "980",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Roosevelt",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92620",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "980 Roosevelt Ave",
+          "Suite": "220"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 222-9911",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 76797711,
+              "CompanyKey": "ksmwy99",
+              "Name": "Pacific Sterling Realty",
+              "DisplayAddress": {
+                "Lines": [
+                  "980 Roosevelt Ave, Suite 220",
+                  "Irvine, CA 92620"
+                ],
+                "Location": {
+                  "Latitude": 33.6935444,
+                  "Longitude": -117.7655021
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "980",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Roosevelt",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92620",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "980 Roosevelt Ave",
+                "Suite": "220"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 222-9911",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 372,
+                "Height": 501,
+                "AttachmentMasterId": 552797614,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/YXZ39ntiC3zskvjIlcovU3VP9sWuhp2RpO1PlzHL2Ts/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 43484031,
+            "PersonKey": "0hnesj0",
+            "Name": "Sunnie Guo",
+            "Title": "Broker Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 222-9911",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(626) 688-1901",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "sunnie@psrealtyca.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 216,
+              "Height": 173,
+              "AttachmentMasterId": 550270826,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/0DeZY6Y2EkQbe9ZYnsgz9HyTaD_l-O5-yiiOIlqcaS4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 372,
+          "Height": 501,
+          "AttachmentMasterId": 552797614,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/YXZ39ntiC3zskvjIlcovU3VP9sWuhp2RpO1PlzHL2Ts/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "_lease_deal_id": 189636501,
+  "_collected_at": "2025-08-22T15:19:27.875087",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 32142106,
+        "CompanyKey": "5rln2wp",
+        "Name": "Samtam USA, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17910 Sky Park Cir, Suite 104",
+            "Irvine, CA 92614"
+          ],
+          "Location": {
+            "Latitude": 33.69038,
+            "Longitude": -117.86085
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17910",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17910 Sky Park Cir",
+          "Suite": "104"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 851-5300",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 32142106,
+              "CompanyKey": "5rln2wp",
+              "Name": "Samtam USA, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17910 Sky Park Cir, Suite 104",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.69038,
+                  "Longitude": -117.86085
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17910",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17910 Sky Park Cir",
+                "Suite": "104"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 851-5300",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "4",
+                "Full": "Apr 2020",
+                "Raw": "2020-04-29"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 100578931,
+            "PersonKey": "b95w5nc",
+            "Name": "Sang Duck Yoo",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 851-5300",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 9881,
+        "CompanyKey": "4zq24gk",
+        "Name": "Marcus & Millichap",
+        "DisplayAddress": {
+          "Lines": [
+            "1900 Avenue of the Stars, Suite 2000",
+            "Los Angeles, CA 90067"
+          ],
+          "Location": {
+            "Latitude": 34.0604458,
+            "Longitude": -118.416411
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1900",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Avenue of the Stars",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90067",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1900 Avenue of the Stars",
+          "Suite": "2000"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(213) 943-1800",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(213) 688-7757",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://marcusmillichap.com/",
+          "HostName": "marcusmillichap.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 1349,
+              "CompanyKey": "4zq24gk",
+              "Name": "Newmark",
+              "DisplayAddress": {
+                "Lines": [
+                  "18401 Von Karman Ave, Suite 150",
+                  "Irvine, CA 92612-1542"
+                ],
+                "Location": {
+                  "Latitude": 33.6772346,
+                  "Longitude": -117.8540039
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18401",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18401 Von Karman Ave",
+                "Suite": "150"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 608-2000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 608-2003",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.nmrk.com/",
+                "HostName": "www.nmrk.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 160,
+                "AttachmentMasterId": 432290633,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5675317,
+            "PersonKey": "xjpvxmp",
+            "Name": "Brent Koo",
+            "Title": "Senior Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 608-2090",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(213) 503-0606",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "brent.koo@nmrk.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 986,
+              "Height": 868,
+              "AttachmentMasterId": 603427495,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/3J-pAEulO2xD2994S60jLVL9wzmDoSgbNyEKRkcrMxI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 1344,
+              "CompanyKey": "4zq24gk",
+              "Name": "Newmark",
+              "DisplayAddress": {
+                "Lines": [
+                  "555 S Flower St",
+                  "Los Angeles, CA 90071-2300"
+                ],
+                "Location": {
+                  "Latitude": 34.0507928,
+                  "Longitude": -118.257574
+                },
+                "City": "Los Angeles",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "555",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "S",
+                "StreetName": "Flower",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "90071",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "555 S Flower St",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(213) 596-2222",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(213) 488-0819",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.nmrk.com/",
+                "HostName": "www.nmrk.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 160,
+                "AttachmentMasterId": 432290633,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 13882011,
+            "PersonKey": "3gyfple",
+            "Name": "Lex Yoo",
+            "Title": "Senior Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(213) 596-2019",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(213) 537-9691",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "lex.yoo@nmrk.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 969,
+              "AttachmentMasterId": 610434929,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zygfxubSb8trStOzkXr2lKud9IXg-kD9uzNI0lvd1PE/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 287,
+          "AttachmentMasterId": 587840083,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/QJIjx1zh5DIup3ZZZQVi9_wgzi4cXJmlyDZkaK65QaA/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

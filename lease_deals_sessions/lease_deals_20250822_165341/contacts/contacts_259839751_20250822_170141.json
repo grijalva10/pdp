@@ -1,0 +1,710 @@
+{
+  "_lease_deal_id": 259839751,
+  "_collected_at": "2025-08-22T17:01:41.273530",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 509561,
+        "CompanyKey": "0r4y342",
+        "Name": "The Praedium Group",
+        "DisplayAddress": {
+          "Lines": [
+            "733 Third Ave, Suite 24th Floor",
+            "New York, NY 10017"
+          ],
+          "Location": {
+            "Latitude": 40.7529755,
+            "Longitude": -73.9723564
+          },
+          "City": "New York",
+          "Subdivision": "NY",
+          "SubdivisionName": "New York",
+          "CountryCode": "US",
+          "StreetNumber": "733",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Third",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": "1",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "NY",
+          "PostalCode": "10017",
+          "County": "New York",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "733 Third Ave",
+          "Suite": "24th Floor"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(212) 224-5600",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(212) 224-5698",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.praediumgroup.com",
+          "HostName": "www.praediumgroup.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 509561,
+              "CompanyKey": "0r4y342",
+              "Name": "The Praedium Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "733 Third Ave, Suite 24th Floor",
+                  "New York, NY 10017"
+                ],
+                "Location": {
+                  "Latitude": 40.7529755,
+                  "Longitude": -73.9723564
+                },
+                "City": "New York",
+                "Subdivision": "NY",
+                "SubdivisionName": "New York",
+                "CountryCode": "US",
+                "StreetNumber": "733",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Third",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": "1",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "NY",
+                "PostalCode": "10017",
+                "County": "New York",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "733 Third Ave",
+                "Suite": "24th Floor"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(212) 224-5600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(212) 224-5698",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.praediumgroup.com",
+                "HostName": "www.praediumgroup.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2013",
+                "Month": "10",
+                "Full": "Oct 2013",
+                "Raw": "2013-10-22"
+              },
+              "LogoImage": {
+                "Width": 200,
+                "Height": 200,
+                "AttachmentMasterId": 281918906,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/6AwnOeGkUhu4X69kkHcxMFDirQUSpe8iNnrGPV5Bwwg/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 474,
+              "NAICId": 992,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 1900313,
+            "PersonKey": "4rrpw0h",
+            "Name": "Russell L. Appel",
+            "Title": "Founding Principal",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(212) 224-5666",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(212) 224-5698",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "rappel@praediumgroup.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 422,
+              "Height": 600,
+              "AttachmentMasterId": 420139083,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/ICo3AE2mQKglNzqnpKZl51xOpyrSQTIoXuKo0HQUhbw/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 200,
+          "Height": 200,
+          "AttachmentMasterId": 281918906,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/6AwnOeGkUhu4X69kkHcxMFDirQUSpe8iNnrGPV5Bwwg/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 474,
+        "NAICId": 992,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 605,
+        "CompanyKey": "ym7fxkt",
+        "Name": "CBRE",
+        "DisplayAddress": {
+          "Lines": [
+            "18565-18575 Jamboree Rd",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.6701347,
+            "Longitude": -117.8508778
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18565",
+          "StreetNumberEndRange": "18575",
+          "StreetDirection": null,
+          "StreetName": "Jamboree",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18565-18575 Jamboree Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 725-8500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 725-8545",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.cbre.com/",
+          "HostName": "www.cbre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 378445,
+            "PersonKey": "rdv50r2",
+            "Name": "John Weiner",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 809-3668",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 725-8545",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "john.weiner@cbre.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 125,
+              "Height": 125,
+              "AttachmentMasterId": 535180505,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/wedHaJHKXIdV7tKbDDxXlSqW84nicKAp6XSRwZ7JHIc/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "ym7fxkt",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2219694,
+            "PersonKey": "n74l79n",
+            "Name": "Justin Hill",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 809-4064",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 290-5727",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 371-9333",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "justin.hill@cbre.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 683,
+              "Height": 1024,
+              "AttachmentMasterId": 378775095,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/ImmjxUSDyrPt4LWkWSgMRFBnPK2QD-uavqRa3MCf5mU/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 338,
+          "Height": 85,
+          "AttachmentMasterId": 429765097,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Sent from client.",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 263353711,
+        "CompanyKey": "ldklqgd",
+        "Name": "The Penta Building Group",
+        "DisplayAddress": {
+          "Lines": [
+            "2030 Main St, Suite 200",
+            "Irvine, CA 92614-7219"
+          ],
+          "Location": {
+            "Latitude": 33.6831628,
+            "Longitude": -117.8531887
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2030",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Main",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2030 Main St",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 234-6456",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.pentabldggroup.com/",
+          "HostName": "www.pentabldggroup.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 30659734,
+              "CompanyKey": "ldklqgd",
+              "Name": "The PENTA Building Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "181 E Warm Springs Rd, Suite 100",
+                  "Las Vegas, NV 89119-4101"
+                ],
+                "Location": {
+                  "Latitude": 36.055743,
+                  "Longitude": -115.163642
+                },
+                "City": "Las Vegas",
+                "Subdivision": "NV",
+                "SubdivisionName": "Nevada",
+                "CountryCode": "US",
+                "StreetNumber": "181",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "E",
+                "StreetName": "Warm Springs",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "NV",
+                "PostalCode": "89119",
+                "County": "Clark",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "181 E Warm Springs Rd",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(702) 614-1678",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.pentabldggroup.com/",
+                "HostName": "www.pentabldggroup.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 220,
+                "Height": 139,
+                "AttachmentMasterId": 538810569,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/W-CGyr7LOs_yscZdLfzy-bfu2uF4jD6zWx2ax45zt7o/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 570,
+              "NAICId": 300,
+              "IndustryTypeId": 10,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 62467261,
+            "PersonKey": "mmf8xhj",
+            "Name": "Jeff Ehret",
+            "Title": "Chairman and Founder",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(213) 784-0010",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 700,
+              "Height": 700,
+              "AttachmentMasterId": 538812114,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/gXYbyNzeOYWYoxrHMFSNwrINqz6y_DxdwQyIeclT5bs/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 220,
+          "Height": 139,
+          "AttachmentMasterId": 538810569,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/W-CGyr7LOs_yscZdLfzy-bfu2uF4jD6zWx2ax45zt7o/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

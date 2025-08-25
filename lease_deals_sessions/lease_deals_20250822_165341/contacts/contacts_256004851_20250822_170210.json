@@ -1,0 +1,661 @@
+{
+  "_lease_deal_id": 256004851,
+  "_collected_at": "2025-08-22T17:02:10.216849",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 2602,
+        "CompanyKey": "sq2g6c5",
+        "Name": "CBRE Investment Management",
+        "DisplayAddress": {
+          "Lines": [
+            "601 S Figueroa St, Suite 4900",
+            "Los Angeles, CA 90017"
+          ],
+          "Location": {
+            "Latitude": 34.0509816,
+            "Longitude": -118.2593176
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "601",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "S",
+          "StreetName": "Figueroa",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90017",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "601 S Figueroa St",
+          "Suite": "4900"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(213) 683-4200",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(213) 683-4201",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.cbreim.com/",
+          "HostName": "www.cbreim.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 215,
+          "AttachmentMasterId": 371533275,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/nMvOafTWkcsZibf8_4LOatW5KA6egReTfWk5G4HFEzI/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 455843,
+        "CompanyKey": "16ybec5",
+        "Name": "JLL",
+        "DisplayAddress": {
+          "Lines": [
+            "17877 Von Karman Ave, Suite 500",
+            "Irvine, CA 92614-6213"
+          ],
+          "Location": {
+            "Latitude": 33.685553,
+            "Longitude": -117.848014
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17877",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": "Main",
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17877 Von Karman Ave",
+          "Suite": "500"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 885-2900",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 885-2901",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.us.jll.com/",
+          "HostName": "www.us.jll.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 455843,
+              "CompanyKey": "16ybec5",
+              "Name": "JLL",
+              "DisplayAddress": {
+                "Lines": [
+                  "17877 Von Karman Ave, Suite 500",
+                  "Irvine, CA 92614-6213"
+                ],
+                "Location": {
+                  "Latitude": 33.685553,
+                  "Longitude": -117.848014
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17877",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": "Main",
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17877 Von Karman Ave",
+                "Suite": "500"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 885-2900",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 885-2901",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.us.jll.com/",
+                "HostName": "www.us.jll.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 640,
+                "Height": 258,
+                "AttachmentMasterId": 470344772,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DRQoiAmPk-9bllVvbZ3y65Mceu7DGvKA5KmqsdTiwHw/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4219775,
+            "PersonKey": "h9cey60",
+            "Name": "Jason Lantgen",
+            "Title": "Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 885-2946",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 885-2901",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "jason.lantgen@am.jll.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 396,
+              "Height": 355,
+              "AttachmentMasterId": 470237352,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/r7Tnf5T2B_VyZuIqmPGvaRF7MJ-d8fbak3QX6LzXG1k/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 921,
+              "CompanyKey": "16ybec5",
+              "Name": "Savills",
+              "DisplayAddress": {
+                "Lines": [
+                  "520 Newport Center Dr, Suite 800",
+                  "Newport Beach, CA 92660-7020"
+                ],
+                "Location": {
+                  "Latitude": 33.6163743,
+                  "Longitude": -117.8711267
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "520 Newport Center Dr",
+                "Suite": "800"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 706-6600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 660-3556",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.savills.com",
+                "HostName": "www.savills.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 1024,
+                "AttachmentMasterId": 585420958,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5348948,
+            "PersonKey": "g6078zw",
+            "Name": "Scott Wetzel",
+            "Title": "Executive Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 885-2994",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 433-9283",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 885-2901",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "swetzel@savills.us",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 653,
+              "Height": 864,
+              "AttachmentMasterId": 434818510,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/fifE5mTG_8mGF6RzC7dzJNqnLVuc_28K4iuc6BzHWo4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 640,
+          "Height": 258,
+          "AttachmentMasterId": 470344772,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DRQoiAmPk-9bllVvbZ3y65Mceu7DGvKA5KmqsdTiwHw/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 253375731,
+        "CompanyKey": "ygr7f9t",
+        "Name": "Max Market Pros",
+        "DisplayAddress": {
+          "Lines": [
+            "2600 Michelson Dr, Suite 1600",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.6737829,
+            "Longitude": -117.8503483
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2600",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Michelson",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2600 Michelson Dr",
+          "Suite": "1600"
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 567,
+        "NAICId": 1141,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 1349,
+        "CompanyKey": "j2dx927",
+        "Name": "Newmark",
+        "DisplayAddress": {
+          "Lines": [
+            "18401 Von Karman Ave, Suite 150",
+            "Irvine, CA 92612-1542"
+          ],
+          "Location": {
+            "Latitude": 33.6772346,
+            "Longitude": -117.8540039
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18401",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18401 Von Karman Ave",
+          "Suite": "150"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 608-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 608-2003",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.nmrk.com/",
+          "HostName": "www.nmrk.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 1349,
+              "CompanyKey": "j2dx927",
+              "Name": "Newmark",
+              "DisplayAddress": {
+                "Lines": [
+                  "18401 Von Karman Ave, Suite 150",
+                  "Irvine, CA 92612-1542"
+                ],
+                "Location": {
+                  "Latitude": 33.6772346,
+                  "Longitude": -117.8540039
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18401",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18401 Von Karman Ave",
+                "Suite": "150"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 608-2000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 608-2003",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.nmrk.com/",
+                "HostName": "www.nmrk.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 160,
+                "AttachmentMasterId": 432290633,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 338762,
+            "PersonKey": "w5w7w4k",
+            "Name": "Jack E. McNutt",
+            "Title": "Executive Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 608-2009",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 637-3081",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 608-2003",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "jack.mcnutt@nmrk.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 961,
+              "Height": 1018,
+              "AttachmentMasterId": 284567948,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/px7aZLIUiMMUeez7LGorZBHwf9hoM_On_H93Sq8a9ik/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 160,
+          "AttachmentMasterId": 432290633,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

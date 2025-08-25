@@ -1,0 +1,7656 @@
+{
+    "spaceType": [
+        {
+            "value": 4,
+            "label": "Assignment"
+        },
+        {
+            "value": 9,
+            "label": "Coworking"
+        },
+        {
+            "value": 1,
+            "label": "Direct"
+        },
+        {
+            "value": 2,
+            "label": "Direct"
+        },
+        {
+            "value": 3,
+            "label": "Sublet"
+        }
+    ],
+    "propertyType": [
+        {
+            "value": 7,
+            "label": "Flex"
+        },
+        {
+            "value": 13,
+            "label": "Health Care"
+        },
+        {
+            "value": 16,
+            "label": "Homes"
+        },
+        {
+            "value": 1,
+            "label": "Hospitality"
+        },
+        {
+            "value": 2,
+            "label": "Industrial"
+        },
+        {
+            "value": 3,
+            "label": "Land"
+        },
+        {
+            "value": 11,
+            "label": "Multi-Family"
+        },
+        {
+            "value": 5,
+            "label": "Office"
+        },
+        {
+            "value": 15,
+            "label": "Residential"
+        },
+        {
+            "value": 6,
+            "label": "Retail"
+        },
+        {
+            "value": 12,
+            "label": "Shopping Center"
+        },
+        {
+            "value": 10,
+            "label": "Specialty"
+        },
+        {
+            "value": 8,
+            "label": "Sports & Entertainment"
+        },
+        {
+            "value": 31,
+            "label": "Student"
+        }
+    ],
+    "fundStatus": [
+        {
+            "value": 4,
+            "label": "Announced/Estimated"
+        },
+        {
+            "value": 1,
+            "label": "Closed"
+        },
+        {
+            "value": 6,
+            "label": "Evergreen"
+        },
+        {
+            "value": 13,
+            "label": "Fifth Close"
+        },
+        {
+            "value": 9,
+            "label": "First Close"
+        },
+        {
+            "value": 12,
+            "label": "Fourth Close"
+        },
+        {
+            "value": 2,
+            "label": "Liquidated"
+        },
+        {
+            "value": 8,
+            "label": "Listed"
+        },
+        {
+            "value": 3,
+            "label": "Open Ended"
+        },
+        {
+            "value": 7,
+            "label": "Raising"
+        },
+        {
+            "value": 10,
+            "label": "Second Close"
+        },
+        {
+            "value": 5,
+            "label": "Semi-Open Ended"
+        },
+        {
+            "value": 14,
+            "label": "Sixth Close"
+        },
+        {
+            "value": 11,
+            "label": "Third Close"
+        }
+    ],
+    "fundStructure": [
+        {
+            "value": 1,
+            "label": "Commingled"
+        },
+        {
+            "value": 2,
+            "label": "Separately Managed Account"
+        }
+    ],
+    "fundStrategy": [
+        {
+            "value": 9,
+            "label": "Co-Investment"
+        },
+        {
+            "value": 3,
+            "label": "Core"
+        },
+        {
+            "value": 5,
+            "label": "Core-Plus"
+        },
+        {
+            "value": 4,
+            "label": "Debt"
+        },
+        {
+            "value": 8,
+            "label": "Distressed"
+        },
+        {
+            "value": 6,
+            "label": "Fund of Funds"
+        },
+        {
+            "value": 2,
+            "label": "Opportunistic"
+        },
+        {
+            "value": 7,
+            "label": "Real Estate"
+        },
+        {
+            "value": 10,
+            "label": "Secondaries"
+        },
+        {
+            "value": 1,
+            "label": "Value Added"
+        }
+    ],
+    "propertySubtype": [
+        {
+            "value": 36,
+            "label": "Airplane Hangar"
+        },
+        {
+            "value": 35,
+            "label": "Airport"
+        },
+        {
+            "value": 133,
+            "label": "All Leisure"
+        },
+        {
+            "value": 85,
+            "label": "Amusement Park"
+        },
+        {
+            "value": 58,
+            "label": "Apartments"
+        },
+        {
+            "value": 190,
+            "label": "Apartments (Student)"
+        },
+        {
+            "value": 26,
+            "label": "Assisted Living"
+        },
+        {
+            "value": 4,
+            "label": "Auto Dealership"
+        },
+        {
+            "value": 5,
+            "label": "Auto Repair"
+        },
+        {
+            "value": 37,
+            "label": "Auto Salvage Facility"
+        },
+        {
+            "value": 6,
+            "label": "Bank"
+        },
+        {
+            "value": 123,
+            "label": "Bank"
+        },
+        {
+            "value": 7,
+            "label": "Bar/Nightclub"
+        },
+        {
+            "value": 86,
+            "label": "Baseball Field"
+        },
+        {
+            "value": 150,
+            "label": "Bed and Breakfast"
+        },
+        {
+            "value": 87,
+            "label": "Bowling Alley"
+        },
+        {
+            "value": 118,
+            "label": "Business Park"
+        },
+        {
+            "value": 124,
+            "label": "Business Park"
+        },
+        {
+            "value": 125,
+            "label": "Cafe"
+        },
+        {
+            "value": 119,
+            "label": "Call Center"
+        },
+        {
+            "value": 8,
+            "label": "Car Wash"
+        },
+        {
+            "value": 88,
+            "label": "Casino"
+        },
+        {
+            "value": 38,
+            "label": "Cement/Gravel Plant"
+        },
+        {
+            "value": 72,
+            "label": "Cemetery/Mausoleum"
+        },
+        {
+            "value": 39,
+            "label": "Chemical/Oil Refinery"
+        },
+        {
+            "value": 136,
+            "label": "Conference"
+        },
+        {
+            "value": 27,
+            "label": "Congregate Senior Housing"
+        },
+        {
+            "value": 28,
+            "label": "Continuing Care Retirement Community"
+        },
+        {
+            "value": 117,
+            "label": "Contractor Storage Yard"
+        },
+        {
+            "value": 9,
+            "label": "Convenience Store"
+        },
+        {
+            "value": 73,
+            "label": "Correctional Facility"
+        },
+        {
+            "value": 120,
+            "label": "D1"
+        },
+        {
+            "value": 121,
+            "label": "D2"
+        },
+        {
+            "value": 10,
+            "label": "Day Care Center"
+        },
+        {
+            "value": 116,
+            "label": "Department Store"
+        },
+        {
+            "value": 41,
+            "label": "Distribution"
+        },
+        {
+            "value": 143,
+            "label": "Dormitory"
+        },
+        {
+            "value": 192,
+            "label": "Dormitory (Student)"
+        },
+        {
+            "value": 115,
+            "label": "Drive-in Movie"
+        },
+        {
+            "value": 11,
+            "label": "Drug Store"
+        },
+        {
+            "value": 153,
+            "label": "Duplex"
+        },
+        {
+            "value": 12,
+            "label": "Fast Food"
+        },
+        {
+            "value": 134,
+            "label": "Fitness Center"
+        },
+        {
+            "value": 126,
+            "label": "Food Court"
+        },
+        {
+            "value": 42,
+            "label": "Food Processing"
+        },
+        {
+            "value": 14,
+            "label": "Freestanding"
+        },
+        {
+            "value": 13,
+            "label": "Funeral Home"
+        },
+        {
+            "value": 15,
+            "label": "Garden Center"
+        },
+        {
+            "value": 89,
+            "label": "Golf Course/Driving Range"
+        },
+        {
+            "value": 90,
+            "label": "Health Club"
+        },
+        {
+            "value": 91,
+            "label": "Horse Stables"
+        },
+        {
+            "value": 29,
+            "label": "Hospital"
+        },
+        {
+            "value": 149,
+            "label": "Hostel"
+        },
+        {
+            "value": 32,
+            "label": "Hotel"
+        },
+        {
+            "value": 142,
+            "label": "Independent Living"
+        },
+        {
+            "value": 43,
+            "label": "Landfill"
+        },
+        {
+            "value": 104,
+            "label": "Light Distribution"
+        },
+        {
+            "value": 1,
+            "label": "Light Manufacturing"
+        },
+        {
+            "value": 74,
+            "label": "Lodge/Meeting Hall"
+        },
+        {
+            "value": 63,
+            "label": "Loft/Creative Space"
+        },
+        {
+            "value": 113,
+            "label": "Lumberyard"
+        },
+        {
+            "value": 62,
+            "label": "Manufactured Housing/Mobile Home Park"
+        },
+        {
+            "value": 191,
+            "label": "Manufactured Housing/Mobile Home Park (Student)"
+        },
+        {
+            "value": 44,
+            "label": "Manufacturing"
+        },
+        {
+            "value": 75,
+            "label": "Marina"
+        },
+        {
+            "value": 64,
+            "label": "Medical"
+        },
+        {
+            "value": 127,
+            "label": "Mixed Retail"
+        },
+        {
+            "value": 92,
+            "label": "Movie Theatre"
+        },
+        {
+            "value": 76,
+            "label": "Movie/Radio/TV Studio"
+        },
+        {
+            "value": 135,
+            "label": "Night Club"
+        },
+        {
+            "value": 137,
+            "label": "Office and Industrial"
+        },
+        {
+            "value": 110,
+            "label": "Office/Residential"
+        },
+        {
+            "value": 128,
+            "label": "Outlet Center"
+        },
+        {
+            "value": 16,
+            "label": "Parking Garage"
+        },
+        {
+            "value": 17,
+            "label": "Parking Lot"
+        },
+        {
+            "value": 77,
+            "label": "Police / Fire Station"
+        },
+        {
+            "value": 78,
+            "label": "Post Office"
+        },
+        {
+            "value": 129,
+            "label": "Public House"
+        },
+        {
+            "value": 79,
+            "label": "Public Library"
+        },
+        {
+            "value": 155,
+            "label": "Quadplex"
+        },
+        {
+            "value": 147,
+            "label": "Quick Service"
+        },
+        {
+            "value": 2,
+            "label": "R&D"
+        },
+        {
+            "value": 93,
+            "label": "Race Track"
+        },
+        {
+            "value": 80,
+            "label": "Radio/TV Transmission Facilities"
+        },
+        {
+            "value": 45,
+            "label": "Railroad Yard"
+        },
+        {
+            "value": 109,
+            "label": "Recycling Center"
+        },
+        {
+            "value": 46,
+            "label": "Refrigeration/Cold Storage"
+        },
+        {
+            "value": 30,
+            "label": "Rehabilitation Center"
+        },
+        {
+            "value": 81,
+            "label": "Religious Facility"
+        },
+        {
+            "value": 144,
+            "label": "Residential Income"
+        },
+        {
+            "value": 18,
+            "label": "Restaurant"
+        },
+        {
+            "value": 146,
+            "label": "Retail Building"
+        },
+        {
+            "value": 130,
+            "label": "Retail Out of Town"
+        },
+        {
+            "value": 82,
+            "label": "Schools"
+        },
+        {
+            "value": 47,
+            "label": "Self-Storage"
+        },
+        {
+            "value": 97,
+            "label": "Service"
+        },
+        {
+            "value": 19,
+            "label": "Service Station"
+        },
+        {
+            "value": 148,
+            "label": "Serviced Apartment"
+        },
+        {
+            "value": 122,
+            "label": "Serviced Offices"
+        },
+        {
+            "value": 108,
+            "label": "Shelter"
+        },
+        {
+            "value": 48,
+            "label": "Shipyard"
+        },
+        {
+            "value": 3,
+            "label": "Showroom"
+        },
+        {
+            "value": 49,
+            "label": "Showroom"
+        },
+        {
+            "value": 151,
+            "label": "Single Family"
+        },
+        {
+            "value": 94,
+            "label": "Skating Rink"
+        },
+        {
+            "value": 31,
+            "label": "Skilled Nursing Facility"
+        },
+        {
+            "value": 106,
+            "label": "Sorority / Fraternity House"
+        },
+        {
+            "value": 20,
+            "label": "Storefront"
+        },
+        {
+            "value": 21,
+            "label": "Storefront Retail/Office"
+        },
+        {
+            "value": 22,
+            "label": "Storefront Retail/Residential"
+        },
+        {
+            "value": 131,
+            "label": "Super Regional"
+        },
+        {
+            "value": 23,
+            "label": "Supermarket"
+        },
+        {
+            "value": 95,
+            "label": "Swimming Pool"
+        },
+        {
+            "value": 40,
+            "label": "Telecom Hotel/Data Hosting"
+        },
+        {
+            "value": 98,
+            "label": "Telecom Hotel/Data Hosting"
+        },
+        {
+            "value": 99,
+            "label": "Telecom Hotel/Data Hosting"
+        },
+        {
+            "value": 96,
+            "label": "Theater/Concert Hall"
+        },
+        {
+            "value": 152,
+            "label": "Townhome"
+        },
+        {
+            "value": 132,
+            "label": "Trade Counter/Park"
+        },
+        {
+            "value": 83,
+            "label": "Trailer / Camper Park"
+        },
+        {
+            "value": 154,
+            "label": "Triplex"
+        },
+        {
+            "value": 24,
+            "label": "Truck Stop"
+        },
+        {
+            "value": 50,
+            "label": "Truck Terminal"
+        },
+        {
+            "value": 51,
+            "label": "Utility Sub-Station"
+        },
+        {
+            "value": 25,
+            "label": "Veterinarian/Kennel"
+        },
+        {
+            "value": 52,
+            "label": "Warehouse"
+        },
+        {
+            "value": 105,
+            "label": "Water Retention Facility"
+        },
+        {
+            "value": 53,
+            "label": "Water Treatment Facility"
+        },
+        {
+            "value": 84,
+            "label": "Winery/Vineyard"
+        }
+    ],
+    "serviceTypeText": [
+        {
+            "value": 20,
+            "label": "Charges and Taxes Excluded"
+        },
+        {
+            "value": 22,
+            "label": "Charges and Taxes Included"
+        },
+        {
+            "value": 12,
+            "label": "Double Net"
+        },
+        {
+            "value": 7,
+            "label": "Full Service"
+        },
+        {
+            "value": 19,
+            "label": "Full Service Gross (No Pass)"
+        },
+        {
+            "value": 16,
+            "label": "Fully Repairing & Insuring"
+        },
+        {
+            "value": 8,
+            "label": "Industrial Gross"
+        },
+        {
+            "value": 18,
+            "label": "Internal Repairing & Insuring"
+        },
+        {
+            "value": 17,
+            "label": "Internal Repairing Only"
+        },
+        {
+            "value": 9,
+            "label": "Modified Gross"
+        },
+        {
+            "value": 11,
+            "label": "Negotiable"
+        },
+        {
+            "value": 23,
+            "label": "Plus Charges"
+        },
+        {
+            "value": 1,
+            "label": "Plus Cleaning"
+        },
+        {
+            "value": 4,
+            "label": "Plus Electric"
+        },
+        {
+            "value": 2,
+            "label": "Plus Electric & Cleaning"
+        },
+        {
+            "value": 21,
+            "label": "Plus Taxes"
+        },
+        {
+            "value": 15,
+            "label": "Plus Tenant Electric"
+        },
+        {
+            "value": 6,
+            "label": "Plus Utilities"
+        },
+        {
+            "value": 5,
+            "label": "Plus Utilities and Cleaning"
+        },
+        {
+            "value": 10,
+            "label": "Single Net"
+        },
+        {
+            "value": 14,
+            "label": "TBD"
+        },
+        {
+            "value": 13,
+            "label": "Triple Net"
+        }
+    ],
+    "amenity": [
+        {
+            "value": 891,
+            "label": "220 Volts In Garage"
+        },
+        {
+            "value": 1,
+            "label": "24 Hour Access"
+        },
+        {
+            "value": 429,
+            "label": "24/7 Access"
+        },
+        {
+            "value": 663,
+            "label": "3D Printed Home"
+        },
+        {
+            "value": 193,
+            "label": "Accent Lighting"
+        },
+        {
+            "value": 430,
+            "label": "Access Control & Security"
+        },
+        {
+            "value": 383,
+            "label": "Access to All Provider Locations"
+        },
+        {
+            "value": 951,
+            "label": "Access To Lake"
+        },
+        {
+            "value": 629,
+            "label": "Accessibility Features"
+        },
+        {
+            "value": 630,
+            "label": "Accessible for Hearing-Impairment"
+        },
+        {
+            "value": 530,
+            "label": "Activity License"
+        },
+        {
+            "value": 631,
+            "label": "ADA Compliant"
+        },
+        {
+            "value": 344,
+            "label": "After Hours HVAC Available"
+        },
+        {
+            "value": 2,
+            "label": "Air Conditioning"
+        },
+        {
+            "value": 296,
+            "label": "Air Conditioning"
+        },
+        {
+            "value": 381,
+            "label": "Air Conditioning"
+        },
+        {
+            "value": 584,
+            "label": "Air Conditioning"
+        },
+        {
+            "value": 923,
+            "label": "Airport Heliport or Airpark"
+        },
+        {
+            "value": 441,
+            "label": "Airport Terminal Airside Access"
+        },
+        {
+            "value": 442,
+            "label": "Airport Terminal Landside Access"
+        },
+        {
+            "value": 1124,
+            "label": "Amenity Center"
+        },
+        {
+            "value": 517,
+            "label": "Amphitheater"
+        },
+        {
+            "value": 1102,
+            "label": "Amphitheater"
+        },
+        {
+            "value": 519,
+            "label": "Amusement Rides"
+        },
+        {
+            "value": 345,
+            "label": "Anchor Space"
+        },
+        {
+            "value": 5,
+            "label": "Atrium"
+        },
+        {
+            "value": 297,
+            "label": "Atrium"
+        },
+        {
+            "value": 251,
+            "label": "Attic"
+        },
+        {
+            "value": 879,
+            "label": "Attic"
+        },
+        {
+            "value": 880,
+            "label": "Attic Fan"
+        },
+        {
+            "value": 6,
+            "label": "Auditorium"
+        },
+        {
+            "value": 205,
+            "label": "Automatic Blinds"
+        },
+        {
+            "value": 7,
+            "label": "Balcony"
+        },
+        {
+            "value": 298,
+            "label": "Balcony"
+        },
+        {
+            "value": 382,
+            "label": "Balcony"
+        },
+        {
+            "value": 931,
+            "label": "Balcony"
+        },
+        {
+            "value": 8,
+            "label": "Balcony/Patio"
+        },
+        {
+            "value": 1125,
+            "label": "Ballroom"
+        },
+        {
+            "value": 9,
+            "label": "Banking"
+        },
+        {
+            "value": 1085,
+            "label": "Banquet Facilities"
+        },
+        {
+            "value": 928,
+            "label": "Barbecue Stubbed In"
+        },
+        {
+            "value": 445,
+            "label": "Barber/Hair Salon/Beauty Shop"
+        },
+        {
+            "value": 457,
+            "label": "Baseball"
+        },
+        {
+            "value": 1007,
+            "label": "Baseball Field"
+        },
+        {
+            "value": 481,
+            "label": "Baseball/Softball"
+        },
+        {
+            "value": 254,
+            "label": "Basement"
+        },
+        {
+            "value": 299,
+            "label": "Basement"
+        },
+        {
+            "value": 882,
+            "label": "Basement"
+        },
+        {
+            "value": 883,
+            "label": "Basement Window Egress"
+        },
+        {
+            "value": 482,
+            "label": "Basketball"
+        },
+        {
+            "value": 117,
+            "label": "Basketball Court"
+        },
+        {
+            "value": 550,
+            "label": "Bathroom Fixtures"
+        },
+        {
+            "value": 566,
+            "label": "Bathtub"
+        },
+        {
+            "value": 567,
+            "label": "Bathtub with Shower"
+        },
+        {
+            "value": 851,
+            "label": "Bay View"
+        },
+        {
+            "value": 162,
+            "label": "Bay Window"
+        },
+        {
+            "value": 831,
+            "label": "Bay Window"
+        },
+        {
+            "value": 500,
+            "label": "Beach"
+        },
+        {
+            "value": 1022,
+            "label": "Beach"
+        },
+        {
+            "value": 437,
+            "label": "Beach (direct access)"
+        },
+        {
+            "value": 1023,
+            "label": "Beach Club Membership Available"
+        },
+        {
+            "value": 873,
+            "label": "Beach Front"
+        },
+        {
+            "value": 635,
+            "label": "Beach House"
+        },
+        {
+            "value": 1024,
+            "label": "Beach Service"
+        },
+        {
+            "value": 852,
+            "label": "Beach View"
+        },
+        {
+            "value": 789,
+            "label": "Beamed Ceilings"
+        },
+        {
+            "value": 444,
+            "label": "Bed & Breakfast"
+        },
+        {
+            "value": 884,
+            "label": "Bedroom in Basement"
+        },
+        {
+            "value": 210,
+            "label": "Bicycle Storage"
+        },
+        {
+            "value": 300,
+            "label": "Bicycle Storage"
+        },
+        {
+            "value": 551,
+            "label": "Bidet"
+        },
+        {
+            "value": 469,
+            "label": "Bike Lanes"
+        },
+        {
+            "value": 986,
+            "label": "Bike Racetrack"
+        },
+        {
+            "value": 1086,
+            "label": "Bike Room"
+        },
+        {
+            "value": 384,
+            "label": "Bike Storage"
+        },
+        {
+            "value": 483,
+            "label": "Bike Trails"
+        },
+        {
+            "value": 987,
+            "label": "Billiard Room"
+        },
+        {
+            "value": 11,
+            "label": "Bio-Tech/ Lab Space"
+        },
+        {
+            "value": 832,
+            "label": "Blinds"
+        },
+        {
+            "value": 1081,
+            "label": "Boat Dock"
+        },
+        {
+            "value": 952,
+            "label": "Boathouse"
+        },
+        {
+            "value": 1082,
+            "label": "Boathouse"
+        },
+        {
+            "value": 484,
+            "label": "Boating"
+        },
+        {
+            "value": 1083,
+            "label": "Boating"
+        },
+        {
+            "value": 1008,
+            "label": "Bocce Ball Court"
+        },
+        {
+            "value": 810,
+            "label": "Bonus Room"
+        },
+        {
+            "value": 521,
+            "label": "Botanical Gardens"
+        },
+        {
+            "value": 439,
+            "label": "Boutique/Lifestyle Hotel"
+        },
+        {
+            "value": 727,
+            "label": "Breakfast Area or Nook"
+        },
+        {
+            "value": 728,
+            "label": "Breakfast Bar"
+        },
+        {
+            "value": 255,
+            "label": "Breakfast Nook"
+        },
+        {
+            "value": 763,
+            "label": "Breakfast Room"
+        },
+        {
+            "value": 118,
+            "label": "Breakfast/Coffee Concierge"
+        },
+        {
+            "value": 1103,
+            "label": "Building Helipad"
+        },
+        {
+            "value": 1104,
+            "label": "Building Patio"
+        },
+        {
+            "value": 256,
+            "label": "Built-In Bookshelves"
+        },
+        {
+            "value": 790,
+            "label": "Built-In Bookshelves"
+        },
+        {
+            "value": 734,
+            "label": "Built-In Coffee Maker"
+        },
+        {
+            "value": 752,
+            "label": "Built-In Freezer"
+        },
+        {
+            "value": 735,
+            "label": "Built-In Microwave"
+        },
+        {
+            "value": 742,
+            "label": "Built-In Oven"
+        },
+        {
+            "value": 750,
+            "label": "Built-In Range"
+        },
+        {
+            "value": 753,
+            "label": "Built-In Refrigerator"
+        },
+        {
+            "value": 680,
+            "label": "Built-In Trash or Recycling Cabinet"
+        },
+        {
+            "value": 636,
+            "label": "Bungalow"
+        },
+        {
+            "value": 14,
+            "label": "Bus Ducts"
+        },
+        {
+            "value": 12,
+            "label": "Bus Line"
+        },
+        {
+            "value": 13,
+            "label": "Business Center"
+        },
+        {
+            "value": 1087,
+            "label": "Business Center"
+        },
+        {
+            "value": 690,
+            "label": "Butcher Block Countertops"
+        },
+        {
+            "value": 729,
+            "label": "Butlers Pantry"
+        },
+        {
+            "value": 119,
+            "label": "Cabana"
+        },
+        {
+            "value": 615,
+            "label": "Cable Available"
+        },
+        {
+            "value": 15,
+            "label": "Cable Ready"
+        },
+        {
+            "value": 485,
+            "label": "Camping"
+        },
+        {
+            "value": 953,
+            "label": "Canoe or Kayak Water Access"
+        },
+        {
+            "value": 853,
+            "label": "Canyon View"
+        },
+        {
+            "value": 637,
+            "label": "Cape Cod Architecture"
+        },
+        {
+            "value": 213,
+            "label": "Car Charging Station"
+        },
+        {
+            "value": 120,
+            "label": "Car Wash Area"
+        },
+        {
+            "value": 1076,
+            "label": "Car Wash Area"
+        },
+        {
+            "value": 988,
+            "label": "Card Room"
+        },
+        {
+            "value": 190,
+            "label": "Carpet"
+        },
+        {
+            "value": 774,
+            "label": "Carpet"
+        },
+        {
+            "value": 924,
+            "label": "Casita"
+        },
+        {
+            "value": 1088,
+            "label": "Catering Kitchen"
+        },
+        {
+            "value": 1143,
+            "label": "Cats Allowed"
+        },
+        {
+            "value": 346,
+            "label": "CCTV (Closed Circuit Television Monitoring)"
+        },
+        {
+            "value": 791,
+            "label": "Ceiling Fan"
+        },
+        {
+            "value": 163,
+            "label": "Ceiling Fans"
+        },
+        {
+            "value": 585,
+            "label": "Central Air"
+        },
+        {
+            "value": 302,
+            "label": "Central Heating"
+        },
+        {
+            "value": 594,
+            "label": "Central Heating"
+        },
+        {
+            "value": 793,
+            "label": "Central Vacuum"
+        },
+        {
+            "value": 691,
+            "label": "Ceramic Countertops"
+        },
+        {
+            "value": 559,
+            "label": "Ceramic Tile Shower"
+        },
+        {
+            "value": 989,
+            "label": "Children's Playroom"
+        },
+        {
+            "value": 854,
+            "label": "City View"
+        },
+        {
+            "value": 385,
+            "label": "Cleaning Services"
+        },
+        {
+            "value": 417,
+            "label": "Cleaning Services"
+        },
+        {
+            "value": 165,
+            "label": "Clerestory"
+        },
+        {
+            "value": 122,
+            "label": "Close to City"
+        },
+        {
+            "value": 121,
+            "label": "Close to Public Transportation"
+        },
+        {
+            "value": 123,
+            "label": "Close to Schools"
+        },
+        {
+            "value": 124,
+            "label": "Close to Shops"
+        },
+        {
+            "value": 17,
+            "label": "Clubhouse"
+        },
+        {
+            "value": 1089,
+            "label": "Clubhouse"
+        },
+        {
+            "value": 18,
+            "label": "Clubhouse/ Party Room"
+        },
+        {
+            "value": 855,
+            "label": "Coastline Views"
+        },
+        {
+            "value": 257,
+            "label": "Coffee System"
+        },
+        {
+            "value": 794,
+            "label": "Coffered Ceiling"
+        },
+        {
+            "value": 638,
+            "label": "Colonial Architecture"
+        },
+        {
+            "value": 764,
+            "label": "Combination Kitchen and Dining Room"
+        },
+        {
+            "value": 751,
+            "label": "Commercial Range"
+        },
+        {
+            "value": 386,
+            "label": "Common Areas"
+        },
+        {
+            "value": 305,
+            "label": "Common Parts WC Facilities"
+        },
+        {
+            "value": 1123,
+            "label": "Community Art Studio"
+        },
+        {
+            "value": 1105,
+            "label": "Community Barbecue Grill"
+        },
+        {
+            "value": 1009,
+            "label": "Community Basketball Court"
+        },
+        {
+            "value": 1025,
+            "label": "Community Beach Access"
+        },
+        {
+            "value": 1026,
+            "label": "Community Boardwalk"
+        },
+        {
+            "value": 1027,
+            "label": "Community Boat Facilities"
+        },
+        {
+            "value": 1028,
+            "label": "Community Boat Launch"
+        },
+        {
+            "value": 1029,
+            "label": "Community Boat Lift"
+        },
+        {
+            "value": 1030,
+            "label": "Community Boat Slip"
+        },
+        {
+            "value": 1106,
+            "label": "Community Cabanas"
+        },
+        {
+            "value": 470,
+            "label": "Community Center"
+        },
+        {
+            "value": 522,
+            "label": "Community Center"
+        },
+        {
+            "value": 1090,
+            "label": "Community Center"
+        },
+        {
+            "value": 1091,
+            "label": "Community Dining Room"
+        },
+        {
+            "value": 1107,
+            "label": "Community Fire Pit"
+        },
+        {
+            "value": 1108,
+            "label": "Community Garden"
+        },
+        {
+            "value": 1109,
+            "label": "Community Gazebo"
+        },
+        {
+            "value": 1092,
+            "label": "Community Kitchen"
+        },
+        {
+            "value": 1031,
+            "label": "Community Lake"
+        },
+        {
+            "value": 1093,
+            "label": "Community Library"
+        },
+        {
+            "value": 1010,
+            "label": "Community Playground"
+        },
+        {
+            "value": 962,
+            "label": "Community Pool"
+        },
+        {
+            "value": 963,
+            "label": "Community Spa"
+        },
+        {
+            "value": 982,
+            "label": "Community Stables"
+        },
+        {
+            "value": 1094,
+            "label": "Community Storage Space"
+        },
+        {
+            "value": 1058,
+            "label": "Community Wi-Fi"
+        },
+        {
+            "value": 1095,
+            "label": "Community Wine Cellar"
+        },
+        {
+            "value": 216,
+            "label": "Community-Wide WiFi"
+        },
+        {
+            "value": 20,
+            "label": "Commuter Rail"
+        },
+        {
+            "value": 217,
+            "label": "Composting"
+        },
+        {
+            "value": 1051,
+            "label": "Composting"
+        },
+        {
+            "value": 509,
+            "label": "Concessions"
+        },
+        {
+            "value": 21,
+            "label": "Concierge"
+        },
+        {
+            "value": 1045,
+            "label": "Concierge"
+        },
+        {
+            "value": 692,
+            "label": "Concrete Countertops"
+        },
+        {
+            "value": 218,
+            "label": "Conference Rooms"
+        },
+        {
+            "value": 347,
+            "label": "Conference Rooms"
+        },
+        {
+            "value": 387,
+            "label": "Conference Rooms"
+        },
+        {
+            "value": 22,
+            "label": "Conferencing Facility"
+        },
+        {
+            "value": 811,
+            "label": "Conservatory Room"
+        },
+        {
+            "value": 16,
+            "label": "Controlled Access"
+        },
+        {
+            "value": 1070,
+            "label": "Controlled Access"
+        },
+        {
+            "value": 743,
+            "label": "Convection Oven"
+        },
+        {
+            "value": 23,
+            "label": "Convenience Store"
+        },
+        {
+            "value": 440,
+            "label": "Convention Hotel"
+        },
+        {
+            "value": 639,
+            "label": "Converted Barn or Barndominium"
+        },
+        {
+            "value": 713,
+            "label": "Cooking Island"
+        },
+        {
+            "value": 669,
+            "label": "Cooktop"
+        },
+        {
+            "value": 670,
+            "label": "Cooktop with Front-Mounted Controls"
+        },
+        {
+            "value": 24,
+            "label": "Cooler"
+        },
+        {
+            "value": 586,
+            "label": "Cooling system is zoned"
+        },
+        {
+            "value": 693,
+            "label": "Copper Countertops"
+        },
+        {
+            "value": 694,
+            "label": "Corian Countertops"
+        },
+        {
+            "value": 25,
+            "label": "Corner Lot"
+        },
+        {
+            "value": 845,
+            "label": "Corner Lot"
+        },
+        {
+            "value": 351,
+            "label": "Corner Space"
+        },
+        {
+            "value": 1127,
+            "label": "Cornhole"
+        },
+        {
+            "value": 110,
+            "label": "Corporate Suites"
+        },
+        {
+            "value": 1096,
+            "label": "Corporate Suites"
+        },
+        {
+            "value": 1097,
+            "label": "Country Club"
+        },
+        {
+            "value": 26,
+            "label": "Courtyard"
+        },
+        {
+            "value": 932,
+            "label": "Courtyard"
+        },
+        {
+            "value": 1110,
+            "label": "Courtyard"
+        },
+        {
+            "value": 933,
+            "label": "Covered Deck"
+        },
+        {
+            "value": 934,
+            "label": "Covered Patio or Porch"
+        },
+        {
+            "value": 640,
+            "label": "Craftsman Architecture"
+        },
+        {
+            "value": 166,
+            "label": "Crown Molding"
+        },
+        {
+            "value": 795,
+            "label": "Crown Molding"
+        },
+        {
+            "value": 964,
+            "label": "Crystal Lagoon"
+        },
+        {
+            "value": 846,
+            "label": "Cul-De-Sac"
+        },
+        {
+            "value": 572,
+            "label": "Custom Closet System"
+        },
+        {
+            "value": 27,
+            "label": "Day Care"
+        },
+        {
+            "value": 1061,
+            "label": "Day Care Facility"
+        },
+        {
+            "value": 306,
+            "label": "DDA Compliant"
+        },
+        {
+            "value": 258,
+            "label": "Deck"
+        },
+        {
+            "value": 935,
+            "label": "Deck"
+        },
+        {
+            "value": 769,
+            "label": "Decorative Fireplace"
+        },
+        {
+            "value": 28,
+            "label": "Dedicated Turn Lane"
+        },
+        {
+            "value": 308,
+            "label": "Demised WC facilities"
+        },
+        {
+            "value": 259,
+            "label": "Den"
+        },
+        {
+            "value": 812,
+            "label": "Den"
+        },
+        {
+            "value": 856,
+            "label": "Desert View"
+        },
+        {
+            "value": 438,
+            "label": "Destination Resort"
+        },
+        {
+            "value": 454,
+            "label": "Digital key"
+        },
+        {
+            "value": 765,
+            "label": "Dining Area"
+        },
+        {
+            "value": 260,
+            "label": "Dining Room"
+        },
+        {
+            "value": 766,
+            "label": "Dining Room"
+        },
+        {
+            "value": 894,
+            "label": "Direct Access Garage"
+        },
+        {
+            "value": 313,
+            "label": "Direct Elevator Exposure"
+        },
+        {
+            "value": 857,
+            "label": "Direct Ocean View"
+        },
+        {
+            "value": 195,
+            "label": "Disabled Facilities"
+        },
+        {
+            "value": 486,
+            "label": "Disc Golf"
+        },
+        {
+            "value": 1128,
+            "label": "Disc Golf"
+        },
+        {
+            "value": 29,
+            "label": "Dishwasher"
+        },
+        {
+            "value": 676,
+            "label": "Dishwasher"
+        },
+        {
+            "value": 677,
+            "label": "Dishwasher Drawer"
+        },
+        {
+            "value": 527,
+            "label": "Display Window"
+        },
+        {
+            "value": 30,
+            "label": "Disposal"
+        },
+        {
+            "value": 714,
+            "label": "Disposal"
+        },
+        {
+            "value": 125,
+            "label": "Disposal Chutes"
+        },
+        {
+            "value": 212,
+            "label": "Dock"
+        },
+        {
+            "value": 261,
+            "label": "Dock"
+        },
+        {
+            "value": 954,
+            "label": "Dock"
+        },
+        {
+            "value": 1129,
+            "label": "Dog Grooming Station"
+        },
+        {
+            "value": 471,
+            "label": "Dog Park"
+        },
+        {
+            "value": 487,
+            "label": "Dog Park"
+        },
+        {
+            "value": 1111,
+            "label": "Dog Park"
+        },
+        {
+            "value": 903,
+            "label": "Dog Wash Station"
+        },
+        {
+            "value": 1145,
+            "label": "Dogs Allowed"
+        },
+        {
+            "value": 126,
+            "label": "Doorman"
+        },
+        {
+            "value": 1046,
+            "label": "Doorman"
+        },
+        {
+            "value": 744,
+            "label": "Double Oven"
+        },
+        {
+            "value": 262,
+            "label": "Double Pane Windows"
+        },
+        {
+            "value": 833,
+            "label": "Double Pane Windows"
+        },
+        {
+            "value": 560,
+            "label": "Double Shower"
+        },
+        {
+            "value": 167,
+            "label": "Double Vanities"
+        },
+        {
+            "value": 552,
+            "label": "Double Vanity"
+        },
+        {
+            "value": 671,
+            "label": "Down Draft Cooktop"
+        },
+        {
+            "value": 858,
+            "label": "Downtown View"
+        },
+        {
+            "value": 102,
+            "label": "Drive Thru"
+        },
+        {
+            "value": 380,
+            "label": "Drive Thru"
+        },
+        {
+            "value": 971,
+            "label": "Driving Range"
+        },
+        {
+            "value": 1057,
+            "label": "Drone Delivery Pad"
+        },
+        {
+            "value": 327,
+            "label": "Drop Ceiling"
+        },
+        {
+            "value": 31,
+            "label": "Dry Cleaner"
+        },
+        {
+            "value": 127,
+            "label": "Dry Cleaning Service"
+        },
+        {
+            "value": 573,
+            "label": "Dual Closets"
+        },
+        {
+            "value": 553,
+            "label": "Dual Sinks"
+        },
+        {
+            "value": 796,
+            "label": "Dual Staircase"
+        },
+        {
+            "value": 554,
+            "label": "Dual Vanity Sinks in Primary Bathroom"
+        },
+        {
+            "value": 168,
+            "label": "Eat-in Kitchen"
+        },
+        {
+            "value": 730,
+            "label": "Eat-in Kitchen"
+        },
+        {
+            "value": 770,
+            "label": "Electric Fireplace"
+        },
+        {
+            "value": 1077,
+            "label": "Electric Vehicle Charging Station"
+        },
+        {
+            "value": 219,
+            "label": "Elevator"
+        },
+        {
+            "value": 797,
+            "label": "Elevator"
+        },
+        {
+            "value": 1042,
+            "label": "Elevator"
+        },
+        {
+            "value": 349,
+            "label": "Emergency Lighting"
+        },
+        {
+            "value": 101,
+            "label": "Enclosed Mall"
+        },
+        {
+            "value": 847,
+            "label": "End Unit"
+        },
+        {
+            "value": 196,
+            "label": "Energy Performance Rating - A"
+        },
+        {
+            "value": 197,
+            "label": "Energy Performance Rating - B"
+        },
+        {
+            "value": 198,
+            "label": "Energy Performance Rating - C"
+        },
+        {
+            "value": 199,
+            "label": "Energy Performance Rating - D"
+        },
+        {
+            "value": 200,
+            "label": "Energy Performance Rating - E"
+        },
+        {
+            "value": 661,
+            "label": "ENERGY STAR Certified Homes"
+        },
+        {
+            "value": 672,
+            "label": "ENERGY STAR Cooktop"
+        },
+        {
+            "value": 107,
+            "label": "Energy Star Labeled"
+        },
+        {
+            "value": 587,
+            "label": "ENERGY STAR Qualified Air Conditioning"
+        },
+        {
+            "value": 736,
+            "label": "ENERGY STAR Qualified Appliances"
+        },
+        {
+            "value": 678,
+            "label": "ENERGY STAR Qualified Dishwasher"
+        },
+        {
+            "value": 904,
+            "label": "ENERGY STAR Qualified Dryer"
+        },
+        {
+            "value": 754,
+            "label": "ENERGY STAR Qualified Freezer"
+        },
+        {
+            "value": 755,
+            "label": "ENERGY STAR Qualified Refrigerator"
+        },
+        {
+            "value": 905,
+            "label": "ENERGY STAR Qualified Washer"
+        },
+        {
+            "value": 619,
+            "label": "ENERGY STAR Qualified Water Heater"
+        },
+        {
+            "value": 834,
+            "label": "ENERGY STAR Qualified Windows"
+        },
+        {
+            "value": 747,
+            "label": "ENERGY STAR Range"
+        },
+        {
+            "value": 620,
+            "label": "Energy-Efficient Hot Water Distribution"
+        },
+        {
+            "value": 600,
+            "label": "Energy-Efficient Insulation"
+        },
+        {
+            "value": 695,
+            "label": "Engineered Stone Countertops"
+        },
+        {
+            "value": 775,
+            "label": "Engineered Wood Flooring"
+        },
+        {
+            "value": 972,
+            "label": "Equity Golf Club Membership"
+        },
+        {
+            "value": 418,
+            "label": "Ergonomic Chairs"
+        },
+        {
+            "value": 641,
+            "label": "European Architecture"
+        },
+        {
+            "value": 472,
+            "label": "EV Charging"
+        },
+        {
+            "value": 1130,
+            "label": "Event Center"
+        },
+        {
+            "value": 1131,
+            "label": "Event Lawn"
+        },
+        {
+            "value": 388,
+            "label": "Event Space"
+        },
+        {
+            "value": 389,
+            "label": "Events - Professional"
+        },
+        {
+            "value": 390,
+            "label": "Events - Social"
+        },
+        {
+            "value": 1011,
+            "label": "Exercise Course"
+        },
+        {
+            "value": 350,
+            "label": "Exposed Ceiling"
+        },
+        {
+            "value": 767,
+            "label": "Family and Dining Combination"
+        },
+        {
+            "value": 263,
+            "label": "Family Room"
+        },
+        {
+            "value": 813,
+            "label": "Family Room"
+        },
+        {
+            "value": 1062,
+            "label": "Farmer's Market"
+        },
+        {
+            "value": 715,
+            "label": "Farmhouse Sink"
+        },
+        {
+            "value": 642,
+            "label": "Farmhouse Style Home"
+        },
+        {
+            "value": 840,
+            "label": "Fenced"
+        },
+        {
+            "value": 34,
+            "label": "Fenced Lot"
+        },
+        {
+            "value": 841,
+            "label": "Fenced Yard"
+        },
+        {
+            "value": 526,
+            "label": "Fiber Optic Internet"
+        },
+        {
+            "value": 881,
+            "label": "Finished Attic"
+        },
+        {
+            "value": 885,
+            "label": "Finished Basement"
+        },
+        {
+            "value": 895,
+            "label": "Finished Room Over Garage"
+        },
+        {
+            "value": 377,
+            "label": "Fire Pits"
+        },
+        {
+            "value": 35,
+            "label": "Fireplace"
+        },
+        {
+            "value": 771,
+            "label": "Fireplace"
+        },
+        {
+            "value": 576,
+            "label": "Fireplace in Primary Bedroom"
+        },
+        {
+            "value": 488,
+            "label": "Fishing"
+        },
+        {
+            "value": 990,
+            "label": "Fishing"
+        },
+        {
+            "value": 991,
+            "label": "Fishing Allowed"
+        },
+        {
+            "value": 36,
+            "label": "Fitness Center"
+        },
+        {
+            "value": 992,
+            "label": "Fitness Center"
+        },
+        {
+            "value": 681,
+            "label": "Flat Panel Kitchen Cabinets"
+        },
+        {
+            "value": 335,
+            "label": "Flat Screen TVs"
+        },
+        {
+            "value": 814,
+            "label": "Flex Room"
+        },
+        {
+            "value": 37,
+            "label": "Floor Drains"
+        },
+        {
+            "value": 536,
+            "label": "Floor to Ceiling Windows"
+        },
+        {
+            "value": 835,
+            "label": "Floor-to-Ceiling Windows"
+        },
+        {
+            "value": 343,
+            "label": "Fluorescent Lighting"
+        },
+        {
+            "value": 39,
+            "label": "Food Court"
+        },
+        {
+            "value": 40,
+            "label": "Food Service"
+        },
+        {
+            "value": 315,
+            "label": "Food Service"
+        },
+        {
+            "value": 459,
+            "label": "Football"
+        },
+        {
+            "value": 489,
+            "label": "Football"
+        },
+        {
+            "value": 768,
+            "label": "Formal Dining Room"
+        },
+        {
+            "value": 815,
+            "label": "Formal Entry"
+        },
+        {
+            "value": 696,
+            "label": "Formica Countertops"
+        },
+        {
+            "value": 264,
+            "label": "Framed Mirrors"
+        },
+        {
+            "value": 568,
+            "label": "Freestanding Bathtub"
+        },
+        {
+            "value": 42,
+            "label": "Freeway Visibility"
+        },
+        {
+            "value": 265,
+            "label": "Freezer"
+        },
+        {
+            "value": 756,
+            "label": "Freezer"
+        },
+        {
+            "value": 43,
+            "label": "Freezer (Space)"
+        },
+        {
+            "value": 643,
+            "label": "French Country Architecture"
+        },
+        {
+            "value": 798,
+            "label": "French Doors"
+        },
+        {
+            "value": 44,
+            "label": "Front Loading"
+        },
+        {
+            "value": 936,
+            "label": "Front Porch"
+        },
+        {
+            "value": 169,
+            "label": "Frost Free Refrigerator"
+        },
+        {
+            "value": 309,
+            "label": "Fully Carpeted"
+        },
+        {
+            "value": 419,
+            "label": "Fully Furnished"
+        },
+        {
+            "value": 452,
+            "label": "Fully-Equipped Kitchen"
+        },
+        {
+            "value": 266,
+            "label": "Furnished"
+        },
+        {
+            "value": 799,
+            "label": "Furnished Home"
+        },
+        {
+            "value": 129,
+            "label": "Furnished Units Available"
+        },
+        {
+            "value": 816,
+            "label": "Game Room"
+        },
+        {
+            "value": 993,
+            "label": "Game Room"
+        },
+        {
+            "value": 130,
+            "label": "Gameroom"
+        },
+        {
+            "value": 896,
+            "label": "Garage"
+        },
+        {
+            "value": 267,
+            "label": "Garden"
+        },
+        {
+            "value": 920,
+            "label": "Garden"
+        },
+        {
+            "value": 644,
+            "label": "Garden Home"
+        },
+        {
+            "value": 772,
+            "label": "Gas Fireplace"
+        },
+        {
+            "value": 136,
+            "label": "Gas Range"
+        },
+        {
+            "value": 112,
+            "label": "Gated"
+        },
+        {
+            "value": 1071,
+            "label": "Gated Community"
+        },
+        {
+            "value": 897,
+            "label": "Gated Parking"
+        },
+        {
+            "value": 1072,
+            "label": "Gated with Attendant"
+        },
+        {
+            "value": 645,
+            "label": "Georgian Architecture"
+        },
+        {
+            "value": 697,
+            "label": "Glass Countertops"
+        },
+        {
+            "value": 490,
+            "label": "Golf"
+        },
+        {
+            "value": 898,
+            "label": "Golf Cart Garage"
+        },
+        {
+            "value": 1132,
+            "label": "Golf Cart Path or Access"
+        },
+        {
+            "value": 973,
+            "label": "Golf Club"
+        },
+        {
+            "value": 974,
+            "label": "Golf Club Membership"
+        },
+        {
+            "value": 45,
+            "label": "Golf Course"
+        },
+        {
+            "value": 358,
+            "label": "Golf Course"
+        },
+        {
+            "value": 473,
+            "label": "Golf Course"
+        },
+        {
+            "value": 975,
+            "label": "Golf Course Community"
+        },
+        {
+            "value": 976,
+            "label": "Golf Course Membership Available"
+        },
+        {
+            "value": 859,
+            "label": "Golf Course View"
+        },
+        {
+            "value": 977,
+            "label": "Golf Membership"
+        },
+        {
+            "value": 978,
+            "label": "Golf Purchase Required"
+        },
+        {
+            "value": 1012,
+            "label": "Golf Simulator Room"
+        },
+        {
+            "value": 373,
+            "label": "Google Fiber"
+        },
+        {
+            "value": 716,
+            "label": "Gourmet Kitchen"
+        },
+        {
+            "value": 698,
+            "label": "Granite Backsplash"
+        },
+        {
+            "value": 544,
+            "label": "Granite Bathroom Countertops"
+        },
+        {
+            "value": 171,
+            "label": "Granite Countertops"
+        },
+        {
+            "value": 699,
+            "label": "Granite Countertops"
+        },
+        {
+            "value": 776,
+            "label": "Granite Flooring"
+        },
+        {
+            "value": 561,
+            "label": "Granite Shower"
+        },
+        {
+            "value": 817,
+            "label": "Great Room"
+        },
+        {
+            "value": 662,
+            "label": "Green Certified Home"
+        },
+        {
+            "value": 334,
+            "label": "Green Community"
+        },
+        {
+            "value": 1112,
+            "label": "Greenbelt"
+        },
+        {
+            "value": 268,
+            "label": "Greenhouse"
+        },
+        {
+            "value": 925,
+            "label": "Greenhouse"
+        },
+        {
+            "value": 131,
+            "label": "Grill"
+        },
+        {
+            "value": 252,
+            "label": "Grill"
+        },
+        {
+            "value": 491,
+            "label": "Grills"
+        },
+        {
+            "value": 223,
+            "label": "Grocery Service"
+        },
+        {
+            "value": 132,
+            "label": "Guest Apartment"
+        },
+        {
+            "value": 926,
+            "label": "Guest House"
+        },
+        {
+            "value": 137,
+            "label": "Guest Parking"
+        },
+        {
+            "value": 577,
+            "label": "Guest Suite with Kitchen"
+        },
+        {
+            "value": 1032,
+            "label": "Gulf Boat Access"
+        },
+        {
+            "value": 860,
+            "label": "Gulf View"
+        },
+        {
+            "value": 460,
+            "label": "Gym"
+        },
+        {
+            "value": 1133,
+            "label": "Hammock Area"
+        },
+        {
+            "value": 632,
+            "label": "Hand Rail"
+        },
+        {
+            "value": 461,
+            "label": "Handicap Accessible"
+        },
+        {
+            "value": 1140,
+            "label": "Handicap Parking"
+        },
+        {
+            "value": 269,
+            "label": "Handrails"
+        },
+        {
+            "value": 861,
+            "label": "Harbor Views"
+        },
+        {
+            "value": 172,
+            "label": "Hardwood Floors"
+        },
+        {
+            "value": 329,
+            "label": "Hardwood Floors"
+        },
+        {
+            "value": 504,
+            "label": "Has Events"
+        },
+        {
+            "value": 505,
+            "label": "Has Museum"
+        },
+        {
+            "value": 528,
+            "label": "Haussmannian"
+        },
+        {
+            "value": 994,
+            "label": "Health Club"
+        },
+        {
+            "value": 224,
+            "label": "Health Club Discount"
+        },
+        {
+            "value": 226,
+            "label": "Hearing Impaired Accessible"
+        },
+        {
+            "value": 134,
+            "label": "Heat Type - Electric"
+        },
+        {
+            "value": 135,
+            "label": "Heat Type - Gas"
+        },
+        {
+            "value": 555,
+            "label": "Heated Floor in Bathroom"
+        },
+        {
+            "value": 777,
+            "label": "Heated Floors"
+        },
+        {
+            "value": 138,
+            "label": "Heated Pool"
+        },
+        {
+            "value": 116,
+            "label": "Heating"
+        },
+        {
+            "value": 595,
+            "label": "Heating Available"
+        },
+        {
+            "value": 596,
+            "label": "Heating system is zoned"
+        },
+        {
+            "value": 597,
+            "label": "Heating System Uses Gas"
+        },
+        {
+            "value": 800,
+            "label": "High Ceiling"
+        },
+        {
+            "value": 310,
+            "label": "High Ceilings"
+        },
+        {
+            "value": 616,
+            "label": "High Speed Internet"
+        },
+        {
+            "value": 174,
+            "label": "High Speed Internet Access"
+        },
+        {
+            "value": 391,
+            "label": "High-speed Wi-Fi"
+        },
+        {
+            "value": 525,
+            "label": "Hiking"
+        },
+        {
+            "value": 995,
+            "label": "Hiking Trails"
+        },
+        {
+            "value": 646,
+            "label": "Historic Home"
+        },
+        {
+            "value": 510,
+            "label": "Historical/Cultural Significance"
+        },
+        {
+            "value": 818,
+            "label": "Hobby Room"
+        },
+        {
+            "value": 819,
+            "label": "Home Gym"
+        },
+        {
+            "value": 820,
+            "label": "Home Theater"
+        },
+        {
+            "value": 139,
+            "label": "Homebuyer Incentive"
+        },
+        {
+            "value": 983,
+            "label": "Horse Facilities"
+        },
+        {
+            "value": 984,
+            "label": "Horse Trails"
+        },
+        {
+            "value": 985,
+            "label": "Horses Allowed in Community"
+        },
+        {
+            "value": 1134,
+            "label": "Horseshoe Lawn Game"
+        },
+        {
+            "value": 451,
+            "label": "Hot Tub"
+        },
+        {
+            "value": 46,
+            "label": "Hotel"
+        },
+        {
+            "value": 227,
+            "label": "House Sitter Services"
+        },
+        {
+            "value": 1047,
+            "label": "Housekeeping Services"
+        },
+        {
+            "value": 588,
+            "label": "Humidity Control"
+        },
+        {
+            "value": 569,
+            "label": "Hydromassage or Jetted Bathtub"
+        },
+        {
+            "value": 175,
+            "label": "Ice Maker"
+        },
+        {
+            "value": 737,
+            "label": "Ice Maker"
+        },
+        {
+            "value": 518,
+            "label": "Ice Skating Rink"
+        },
+        {
+            "value": 578,
+            "label": "In-Law or Guest Suite"
+        },
+        {
+            "value": 378,
+            "label": "Individual Leases Available"
+        },
+        {
+            "value": 359,
+            "label": "Individual Locking Bedrooms"
+        },
+        {
+            "value": 176,
+            "label": "Individually Metered"
+        },
+        {
+            "value": 965,
+            "label": "Indoor Community Pool"
+        },
+        {
+            "value": 673,
+            "label": "Indoor Grill"
+        },
+        {
+            "value": 433,
+            "label": "Indoor Pool"
+        },
+        {
+            "value": 91,
+            "label": "Infrastructure"
+        },
+        {
+            "value": 270,
+            "label": "Instant Hot Water"
+        },
+        {
+            "value": 717,
+            "label": "Instant Hot Water"
+        },
+        {
+            "value": 899,
+            "label": "Insulated Garage"
+        },
+        {
+            "value": 271,
+            "label": "Intercom"
+        },
+        {
+            "value": 602,
+            "label": "Intercom"
+        },
+        {
+            "value": 113,
+            "label": "Internet"
+        },
+        {
+            "value": 862,
+            "label": "Intracoastal View"
+        },
+        {
+            "value": 337,
+            "label": "Iron"
+        },
+        {
+            "value": 272,
+            "label": "Island Kitchen"
+        },
+        {
+            "value": 541,
+            "label": "Jack-and-Jill Bathroom"
+        },
+        {
+            "value": 501,
+            "label": "Kayak/Canoe"
+        },
+        {
+            "value": 379,
+            "label": "Key Fob Entry"
+        },
+        {
+            "value": 177,
+            "label": "Key-controlled access"
+        },
+        {
+            "value": 96,
+            "label": "Kiosk/Cart Space"
+        },
+        {
+            "value": 170,
+            "label": "Kitchen"
+        },
+        {
+            "value": 392,
+            "label": "Kitchen"
+        },
+        {
+            "value": 718,
+            "label": "Kitchen Fixtures"
+        },
+        {
+            "value": 719,
+            "label": "Kitchen Island"
+        },
+        {
+            "value": 748,
+            "label": "Kitchen Range"
+        },
+        {
+            "value": 836,
+            "label": "La Cantina or Zero Corner Doors"
+        },
+        {
+            "value": 47,
+            "label": "Laboratory"
+        },
+        {
+            "value": 863,
+            "label": "Lagoon View"
+        },
+        {
+            "value": 492,
+            "label": "Lake"
+        },
+        {
+            "value": 228,
+            "label": "Lake Access"
+        },
+        {
+            "value": 874,
+            "label": "Lake Front"
+        },
+        {
+            "value": 864,
+            "label": "Lake View"
+        },
+        {
+            "value": 1033,
+            "label": "Lakefront Beach"
+        },
+        {
+            "value": 700,
+            "label": "Laminate Countertops"
+        },
+        {
+            "value": 778,
+            "label": "Laminate Flooring"
+        },
+        {
+            "value": 937,
+            "label": "Lanai"
+        },
+        {
+            "value": 842,
+            "label": "Landscaped"
+        },
+        {
+            "value": 966,
+            "label": "Lap or Exercise Community Pool"
+        },
+        {
+            "value": 360,
+            "label": "Large Bedrooms"
+        },
+        {
+            "value": 906,
+            "label": "Laundry Cabinets"
+        },
+        {
+            "value": 907,
+            "label": "Laundry Chute"
+        },
+        {
+            "value": 908,
+            "label": "Laundry Closet"
+        },
+        {
+            "value": 48,
+            "label": "Laundry Facilities"
+        },
+        {
+            "value": 1063,
+            "label": "Laundry Facilities"
+        },
+        {
+            "value": 909,
+            "label": "Laundry located on lower level"
+        },
+        {
+            "value": 910,
+            "label": "Laundry located on main level"
+        },
+        {
+            "value": 911,
+            "label": "Laundry located on upper level"
+        },
+        {
+            "value": 912,
+            "label": "Laundry Room"
+        },
+        {
+            "value": 140,
+            "label": "Laundry Service"
+        },
+        {
+            "value": 1048,
+            "label": "Laundry Service"
+        },
+        {
+            "value": 913,
+            "label": "Laundry Tub"
+        },
+        {
+            "value": 273,
+            "label": "Lawn"
+        },
+        {
+            "value": 921,
+            "label": "Lawn"
+        },
+        {
+            "value": 1052,
+            "label": "Lawn Maintenance Included"
+        },
+        {
+            "value": 967,
+            "label": "Lazy River"
+        },
+        {
+            "value": 103,
+            "label": "LEED Certified"
+        },
+        {
+            "value": 105,
+            "label": "LEED Certified - Gold"
+        },
+        {
+            "value": 106,
+            "label": "LEED Certified - Platinum"
+        },
+        {
+            "value": 104,
+            "label": "LEED Certified - Silver"
+        },
+        {
+            "value": 108,
+            "label": "LEED Precertified"
+        },
+        {
+            "value": 109,
+            "label": "LEED Registered"
+        },
+        {
+            "value": 821,
+            "label": "Library"
+        },
+        {
+            "value": 274,
+            "label": "Library (Rooms)"
+        },
+        {
+            "value": 701,
+            "label": "Limestone Countertops"
+        },
+        {
+            "value": 275,
+            "label": "Linen Closet"
+        },
+        {
+            "value": 1120,
+            "label": "Live Work Allowed"
+        },
+        {
+            "value": 822,
+            "label": "Living Room"
+        },
+        {
+            "value": 1043,
+            "label": "Lobby"
+        },
+        {
+            "value": 428,
+            "label": "Lockable Office"
+        },
+        {
+            "value": 996,
+            "label": "Locker Room"
+        },
+        {
+            "value": 508,
+            "label": "Lodging"
+        },
+        {
+            "value": 823,
+            "label": "Loft"
+        },
+        {
+            "value": 276,
+            "label": "Loft Layout"
+        },
+        {
+            "value": 232,
+            "label": "Lounge"
+        },
+        {
+            "value": 1098,
+            "label": "Lounge"
+        },
+        {
+            "value": 779,
+            "label": "Luxury Vinyl Plank Tile Flooring"
+        },
+        {
+            "value": 780,
+            "label": "Luxury Vinyl Tile Flooring"
+        },
+        {
+            "value": 141,
+            "label": "Maid Service"
+        },
+        {
+            "value": 393,
+            "label": "Mail and Package Handling"
+        },
+        {
+            "value": 394,
+            "label": "Mail Services"
+        },
+        {
+            "value": 579,
+            "label": "Main Floor Bedroom"
+        },
+        {
+            "value": 580,
+            "label": "Main Floor Primary Bedroom"
+        },
+        {
+            "value": 233,
+            "label": "Maintenance on site"
+        },
+        {
+            "value": 545,
+            "label": "Marble Bathroom Countertops"
+        },
+        {
+            "value": 702,
+            "label": "Marble Countertops"
+        },
+        {
+            "value": 781,
+            "label": "Marble Flooring"
+        },
+        {
+            "value": 562,
+            "label": "Marble Shower"
+        },
+        {
+            "value": 435,
+            "label": "Marina"
+        },
+        {
+            "value": 1034,
+            "label": "Marina"
+        },
+        {
+            "value": 865,
+            "label": "Marina View"
+        },
+        {
+            "value": 1049,
+            "label": "Massage Therapy Room"
+        },
+        {
+            "value": 234,
+            "label": "Meal Service"
+        },
+        {
+            "value": 142,
+            "label": "Media Center/Movie Theatre"
+        },
+        {
+            "value": 1050,
+            "label": "Medical Services"
+        },
+        {
+            "value": 647,
+            "label": "Mediterranean Architecture"
+        },
+        {
+            "value": 446,
+            "label": "Meeting Event Space"
+        },
+        {
+            "value": 1099,
+            "label": "Meeting Room"
+        },
+        {
+            "value": 426,
+            "label": "Meeting Room Allowance"
+        },
+        {
+            "value": 395,
+            "label": "Meeting Rooms"
+        },
+        {
+            "value": 396,
+            "label": "Meeting Rooms - Video Conferencing"
+        },
+        {
+            "value": 397,
+            "label": "Member Lounge"
+        },
+        {
+            "value": 703,
+            "label": "Metal Countertops"
+        },
+        {
+            "value": 50,
+            "label": "Metro/Subway"
+        },
+        {
+            "value": 51,
+            "label": "Mezzanine"
+        },
+        {
+            "value": 52,
+            "label": "Microwave"
+        },
+        {
+            "value": 738,
+            "label": "Microwave"
+        },
+        {
+            "value": 648,
+            "label": "Midcentury Modern Architecture"
+        },
+        {
+            "value": 574,
+            "label": "Mirrored Closets Doors"
+        },
+        {
+            "value": 649,
+            "label": "Modern Architecture"
+        },
+        {
+            "value": 650,
+            "label": "Modern Farmhouse Architecture"
+        },
+        {
+            "value": 374,
+            "label": "Monument Signage"
+        },
+        {
+            "value": 1035,
+            "label": "Mooring Area"
+        },
+        {
+            "value": 277,
+            "label": "Mother-in-law Unit"
+        },
+        {
+            "value": 651,
+            "label": "Mountain Contemporary Architecture"
+        },
+        {
+            "value": 866,
+            "label": "Mountain View"
+        },
+        {
+            "value": 1135,
+            "label": "Mountain Views Throughout Community"
+        },
+        {
+            "value": 278,
+            "label": "Mud Room"
+        },
+        {
+            "value": 914,
+            "label": "Mud Room"
+        },
+        {
+            "value": 235,
+            "label": "Multi Use Room"
+        },
+        {
+            "value": 524,
+            "label": "Multi-Purpose Field"
+        },
+        {
+            "value": 453,
+            "label": "Multi-Room Suites"
+        },
+        {
+            "value": 652,
+            "label": "Multigenerational Home"
+        },
+        {
+            "value": 563,
+            "label": "Multiple Shower Heads"
+        },
+        {
+            "value": 314,
+            "label": "Natural Light"
+        },
+        {
+            "value": 511,
+            "label": "Nature Center"
+        },
+        {
+            "value": 997,
+            "label": "Near a National Forest"
+        },
+        {
+            "value": 1126,
+            "label": "Near Conservation Area"
+        },
+        {
+            "value": 1144,
+            "label": "No Cats Allowed"
+        },
+        {
+            "value": 1146,
+            "label": "No Dogs Allowed"
+        },
+        {
+            "value": 633,
+            "label": "No Interior Steps"
+        },
+        {
+            "value": 979,
+            "label": "Non-Equity Golf Club Membership"
+        },
+        {
+            "value": 398,
+            "label": "Nursing Mother's Room"
+        },
+        {
+            "value": 512,
+            "label": "Ocean"
+        },
+        {
+            "value": 875,
+            "label": "Ocean Front"
+        },
+        {
+            "value": 867,
+            "label": "Ocean View"
+        },
+        {
+            "value": 1142,
+            "label": "Off-Street Parking"
+        },
+        {
+            "value": 279,
+            "label": "Office"
+        },
+        {
+            "value": 824,
+            "label": "Office"
+        },
+        {
+            "value": 420,
+            "label": "Office Design Services"
+        },
+        {
+            "value": 399,
+            "label": "Office Supplies"
+        },
+        {
+            "value": 400,
+            "label": "Office Supplies - Copiers"
+        },
+        {
+            "value": 401,
+            "label": "Office Supplies - Printers"
+        },
+        {
+            "value": 402,
+            "label": "Office Supplies - Scanners"
+        },
+        {
+            "value": 236,
+            "label": "On-Site ATM"
+        },
+        {
+            "value": 1064,
+            "label": "On-Site ATM"
+        },
+        {
+            "value": 431,
+            "label": "On-Site Bar"
+        },
+        {
+            "value": 432,
+            "label": "On-Site Casino"
+        },
+        {
+            "value": 1053,
+            "label": "On-Site Maintenance"
+        },
+        {
+            "value": 143,
+            "label": "On-Site Retail"
+        },
+        {
+            "value": 1065,
+            "label": "On-Site Retail"
+        },
+        {
+            "value": 539,
+            "label": "On-Site Security Staff"
+        },
+        {
+            "value": 237,
+            "label": "Online Services"
+        },
+        {
+            "value": 403,
+            "label": "Onsite Fitness Center"
+        },
+        {
+            "value": 404,
+            "label": "Onsite IT Staff"
+        },
+        {
+            "value": 405,
+            "label": "Onsite Management"
+        },
+        {
+            "value": 406,
+            "label": "Onsite Security Staff"
+        },
+        {
+            "value": 801,
+            "label": "Open Floorplan"
+        },
+        {
+            "value": 474,
+            "label": "Open Green Spaces or Plazas"
+        },
+        {
+            "value": 938,
+            "label": "Open Patio"
+        },
+        {
+            "value": 316,
+            "label": "Open-Plan"
+        },
+        {
+            "value": 425,
+            "label": "Operable Windows"
+        },
+        {
+            "value": 664,
+            "label": "Optional Casita"
+        },
+        {
+            "value": 665,
+            "label": "Optional Finished Basement"
+        },
+        {
+            "value": 666,
+            "label": "Optional Multi-Generational Suite"
+        },
+        {
+            "value": 929,
+            "label": "Outdoor Barbecue Grill"
+        },
+        {
+            "value": 1113,
+            "label": "Outdoor Cooking Area"
+        },
+        {
+            "value": 930,
+            "label": "Outdoor Fireplace"
+        },
+        {
+            "value": 1114,
+            "label": "Outdoor Fireplace"
+        },
+        {
+            "value": 1115,
+            "label": "Outdoor Kitchen"
+        },
+        {
+            "value": 434,
+            "label": "Outdoor Pool"
+        },
+        {
+            "value": 376,
+            "label": "Outdoor Seating"
+        },
+        {
+            "value": 180,
+            "label": "Oven"
+        },
+        {
+            "value": 745,
+            "label": "Oven"
+        },
+        {
+            "value": 1059,
+            "label": "Package Room"
+        },
+        {
+            "value": 144,
+            "label": "Package Service"
+        },
+        {
+            "value": 757,
+            "label": "Panel Refrigerator"
+        },
+        {
+            "value": 802,
+            "label": "Paneling"
+        },
+        {
+            "value": 280,
+            "label": "Pantry"
+        },
+        {
+            "value": 998,
+            "label": "Park"
+        },
+        {
+            "value": 514,
+            "label": "Parking Lot"
+        },
+        {
+            "value": 85,
+            "label": "Partial Stories Exist"
+        },
+        {
+            "value": 886,
+            "label": "Partially Finished Basement"
+        },
+        {
+            "value": 317,
+            "label": "Partitioned Offices"
+        },
+        {
+            "value": 1100,
+            "label": "Party Room"
+        },
+        {
+            "value": 209,
+            "label": "PATH"
+        },
+        {
+            "value": 281,
+            "label": "Patio"
+        },
+        {
+            "value": 939,
+            "label": "Patio"
+        },
+        {
+            "value": 653,
+            "label": "Patio Home"
+        },
+        {
+            "value": 318,
+            "label": "Perimeter Trunking"
+        },
+        {
+            "value": 603,
+            "label": "Pest Guard System"
+        },
+        {
+            "value": 240,
+            "label": "Pet Care"
+        },
+        {
+            "value": 145,
+            "label": "Pet Play Area"
+        },
+        {
+            "value": 241,
+            "label": "Pet Washing Station"
+        },
+        {
+            "value": 338,
+            "label": "Pet-Friendly"
+        },
+        {
+            "value": 516,
+            "label": "Petting Zoo"
+        },
+        {
+            "value": 621,
+            "label": "PEX Plumbing"
+        },
+        {
+            "value": 407,
+            "label": "Phone Booths"
+        },
+        {
+            "value": 502,
+            "label": "Pickleball"
+        },
+        {
+            "value": 540,
+            "label": "Pickleball Court"
+        },
+        {
+            "value": 1013,
+            "label": "Pickleball Courts"
+        },
+        {
+            "value": 55,
+            "label": "Picnic Area"
+        },
+        {
+            "value": 493,
+            "label": "Picnic Area"
+        },
+        {
+            "value": 1116,
+            "label": "Picnic Area"
+        },
+        {
+            "value": 1121,
+            "label": "Pied-a-Terre Allowed"
+        },
+        {
+            "value": 1084,
+            "label": "Pier or Dock"
+        },
+        {
+            "value": 146,
+            "label": "Planned Social Activities"
+        },
+        {
+            "value": 1060,
+            "label": "Planned Social Activities"
+        },
+        {
+            "value": 56,
+            "label": "Playground"
+        },
+        {
+            "value": 462,
+            "label": "Playground(s)"
+        },
+        {
+            "value": 475,
+            "label": "Playground(s)"
+        },
+        {
+            "value": 503,
+            "label": "Playground(s)"
+        },
+        {
+            "value": 320,
+            "label": "Plug & Play"
+        },
+        {
+            "value": 294,
+            "label": "Plus 15"
+        },
+        {
+            "value": 476,
+            "label": "Pocket Park"
+        },
+        {
+            "value": 57,
+            "label": "Pond"
+        },
+        {
+            "value": 242,
+            "label": "Pond"
+        },
+        {
+            "value": 955,
+            "label": "Pond"
+        },
+        {
+            "value": 1036,
+            "label": "Pond in Community"
+        },
+        {
+            "value": 58,
+            "label": "Pool"
+        },
+        {
+            "value": 463,
+            "label": "Pool"
+        },
+        {
+            "value": 477,
+            "label": "Pool"
+        },
+        {
+            "value": 494,
+            "label": "Pool"
+        },
+        {
+            "value": 282,
+            "label": "Porch"
+        },
+        {
+            "value": 940,
+            "label": "Porch"
+        },
+        {
+            "value": 464,
+            "label": "Portable Exterior Classrooms"
+        },
+        {
+            "value": 720,
+            "label": "Pot Filler"
+        },
+        {
+            "value": 682,
+            "label": "Pots and Pans Drawers"
+        },
+        {
+            "value": 542,
+            "label": "Powder Room"
+        },
+        {
+            "value": 611,
+            "label": "Power Generator"
+        },
+        {
+            "value": 848,
+            "label": "Premium Lot"
+        },
+        {
+            "value": 731,
+            "label": "Prep Kitchen"
+        },
+        {
+            "value": 721,
+            "label": "Prep Sink"
+        },
+        {
+            "value": 543,
+            "label": "Primary bathroom on main floor"
+        },
+        {
+            "value": 581,
+            "label": "Primary Bedroom Suite"
+        },
+        {
+            "value": 408,
+            "label": "Print + Copy services"
+        },
+        {
+            "value": 353,
+            "label": "Print/Copy Room"
+        },
+        {
+            "value": 363,
+            "label": "Private Bathroom"
+        },
+        {
+            "value": 956,
+            "label": "Private Beach"
+        },
+        {
+            "value": 1037,
+            "label": "Private Beach Club"
+        },
+        {
+            "value": 957,
+            "label": "Private Boat Dock"
+        },
+        {
+            "value": 667,
+            "label": "Private Elevator Upgrade"
+        },
+        {
+            "value": 849,
+            "label": "Private Lot"
+        },
+        {
+            "value": 949,
+            "label": "Private Pool"
+        },
+        {
+            "value": 354,
+            "label": "Private Restrooms"
+        },
+        {
+            "value": 556,
+            "label": "Private Water Closet"
+        },
+        {
+            "value": 843,
+            "label": "Private Yard"
+        },
+        {
+            "value": 529,
+            "label": "Professional Lease"
+        },
+        {
+            "value": 598,
+            "label": "Programmable Thermostat"
+        },
+        {
+            "value": 958,
+            "label": "Property Has Ocean Access"
+        },
+        {
+            "value": 59,
+            "label": "Property Manager on Site"
+        },
+        {
+            "value": 449,
+            "label": "Public Access Wifi"
+        },
+        {
+            "value": 959,
+            "label": "Public Beach"
+        },
+        {
+            "value": 1038,
+            "label": "Public Boat Ramp"
+        },
+        {
+            "value": 980,
+            "label": "Public Golf Club"
+        },
+        {
+            "value": 478,
+            "label": "Public Parking"
+        },
+        {
+            "value": 333,
+            "label": "Public Transportation"
+        },
+        {
+            "value": 981,
+            "label": "Putting Green"
+        },
+        {
+            "value": 148,
+            "label": "Putting Greens"
+        },
+        {
+            "value": 60,
+            "label": "Pylon Sign"
+        },
+        {
+            "value": 546,
+            "label": "Quartz Bathroom Countertops"
+        },
+        {
+            "value": 535,
+            "label": "Quartz Countertops"
+        },
+        {
+            "value": 704,
+            "label": "Quartz Countertops"
+        },
+        {
+            "value": 1014,
+            "label": "Racquetball"
+        },
+        {
+            "value": 149,
+            "label": "Racquetball Court"
+        },
+        {
+            "value": 61,
+            "label": "Raised Floor"
+        },
+        {
+            "value": 683,
+            "label": "Raised Panel Cabinets"
+        },
+        {
+            "value": 654,
+            "label": "Ranch Style House"
+        },
+        {
+            "value": 183,
+            "label": "Range"
+        },
+        {
+            "value": 749,
+            "label": "Range Hood"
+        },
+        {
+            "value": 204,
+            "label": "Reception"
+        },
+        {
+            "value": 321,
+            "label": "Reception"
+        },
+        {
+            "value": 421,
+            "label": "Receptionist Desk"
+        },
+        {
+            "value": 409,
+            "label": "Receptionist Services"
+        },
+        {
+            "value": 322,
+            "label": "Recessed Lighting"
+        },
+        {
+            "value": 803,
+            "label": "Recessed Lighting"
+        },
+        {
+            "value": 410,
+            "label": "Recording Room"
+        },
+        {
+            "value": 283,
+            "label": "Recreation Room"
+        },
+        {
+            "value": 825,
+            "label": "Recreation Room"
+        },
+        {
+            "value": 999,
+            "label": "Recreation Room"
+        },
+        {
+            "value": 1000,
+            "label": "Recreational Area"
+        },
+        {
+            "value": 150,
+            "label": "Recycling"
+        },
+        {
+            "value": 411,
+            "label": "Refreshments"
+        },
+        {
+            "value": 412,
+            "label": "Refreshments - Alcoholic Beverages"
+        },
+        {
+            "value": 413,
+            "label": "Refreshments - Complimentary"
+        },
+        {
+            "value": 178,
+            "label": "Refrigerator"
+        },
+        {
+            "value": 1147,
+            "label": "Refrigerator"
+        },
+        {
+            "value": 506,
+            "label": "Rent For Events"
+        },
+        {
+            "value": 151,
+            "label": "Renters Insurance Program"
+        },
+        {
+            "value": 1073,
+            "label": "Resident Manager or Management On Site"
+        },
+        {
+            "value": 1001,
+            "label": "Resort Property"
+        },
+        {
+            "value": 62,
+            "label": "Restaurant"
+        },
+        {
+            "value": 1066,
+            "label": "Restaurant"
+        },
+        {
+            "value": 515,
+            "label": "Restrooms"
+        },
+        {
+            "value": 63,
+            "label": "Retail Facilities"
+        },
+        {
+            "value": 582,
+            "label": "Retreat"
+        },
+        {
+            "value": 722,
+            "label": "Reverse Osmosis System"
+        },
+        {
+            "value": 513,
+            "label": "River"
+        },
+        {
+            "value": 876,
+            "label": "River Front"
+        },
+        {
+            "value": 868,
+            "label": "River View"
+        },
+        {
+            "value": 206,
+            "label": "Roof Terrace"
+        },
+        {
+            "value": 941,
+            "label": "Rooftop Deck"
+        },
+        {
+            "value": 1117,
+            "label": "Rooftop Deck"
+        },
+        {
+            "value": 64,
+            "label": "Room Service"
+        },
+        {
+            "value": 455,
+            "label": "Room Service"
+        },
+        {
+            "value": 365,
+            "label": "Roommate Matching"
+        },
+        {
+            "value": 900,
+            "label": "RV Garage"
+        },
+        {
+            "value": 507,
+            "label": "RV Hookup"
+        },
+        {
+            "value": 655,
+            "label": "Santa Barbara Architecture"
+        },
+        {
+            "value": 656,
+            "label": "Santa Fe Architecture"
+        },
+        {
+            "value": 617,
+            "label": "Satellite Dish"
+        },
+        {
+            "value": 179,
+            "label": "Satellite TV"
+        },
+        {
+            "value": 66,
+            "label": "Sauna"
+        },
+        {
+            "value": 826,
+            "label": "Sauna"
+        },
+        {
+            "value": 1002,
+            "label": "Sauna"
+        },
+        {
+            "value": 942,
+            "label": "Screened Deck"
+        },
+        {
+            "value": 943,
+            "label": "Screened Patio"
+        },
+        {
+            "value": 944,
+            "label": "Screened Porch"
+        },
+        {
+            "value": 877,
+            "label": "Sea Front"
+        },
+        {
+            "value": 679,
+            "label": "Second Dishwasher"
+        },
+        {
+            "value": 732,
+            "label": "Second Kitchen"
+        },
+        {
+            "value": 733,
+            "label": "Second Kitchen Pantry"
+        },
+        {
+            "value": 758,
+            "label": "Second Refrigerator"
+        },
+        {
+            "value": 674,
+            "label": "Second Stove"
+        },
+        {
+            "value": 557,
+            "label": "Secondary Bathroom Double Sinks"
+        },
+        {
+            "value": 324,
+            "label": "Secure Storage"
+        },
+        {
+            "value": 901,
+            "label": "Secured Garage or Parking"
+        },
+        {
+            "value": 465,
+            "label": "Security Guard On Site"
+        },
+        {
+            "value": 1074,
+            "label": "Security Service"
+        },
+        {
+            "value": 68,
+            "label": "Security System"
+        },
+        {
+            "value": 161,
+            "label": "Security System"
+        },
+        {
+            "value": 325,
+            "label": "Security System"
+        },
+        {
+            "value": 604,
+            "label": "Security System"
+        },
+        {
+            "value": 590,
+            "label": "SEER Rated 13-15 Air Conditioning Units"
+        },
+        {
+            "value": 589,
+            "label": "SEER Rated 13+ Air Conditioning Units"
+        },
+        {
+            "value": 591,
+            "label": "SEER Rated 14+ Air Conditioning Units"
+        },
+        {
+            "value": 592,
+            "label": "SEER Rated 16+ Air Conditioning Units"
+        },
+        {
+            "value": 746,
+            "label": "Self Cleaning Oven"
+        },
+        {
+            "value": 684,
+            "label": "Self-Closing Cabinet Doors"
+        },
+        {
+            "value": 685,
+            "label": "Self-Closing Drawers"
+        },
+        {
+            "value": 1122,
+            "label": "Senior Living"
+        },
+        {
+            "value": 605,
+            "label": "Sentricon Termite Elimination System"
+        },
+        {
+            "value": 609,
+            "label": "Septic Pump"
+        },
+        {
+            "value": 610,
+            "label": "Septic System"
+        },
+        {
+            "value": 89,
+            "label": "Served by Rail"
+        },
+        {
+            "value": 1044,
+            "label": "Service Elevator"
+        },
+        {
+            "value": 686,
+            "label": "Shaker Cabinets"
+        },
+        {
+            "value": 87,
+            "label": "Shallow Bay"
+        },
+        {
+            "value": 804,
+            "label": "Shiplap"
+        },
+        {
+            "value": 1067,
+            "label": "Shops"
+        },
+        {
+            "value": 326,
+            "label": "Shower Facilities"
+        },
+        {
+            "value": 1015,
+            "label": "Shuffleboard Court"
+        },
+        {
+            "value": 69,
+            "label": "Shuttle Service"
+        },
+        {
+            "value": 366,
+            "label": "Shuttle To Campus"
+        },
+        {
+            "value": 147,
+            "label": "Shuttle to Train"
+        },
+        {
+            "value": 1078,
+            "label": "Shuttle To Train"
+        },
+        {
+            "value": 70,
+            "label": "Signage"
+        },
+        {
+            "value": 71,
+            "label": "Signalized Intersection"
+        },
+        {
+            "value": 915,
+            "label": "Sink Near Laundry"
+        },
+        {
+            "value": 827,
+            "label": "Sitting Room"
+        },
+        {
+            "value": 675,
+            "label": "Six Burner Stove"
+        },
+        {
+            "value": 1016,
+            "label": "Skate Park"
+        },
+        {
+            "value": 495,
+            "label": "Skateboard"
+        },
+        {
+            "value": 456,
+            "label": "Ski (direct access)"
+        },
+        {
+            "value": 1003,
+            "label": "Ski Resort"
+        },
+        {
+            "value": 1004,
+            "label": "Ski Trails"
+        },
+        {
+            "value": 375,
+            "label": "Sky Terrace"
+        },
+        {
+            "value": 72,
+            "label": "Skylights"
+        },
+        {
+            "value": 284,
+            "label": "Skylights"
+        },
+        {
+            "value": 805,
+            "label": "Skylights"
+        },
+        {
+            "value": 869,
+            "label": "Skyline View"
+        },
+        {
+            "value": 100,
+            "label": "Skyway"
+        },
+        {
+            "value": 782,
+            "label": "Slate Flooring"
+        },
+        {
+            "value": 739,
+            "label": "Smart Appliances"
+        },
+        {
+            "value": 606,
+            "label": "Smart Doorbell"
+        },
+        {
+            "value": 612,
+            "label": "Smart Home Wiring"
+        },
+        {
+            "value": 607,
+            "label": "Smart Lights or Controls"
+        },
+        {
+            "value": 613,
+            "label": "Smart Outlets"
+        },
+        {
+            "value": 608,
+            "label": "Smart Thermostat"
+        },
+        {
+            "value": 532,
+            "label": "Smoke Detector"
+        },
+        {
+            "value": 537,
+            "label": "Smoke Detector"
+        },
+        {
+            "value": 152,
+            "label": "Smoke Free"
+        },
+        {
+            "value": 285,
+            "label": "Smoke Free"
+        },
+        {
+            "value": 450,
+            "label": "Smoke-Free"
+        },
+        {
+            "value": 1054,
+            "label": "Snow Removal"
+        },
+        {
+            "value": 705,
+            "label": "Soapstone Countertops"
+        },
+        {
+            "value": 466,
+            "label": "Soccer"
+        },
+        {
+            "value": 496,
+            "label": "Soccer"
+        },
+        {
+            "value": 1017,
+            "label": "Soccer Field"
+        },
+        {
+            "value": 458,
+            "label": "Softball"
+        },
+        {
+            "value": 614,
+            "label": "Solar Power System"
+        },
+        {
+            "value": 668,
+            "label": "Solar Power System Upgrade"
+        },
+        {
+            "value": 622,
+            "label": "Solar Water Heater"
+        },
+        {
+            "value": 547,
+            "label": "Solid Surface Bathroom Countertops"
+        },
+        {
+            "value": 706,
+            "label": "Solid Surface Countertops"
+        },
+        {
+            "value": 687,
+            "label": "Solid Wood Cabinet"
+        },
+        {
+            "value": 806,
+            "label": "Sound System"
+        },
+        {
+            "value": 73,
+            "label": "Spa"
+        },
+        {
+            "value": 950,
+            "label": "Spa"
+        },
+        {
+            "value": 422,
+            "label": "Space Branding"
+        },
+        {
+            "value": 657,
+            "label": "Spanish Architecture"
+        },
+        {
+            "value": 968,
+            "label": "Splash Pad"
+        },
+        {
+            "value": 558,
+            "label": "Split Vanities"
+        },
+        {
+            "value": 1018,
+            "label": "Sport Court"
+        },
+        {
+            "value": 601,
+            "label": "Spray Foam Insulation"
+        },
+        {
+            "value": 181,
+            "label": "Sprinkler System"
+        },
+        {
+            "value": 844,
+            "label": "Sprinkler System"
+        },
+        {
+            "value": 916,
+            "label": "Stacked Washer and Dryer"
+        },
+        {
+            "value": 917,
+            "label": "Stacked Washer and Dryer Hookup"
+        },
+        {
+            "value": 479,
+            "label": "Stadiums"
+        },
+        {
+            "value": 182,
+            "label": "Stainless Steel Appliances"
+        },
+        {
+            "value": 740,
+            "label": "Stainless Steel Appliances"
+        },
+        {
+            "value": 707,
+            "label": "Stainless Steel Countertops"
+        },
+        {
+            "value": 423,
+            "label": "Standing Desks"
+        },
+        {
+            "value": 1068,
+            "label": "Steam Room"
+        },
+        {
+            "value": 564,
+            "label": "Steam Shower"
+        },
+        {
+            "value": 548,
+            "label": "Stone Bathroom Countertops"
+        },
+        {
+            "value": 708,
+            "label": "Stone Countertops"
+        },
+        {
+            "value": 783,
+            "label": "Stone Flooring"
+        },
+        {
+            "value": 414,
+            "label": "Storage"
+        },
+        {
+            "value": 415,
+            "label": "Storage - Lockers"
+        },
+        {
+            "value": 424,
+            "label": "Storage - Lockers"
+        },
+        {
+            "value": 74,
+            "label": "Storage Space"
+        },
+        {
+            "value": 207,
+            "label": "Storage Space"
+        },
+        {
+            "value": 927,
+            "label": "Storm Cellar or Shelter"
+        },
+        {
+            "value": 75,
+            "label": "Street parking only"
+        },
+        {
+            "value": 367,
+            "label": "Study Lounge"
+        },
+        {
+            "value": 887,
+            "label": "Sump Pump"
+        },
+        {
+            "value": 960,
+            "label": "Sun Deck"
+        },
+        {
+            "value": 945,
+            "label": "Sun or Florida Room"
+        },
+        {
+            "value": 245,
+            "label": "Sundeck"
+        },
+        {
+            "value": 1118,
+            "label": "Sundeck"
+        },
+        {
+            "value": 185,
+            "label": "Sunroom"
+        },
+        {
+            "value": 186,
+            "label": "Surround Sound"
+        },
+        {
+            "value": 902,
+            "label": "Tandem Garage"
+        },
+        {
+            "value": 623,
+            "label": "Tankless Water Heater"
+        },
+        {
+            "value": 114,
+            "label": "Tanning Salon"
+        },
+        {
+            "value": 1069,
+            "label": "Tanning Salon"
+        },
+        {
+            "value": 76,
+            "label": "Tenant Controlled HVAC"
+        },
+        {
+            "value": 447,
+            "label": "Tennis"
+        },
+        {
+            "value": 467,
+            "label": "Tennis"
+        },
+        {
+            "value": 497,
+            "label": "Tennis"
+        },
+        {
+            "value": 1005,
+            "label": "Tennis Club"
+        },
+        {
+            "value": 77,
+            "label": "Tennis Court"
+        },
+        {
+            "value": 1019,
+            "label": "Tennis Courts"
+        },
+        {
+            "value": 946,
+            "label": "Terrace"
+        },
+        {
+            "value": 784,
+            "label": "Terrazzo Flooring"
+        },
+        {
+            "value": 1101,
+            "label": "Theater or Screening Room"
+        },
+        {
+            "value": 570,
+            "label": "Tile Bathroom"
+        },
+        {
+            "value": 549,
+            "label": "Tile Bathroom Countertop"
+        },
+        {
+            "value": 709,
+            "label": "Tile Countertops"
+        },
+        {
+            "value": 785,
+            "label": "Tile Flooring"
+        },
+        {
+            "value": 164,
+            "label": "Tile Floors"
+        },
+        {
+            "value": 710,
+            "label": "Tiled Backsplash"
+        },
+        {
+            "value": 443,
+            "label": "Time Share"
+        },
+        {
+            "value": 850,
+            "label": "Top Floor"
+        },
+        {
+            "value": 1137,
+            "label": "Tot Lot"
+        },
+        {
+            "value": 468,
+            "label": "Track"
+        },
+        {
+            "value": 86,
+            "label": "Trading Floor"
+        },
+        {
+            "value": 658,
+            "label": "Traditional Architecture"
+        },
+        {
+            "value": 498,
+            "label": "Trails"
+        },
+        {
+            "value": 1006,
+            "label": "Trails"
+        },
+        {
+            "value": 480,
+            "label": "Trails/Walking Paths"
+        },
+        {
+            "value": 1079,
+            "label": "Transportation Service"
+        },
+        {
+            "value": 1055,
+            "label": "Trash Chute"
+        },
+        {
+            "value": 286,
+            "label": "Trash Compactor"
+        },
+        {
+            "value": 723,
+            "label": "Trash Compactor"
+        },
+        {
+            "value": 153,
+            "label": "Trash Pickup - Curbside"
+        },
+        {
+            "value": 154,
+            "label": "Trash Pickup - Door to Door"
+        },
+        {
+            "value": 711,
+            "label": "Travertine Countertops"
+        },
+        {
+            "value": 786,
+            "label": "Travertine Flooring"
+        },
+        {
+            "value": 807,
+            "label": "Tray Ceiling"
+        },
+        {
+            "value": 837,
+            "label": "Triple Pane Windows"
+        },
+        {
+            "value": 184,
+            "label": "Tub/Shower"
+        },
+        {
+            "value": 659,
+            "label": "Tudor Architecture"
+        },
+        {
+            "value": 660,
+            "label": "Tuscan Architecture"
+        },
+        {
+            "value": 593,
+            "label": "Two Cooling System Units"
+        },
+        {
+            "value": 599,
+            "label": "Two Heating Systems"
+        },
+        {
+            "value": 583,
+            "label": "Two Primary Bedrooms"
+        },
+        {
+            "value": 724,
+            "label": "Under Cabinet Lighting"
+        },
+        {
+            "value": 759,
+            "label": "Under Counter Refrigerator Drawer"
+        },
+        {
+            "value": 888,
+            "label": "Unfinished Basement"
+        },
+        {
+            "value": 79,
+            "label": "USDA/FDA"
+        },
+        {
+            "value": 90,
+            "label": "Utilities"
+        },
+        {
+            "value": 725,
+            "label": "Utility Sink"
+        },
+        {
+            "value": 287,
+            "label": "Vacuum System"
+        },
+        {
+            "value": 1080,
+            "label": "Valet Parking"
+        },
+        {
+            "value": 173,
+            "label": "Vaulted Ceiling"
+        },
+        {
+            "value": 808,
+            "label": "Vaulted Ceiling"
+        },
+        {
+            "value": 80,
+            "label": "Vending Machines"
+        },
+        {
+            "value": 531,
+            "label": "Ventilation - Venting"
+        },
+        {
+            "value": 947,
+            "label": "Veranda"
+        },
+        {
+            "value": 115,
+            "label": "Video Patrol"
+        },
+        {
+            "value": 1075,
+            "label": "Video Patrol"
+        },
+        {
+            "value": 155,
+            "label": "View"
+        },
+        {
+            "value": 187,
+            "label": "Views"
+        },
+        {
+            "value": 870,
+            "label": "Views"
+        },
+        {
+            "value": 1138,
+            "label": "Views Throughout Community"
+        },
+        {
+            "value": 156,
+            "label": "Vintage Building"
+        },
+        {
+            "value": 288,
+            "label": "Vinyl Flooring"
+        },
+        {
+            "value": 787,
+            "label": "Vinyl Flooring"
+        },
+        {
+            "value": 247,
+            "label": "Vision Impaired Accessible"
+        },
+        {
+            "value": 523,
+            "label": "Visitor Center"
+        },
+        {
+            "value": 1141,
+            "label": "Visitor Parking"
+        },
+        {
+            "value": 499,
+            "label": "Volleyball"
+        },
+        {
+            "value": 157,
+            "label": "Volleyball Court"
+        },
+        {
+            "value": 1020,
+            "label": "Volleyball Courts"
+        },
+        {
+            "value": 809,
+            "label": "Wainscoting"
+        },
+        {
+            "value": 368,
+            "label": "Walk To Campus"
+        },
+        {
+            "value": 575,
+            "label": "Walk-In Closet"
+        },
+        {
+            "value": 188,
+            "label": "Walk-In Closets"
+        },
+        {
+            "value": 726,
+            "label": "Walk-In Pantry"
+        },
+        {
+            "value": 565,
+            "label": "Walk-in Shower"
+        },
+        {
+            "value": 189,
+            "label": "Walk-In Showers"
+        },
+        {
+            "value": 889,
+            "label": "Walk-Out Basement"
+        },
+        {
+            "value": 534,
+            "label": "Walk-Up"
+        },
+        {
+            "value": 890,
+            "label": "Walk-Up Access"
+        },
+        {
+            "value": 533,
+            "label": "Walking Paths"
+        },
+        {
+            "value": 158,
+            "label": "Walking/Biking Trails"
+        },
+        {
+            "value": 289,
+            "label": "Warming Drawer"
+        },
+        {
+            "value": 741,
+            "label": "Warming Drawer"
+        },
+        {
+            "value": 918,
+            "label": "Washer And Dryer"
+        },
+        {
+            "value": 919,
+            "label": "Washer And Dryer Hookup"
+        },
+        {
+            "value": 81,
+            "label": "Washer/Dryer"
+        },
+        {
+            "value": 82,
+            "label": "Washer/Dryer Hookup"
+        },
+        {
+            "value": 961,
+            "label": "Water Access"
+        },
+        {
+            "value": 624,
+            "label": "Water Purifier"
+        },
+        {
+            "value": 625,
+            "label": "Water Softener"
+        },
+        {
+            "value": 871,
+            "label": "Water Views"
+        },
+        {
+            "value": 1136,
+            "label": "Water Views Throughout Community"
+        },
+        {
+            "value": 83,
+            "label": "Waterfront"
+        },
+        {
+            "value": 878,
+            "label": "Waterfront"
+        },
+        {
+            "value": 1039,
+            "label": "Waterfront Community"
+        },
+        {
+            "value": 1040,
+            "label": "Waterfront Owned by Association"
+        },
+        {
+            "value": 436,
+            "label": "Waterpark"
+        },
+        {
+            "value": 520,
+            "label": "Waterpark"
+        },
+        {
+            "value": 969,
+            "label": "Waterpark"
+        },
+        {
+            "value": 626,
+            "label": "Watersense Fixture"
+        },
+        {
+            "value": 448,
+            "label": "Wedding Venue"
+        },
+        {
+            "value": 627,
+            "label": "Well"
+        },
+        {
+            "value": 416,
+            "label": "Wellness Room"
+        },
+        {
+            "value": 290,
+            "label": "Wet Bar"
+        },
+        {
+            "value": 760,
+            "label": "Wet Bar"
+        },
+        {
+            "value": 84,
+            "label": "Wet Lab"
+        },
+        {
+            "value": 634,
+            "label": "Wheelchair Access"
+        },
+        {
+            "value": 133,
+            "label": "Wheelchair Accessible"
+        },
+        {
+            "value": 538,
+            "label": "Wheelchair Accessible"
+        },
+        {
+            "value": 291,
+            "label": "Wheelchair Accessible (Rooms)"
+        },
+        {
+            "value": 571,
+            "label": "Whirlpool Bathtub"
+        },
+        {
+            "value": 688,
+            "label": "White Kitchen Cabinets"
+        },
+        {
+            "value": 872,
+            "label": "White Water Ocean Views"
+        },
+        {
+            "value": 628,
+            "label": "Whole House Water Purification"
+        },
+        {
+            "value": 159,
+            "label": "Wi-Fi"
+        },
+        {
+            "value": 191,
+            "label": "Wi-Fi"
+        },
+        {
+            "value": 328,
+            "label": "Wi-Fi"
+        },
+        {
+            "value": 618,
+            "label": "Wi-Fi Available"
+        },
+        {
+            "value": 292,
+            "label": "Window Coverings"
+        },
+        {
+            "value": 838,
+            "label": "Window Treatments"
+        },
+        {
+            "value": 427,
+            "label": "Windows"
+        },
+        {
+            "value": 828,
+            "label": "Wine Cellar"
+        },
+        {
+            "value": 761,
+            "label": "Wine Cooler"
+        },
+        {
+            "value": 762,
+            "label": "Wine Refrigerator"
+        },
+        {
+            "value": 829,
+            "label": "Wine Room"
+        },
+        {
+            "value": 773,
+            "label": "Wood Burning Fireplace"
+        },
+        {
+            "value": 712,
+            "label": "Wood Countertops"
+        },
+        {
+            "value": 788,
+            "label": "Wood Flooring"
+        },
+        {
+            "value": 839,
+            "label": "Wood Frame Window"
+        },
+        {
+            "value": 689,
+            "label": "Wood Stained Kitchen Cabinets"
+        },
+        {
+            "value": 1056,
+            "label": "Wooded Homesites"
+        },
+        {
+            "value": 293,
+            "label": "Workshop"
+        },
+        {
+            "value": 830,
+            "label": "Workshop"
+        },
+        {
+            "value": 342,
+            "label": "Workspace"
+        },
+        {
+            "value": 948,
+            "label": "Wrap Around Porch"
+        },
+        {
+            "value": 1041,
+            "label": "Yacht Club"
+        },
+        {
+            "value": 192,
+            "label": "Yard"
+        },
+        {
+            "value": 330,
+            "label": "Yard"
+        },
+        {
+            "value": 922,
+            "label": "Yard"
+        },
+        {
+            "value": 1021,
+            "label": "Yoga or Pilates Studio"
+        },
+        {
+            "value": 249,
+            "label": "Zen Garden"
+        },
+        {
+            "value": 1119,
+            "label": "Zen Garden"
+        },
+        {
+            "value": 160,
+            "label": "Zero Entry Pool"
+        },
+        {
+            "value": 970,
+            "label": "Zero Entry Pool"
+        },
+        {
+            "value": 1139,
+            "label": "Ziplining"
+        }
+    ],
+    "saleCondition": [
+        {
+            "value": 2,
+            "label": "1031 Exchange"
+        },
+        {
+            "value": 8,
+            "label": "Assemblage"
+        },
+        {
+            "value": 9,
+            "label": "Auction Sale"
+        },
+        {
+            "value": 40,
+            "label": "Bankruptcy Sale"
+        },
+        {
+            "value": 11,
+            "label": "Build to Suit"
+        },
+        {
+            "value": 19,
+            "label": "Building Contamination Issue"
+        },
+        {
+            "value": 49,
+            "label": "Building in Lease Up"
+        },
+        {
+            "value": 32,
+            "label": "Building in Shell Condition"
+        },
+        {
+            "value": 12,
+            "label": "Bulk/Portfolio Sale"
+        },
+        {
+            "value": 13,
+            "label": "Business Value Included"
+        },
+        {
+            "value": 14,
+            "label": "Condo Conversion"
+        },
+        {
+            "value": 44,
+            "label": "Condo De-conversion"
+        },
+        {
+            "value": 48,
+            "label": "Conversion Project"
+        },
+        {
+            "value": 36,
+            "label": "Court Appointed Sale"
+        },
+        {
+            "value": 38,
+            "label": "Debt Assumption"
+        },
+        {
+            "value": 15,
+            "label": "Deed Restriction"
+        },
+        {
+            "value": 20,
+            "label": "Deferred Maintenance"
+        },
+        {
+            "value": 7,
+            "label": "Direct Exchange"
+        },
+        {
+            "value": 1,
+            "label": "Distress Sale"
+        },
+        {
+            "value": 21,
+            "label": "Double Escrow"
+        },
+        {
+            "value": 43,
+            "label": "Entity Buy/Membership Interests"
+        },
+        {
+            "value": 16,
+            "label": "Estate/Probate Sale"
+        },
+        {
+            "value": 23,
+            "label": "Excess Land"
+        },
+        {
+            "value": 22,
+            "label": "Exercise of Option"
+        },
+        {
+            "value": 24,
+            "label": "Expansion"
+        },
+        {
+            "value": 53,
+            "label": "Forward Commitment"
+        },
+        {
+            "value": 52,
+            "label": "Forward Funding"
+        },
+        {
+            "value": 45,
+            "label": "Furniture, Fixtures and Equipment Included"
+        },
+        {
+            "value": 5,
+            "label": "Ground Lease (Leased Fee)"
+        },
+        {
+            "value": 4,
+            "label": "Ground Lease (Leasehold)"
+        },
+        {
+            "value": 25,
+            "label": "High Vacancy Property"
+        },
+        {
+            "value": 17,
+            "label": "Historical Site"
+        },
+        {
+            "value": 46,
+            "label": "Hotel Brand Change"
+        },
+        {
+            "value": 6,
+            "label": "Investment Triple Net"
+        },
+        {
+            "value": 26,
+            "label": "Land Contract"
+        },
+        {
+            "value": 18,
+            "label": "Lease Option"
+        },
+        {
+            "value": 42,
+            "label": "LIHTC"
+        },
+        {
+            "value": 47,
+            "label": "Long-Term Encumbrance(s)"
+        },
+        {
+            "value": 50,
+            "label": "Non Operating Hotel"
+        },
+        {
+            "value": 39,
+            "label": "Note Purchase"
+        },
+        {
+            "value": 27,
+            "label": "Partial Interest Transfer"
+        },
+        {
+            "value": 28,
+            "label": "Purchase By Tenant"
+        },
+        {
+            "value": 37,
+            "label": "Recapitalization"
+        },
+        {
+            "value": 29,
+            "label": "Redevelopment Project"
+        },
+        {
+            "value": 33,
+            "label": "REO Sale"
+        },
+        {
+            "value": 30,
+            "label": "Rolling Option/Takedown"
+        },
+        {
+            "value": 3,
+            "label": "Sale Leaseback"
+        },
+        {
+            "value": 34,
+            "label": "Short Sale"
+        },
+        {
+            "value": 31,
+            "label": "Soil Contamination Issue"
+        },
+        {
+            "value": 35,
+            "label": "Threat of Condemnation"
+        },
+        {
+            "value": 51,
+            "label": "VEFA"
+        },
+        {
+            "value": 41,
+            "label": "Zero Cash Flow Investment"
+        }
+    ],
+    "landType": [
+        {
+            "value": 4,
+            "label": "Agricultural"
+        },
+        {
+            "value": 2,
+            "label": "Commercial"
+        },
+        {
+            "value": 3,
+            "label": "Industrial"
+        },
+        {
+            "value": 1,
+            "label": "Residential"
+        }
+    ],
+    "useClass": [
+        {
+            "value": 1,
+            "label": "A1 (Shops)"
+        },
+        {
+            "value": 2,
+            "label": "A2 (Financial and Professional Services)"
+        },
+        {
+            "value": 3,
+            "label": "A3 (Restaurants and Cafes)"
+        },
+        {
+            "value": 4,
+            "label": "A4 (Drinking Establishments)"
+        },
+        {
+            "value": 5,
+            "label": "A5 (Hot Food Takeaway)"
+        },
+        {
+            "value": 19,
+            "label": "B1 (Business)"
+        },
+        {
+            "value": 20,
+            "label": "B2 (General Industrial)"
+        },
+        {
+            "value": 21,
+            "label": "B8 (Storage and Distribution)"
+        },
+        {
+            "value": 22,
+            "label": "C1 (Hotels)"
+        },
+        {
+            "value": 23,
+            "label": "C2 (Residential Institutions)"
+        },
+        {
+            "value": 24,
+            "label": "C2A (Secure Residential Institution)"
+        },
+        {
+            "value": 25,
+            "label": "C3 (Dwellinghouses)"
+        },
+        {
+            "value": 17,
+            "label": "Class 10 (Non Residential Institutions)"
+        },
+        {
+            "value": 18,
+            "label": "Class 11 (Assembly and Leisure)"
+        },
+        {
+            "value": 7,
+            "label": "Class 1A (Shops, Financial, and Professional)"
+        },
+        {
+            "value": 9,
+            "label": "Class 3 (Food and Drink)"
+        },
+        {
+            "value": 11,
+            "label": "Class 4 (Business)"
+        },
+        {
+            "value": 12,
+            "label": "Class 5 (General Industrial)"
+        },
+        {
+            "value": 13,
+            "label": "Class 6 (Storage and Distribution)"
+        },
+        {
+            "value": 14,
+            "label": "Class 7 (Hotels and Hostels)"
+        },
+        {
+            "value": 15,
+            "label": "Class 8 (Residential Institutions)"
+        },
+        {
+            "value": 16,
+            "label": "Class 9 (Houses)"
+        },
+        {
+            "value": 26,
+            "label": "D1 (Non-Residential Institutions)"
+        },
+        {
+            "value": 27,
+            "label": "D2 (Assembly and Leisure)"
+        },
+        {
+            "value": 28,
+            "label": "E (Commercial, Business and Service)"
+        },
+        {
+            "value": 29,
+            "label": "F.1 (Learning and Non-Residential Institutions)"
+        },
+        {
+            "value": 30,
+            "label": "F.2 (Local Community)"
+        },
+        {
+            "value": 6,
+            "label": "Not Specified"
+        },
+        {
+            "value": 10,
+            "label": "Sui Generis"
+        }
+    ],
+    "tenureType": [
+        {
+            "value": 1,
+            "label": "Freehold"
+        },
+        {
+            "value": 3,
+            "label": "Freehold/Long Leasehold"
+        },
+        {
+            "value": 2,
+            "label": "Long Leasehold"
+        }
+    ],
+    "floor": [
+        {
+            "value": 1000000,
+            "label": "100th Floor"
+        },
+        {
+            "value": 1010000,
+            "label": "101st Floor"
+        },
+        {
+            "value": 1020000,
+            "label": "102nd Floor"
+        },
+        {
+            "value": 1030000,
+            "label": "103rd Floor"
+        },
+        {
+            "value": 1040000,
+            "label": "104th Floor"
+        },
+        {
+            "value": 1050000,
+            "label": "105th Floor"
+        },
+        {
+            "value": 1060000,
+            "label": "106th Floor"
+        },
+        {
+            "value": 1070000,
+            "label": "107th Floor"
+        },
+        {
+            "value": 1080000,
+            "label": "108th Floor"
+        },
+        {
+            "value": 1090000,
+            "label": "109th Floor"
+        },
+        {
+            "value": 100000,
+            "label": "10th Floor"
+        },
+        {
+            "value": 1100000,
+            "label": "110th Floor"
+        },
+        {
+            "value": 1110000,
+            "label": "111th Floor"
+        },
+        {
+            "value": 1120000,
+            "label": "112th Floor"
+        },
+        {
+            "value": 1130000,
+            "label": "113th Floor"
+        },
+        {
+            "value": 1140000,
+            "label": "114th Floor"
+        },
+        {
+            "value": 1150000,
+            "label": "115th Floor"
+        },
+        {
+            "value": 1160000,
+            "label": "116th Floor"
+        },
+        {
+            "value": 1170000,
+            "label": "117th Floor"
+        },
+        {
+            "value": 1180000,
+            "label": "118th Floor"
+        },
+        {
+            "value": 1190000,
+            "label": "119th Floor"
+        },
+        {
+            "value": 110000,
+            "label": "11th Floor"
+        },
+        {
+            "value": 1200000,
+            "label": "120th Floor"
+        },
+        {
+            "value": 1210000,
+            "label": "121st Floor"
+        },
+        {
+            "value": 1220000,
+            "label": "122nd Floor"
+        },
+        {
+            "value": 1230000,
+            "label": "123rd Floor"
+        },
+        {
+            "value": 1240000,
+            "label": "124th Floor"
+        },
+        {
+            "value": 1250000,
+            "label": "125th Floor"
+        },
+        {
+            "value": 120000,
+            "label": "12th Floor"
+        },
+        {
+            "value": 130000,
+            "label": "13th Floor"
+        },
+        {
+            "value": 140000,
+            "label": "14th Floor"
+        },
+        {
+            "value": 150000,
+            "label": "15th Floor"
+        },
+        {
+            "value": 160000,
+            "label": "16th Floor"
+        },
+        {
+            "value": 170000,
+            "label": "17th Floor"
+        },
+        {
+            "value": 180000,
+            "label": "18th Floor"
+        },
+        {
+            "value": 190000,
+            "label": "19th Floor"
+        },
+        {
+            "value": 10000,
+            "label": "1st Floor"
+        },
+        {
+            "value": 200000,
+            "label": "20th Floor"
+        },
+        {
+            "value": 210000,
+            "label": "21st Floor"
+        },
+        {
+            "value": 220000,
+            "label": "22nd Floor"
+        },
+        {
+            "value": 230000,
+            "label": "23rd Floor"
+        },
+        {
+            "value": 240000,
+            "label": "24th Floor"
+        },
+        {
+            "value": 250000,
+            "label": "25th Floor"
+        },
+        {
+            "value": 260000,
+            "label": "26th Floor"
+        },
+        {
+            "value": 270000,
+            "label": "27th Floor"
+        },
+        {
+            "value": 280000,
+            "label": "28th Floor"
+        },
+        {
+            "value": 290000,
+            "label": "29th Floor"
+        },
+        {
+            "value": 20000,
+            "label": "2nd Floor"
+        },
+        {
+            "value": 300000,
+            "label": "30th Floor"
+        },
+        {
+            "value": 310000,
+            "label": "31st Floor"
+        },
+        {
+            "value": 320000,
+            "label": "32nd Floor"
+        },
+        {
+            "value": 330000,
+            "label": "33rd Floor"
+        },
+        {
+            "value": 340000,
+            "label": "34th Floor"
+        },
+        {
+            "value": 350000,
+            "label": "35th Floor"
+        },
+        {
+            "value": 360000,
+            "label": "36th Floor"
+        },
+        {
+            "value": 370000,
+            "label": "37th Floor"
+        },
+        {
+            "value": 380000,
+            "label": "38th Floor"
+        },
+        {
+            "value": 390000,
+            "label": "39th Floor"
+        },
+        {
+            "value": 30000,
+            "label": "3rd Floor"
+        },
+        {
+            "value": 400000,
+            "label": "40th Floor"
+        },
+        {
+            "value": 410000,
+            "label": "41st Floor"
+        },
+        {
+            "value": 420000,
+            "label": "42nd Floor"
+        },
+        {
+            "value": 430000,
+            "label": "43rd Floor"
+        },
+        {
+            "value": 440000,
+            "label": "44th Floor"
+        },
+        {
+            "value": 450000,
+            "label": "45th Floor"
+        },
+        {
+            "value": 460000,
+            "label": "46th Floor"
+        },
+        {
+            "value": 470000,
+            "label": "47th Floor"
+        },
+        {
+            "value": 480000,
+            "label": "48th Floor"
+        },
+        {
+            "value": 490000,
+            "label": "49th Floor"
+        },
+        {
+            "value": 40000,
+            "label": "4th Floor"
+        },
+        {
+            "value": 500000,
+            "label": "50th Floor"
+        },
+        {
+            "value": 510000,
+            "label": "51st Floor"
+        },
+        {
+            "value": 520000,
+            "label": "52nd Floor"
+        },
+        {
+            "value": 530000,
+            "label": "53rd Floor"
+        },
+        {
+            "value": 540000,
+            "label": "54th Floor"
+        },
+        {
+            "value": 550000,
+            "label": "55th Floor"
+        },
+        {
+            "value": 560000,
+            "label": "56th Floor"
+        },
+        {
+            "value": 570000,
+            "label": "57th Floor"
+        },
+        {
+            "value": 580000,
+            "label": "58th Floor"
+        },
+        {
+            "value": 590000,
+            "label": "59th Floor"
+        },
+        {
+            "value": 50000,
+            "label": "5th Floor"
+        },
+        {
+            "value": 600000,
+            "label": "60th Floor"
+        },
+        {
+            "value": 610000,
+            "label": "61st Floor"
+        },
+        {
+            "value": 620000,
+            "label": "62nd Floor"
+        },
+        {
+            "value": 630000,
+            "label": "63rd Floor"
+        },
+        {
+            "value": 640000,
+            "label": "64th Floor"
+        },
+        {
+            "value": 650000,
+            "label": "65th Floor"
+        },
+        {
+            "value": 660000,
+            "label": "66th Floor"
+        },
+        {
+            "value": 670000,
+            "label": "67th Floor"
+        },
+        {
+            "value": 680000,
+            "label": "68th Floor"
+        },
+        {
+            "value": 690000,
+            "label": "69th Floor"
+        },
+        {
+            "value": 60000,
+            "label": "6th Floor"
+        },
+        {
+            "value": 700000,
+            "label": "70th Floor"
+        },
+        {
+            "value": 710000,
+            "label": "71st Floor"
+        },
+        {
+            "value": 720000,
+            "label": "72nd Floor"
+        },
+        {
+            "value": 730000,
+            "label": "73rd Floor"
+        },
+        {
+            "value": 740000,
+            "label": "74th Floor"
+        },
+        {
+            "value": 750000,
+            "label": "75th Floor"
+        },
+        {
+            "value": 760000,
+            "label": "76th Floor"
+        },
+        {
+            "value": 770000,
+            "label": "77th Floor"
+        },
+        {
+            "value": 780000,
+            "label": "78th Floor"
+        },
+        {
+            "value": 790000,
+            "label": "79th Floor"
+        },
+        {
+            "value": 70000,
+            "label": "7th Floor"
+        },
+        {
+            "value": 800000,
+            "label": "80th Floor"
+        },
+        {
+            "value": 810000,
+            "label": "81st Floor"
+        },
+        {
+            "value": 820000,
+            "label": "82nd Floor"
+        },
+        {
+            "value": 830000,
+            "label": "83rd Floor"
+        },
+        {
+            "value": 840000,
+            "label": "84th Floor"
+        },
+        {
+            "value": 850000,
+            "label": "85th Floor"
+        },
+        {
+            "value": 860000,
+            "label": "86th Floor"
+        },
+        {
+            "value": 870000,
+            "label": "87th Floor"
+        },
+        {
+            "value": 880000,
+            "label": "88th Floor"
+        },
+        {
+            "value": 890000,
+            "label": "89th Floor"
+        },
+        {
+            "value": 80000,
+            "label": "8th Floor"
+        },
+        {
+            "value": 900000,
+            "label": "90th Floor"
+        },
+        {
+            "value": 910000,
+            "label": "91st Floor"
+        },
+        {
+            "value": 920000,
+            "label": "92nd Floor"
+        },
+        {
+            "value": 930000,
+            "label": "93rd Floor"
+        },
+        {
+            "value": 940000,
+            "label": "94th Floor"
+        },
+        {
+            "value": 950000,
+            "label": "95th Floor"
+        },
+        {
+            "value": 960000,
+            "label": "96th Floor"
+        },
+        {
+            "value": 970000,
+            "label": "97th Floor"
+        },
+        {
+            "value": 980000,
+            "label": "98th Floor"
+        },
+        {
+            "value": 990000,
+            "label": "99th Floor"
+        },
+        {
+            "value": 90000,
+            "label": "9th Floor"
+        },
+        {
+            "value": 6001,
+            "label": "Basement"
+        },
+        {
+            "value": 7000,
+            "label": "Concourse"
+        },
+        {
+            "value": 9000,
+            "label": "Ground"
+        },
+        {
+            "value": 9001,
+            "label": "Ground (Garden)"
+        },
+        {
+            "value": 8000,
+            "label": "Lobby"
+        },
+        {
+            "value": 6000,
+            "label": "Lower Level"
+        },
+        {
+            "value": 1000,
+            "label": "Mechanical Level 1"
+        },
+        {
+            "value": 900,
+            "label": "Mechanical Level 2"
+        },
+        {
+            "value": 800,
+            "label": "Mechanical Level 3"
+        },
+        {
+            "value": 5000,
+            "label": "Metro"
+        },
+        {
+            "value": 25000,
+            "label": "Mezzanine"
+        },
+        {
+            "value": 2000,
+            "label": "Parking Level 1"
+        },
+        {
+            "value": 1100,
+            "label": "Parking Level 10"
+        },
+        {
+            "value": 1900,
+            "label": "Parking Level 2"
+        },
+        {
+            "value": 1800,
+            "label": "Parking Level 3"
+        },
+        {
+            "value": 1700,
+            "label": "Parking Level 4"
+        },
+        {
+            "value": 1600,
+            "label": "Parking Level 5"
+        },
+        {
+            "value": 1500,
+            "label": "Parking Level 6"
+        },
+        {
+            "value": 1400,
+            "label": "Parking Level 7"
+        },
+        {
+            "value": 1300,
+            "label": "Parking Level 8"
+        },
+        {
+            "value": 1200,
+            "label": "Parking Level 9"
+        },
+        {
+            "value": 2000000,
+            "label": "Penthouse"
+        },
+        {
+            "value": 7001,
+            "label": "Plaza"
+        },
+        {
+            "value": 15000,
+            "label": "Principal Floor"
+        },
+        {
+            "value": 4000,
+            "label": "Subway"
+        },
+        {
+            "value": 3000,
+            "label": "Terrace"
+        },
+        {
+            "value": 0,
+            "label": "Unknown Floor"
+        }
+    ],
+    "constructionStatus": [
+        {
+            "value": 1,
+            "label": "Existing"
+        },
+        {
+            "value": 4,
+            "label": "Under Construction"
+        },
+        {
+            "value": 5,
+            "label": "Under Renovation"
+        },
+        {
+            "value": 2,
+            "label": "Demolished"
+        },
+        {
+            "value": 6,
+            "label": "Converted"
+        },
+        {
+            "value": 3,
+            "label": "Proposed"
+        },
+        {
+            "value": 10,
+            "label": "Final Planning"
+        },
+        {
+            "value": 8,
+            "label": "Deferred"
+        },
+        {
+            "value": 9,
+            "label": "Abandoned"
+        }
+    ],
+    "buildOutStatus": [
+        {
+            "value": 5,
+            "label": "Spec Suite"
+        },
+        {
+            "value": 4,
+            "label": "Full Build-Out"
+        },
+        {
+            "value": 3,
+            "label": "Partial Build-Out"
+        },
+        {
+            "value": 2,
+            "label": "Shell Space"
+        }
+    ],
+    "breeamType": [
+        {
+            "value": 4,
+            "label": "Excellent"
+        },
+        {
+            "value": 2,
+            "label": "Good"
+        },
+        {
+            "value": 5,
+            "label": "Outstanding"
+        },
+        {
+            "value": 1,
+            "label": "Pass"
+        },
+        {
+            "value": 3,
+            "label": "Very Good"
+        }
+    ],
+    "buildingConstructionMaterialType": [
+        {
+            "value": 6,
+            "label": "Brownstone"
+        },
+        {
+            "value": 7,
+            "label": "Limestone"
+        },
+        {
+            "value": 1,
+            "label": "Masonry"
+        },
+        {
+            "value": 2,
+            "label": "Metal"
+        },
+        {
+            "value": 3,
+            "label": "Reinforced Concrete"
+        },
+        {
+            "value": 4,
+            "label": "Steel"
+        },
+        {
+            "value": 5,
+            "label": "Wood Frame"
+        }
+    ],
+    "ownerType": [
+        {
+            "value": 5,
+            "label": "Bank"
+        },
+        {
+            "value": 1,
+            "label": "Corporation"
+        },
+        {
+            "value": 6,
+            "label": "Developer - National"
+        },
+        {
+            "value": 16,
+            "label": "Developer - Regional"
+        },
+        {
+            "value": 22,
+            "label": "Educational"
+        },
+        {
+            "value": 10,
+            "label": "Endowment"
+        },
+        {
+            "value": 21,
+            "label": "Equity Funds"
+        },
+        {
+            "value": 4,
+            "label": "Government"
+        },
+        {
+            "value": 3,
+            "label": "Individual"
+        },
+        {
+            "value": 8,
+            "label": "Insurance Company"
+        },
+        {
+            "value": 11,
+            "label": "Investment Manager"
+        },
+        {
+            "value": 15,
+            "label": "Listed Funds"
+        },
+        {
+            "value": 25,
+            "label": "Medical"
+        },
+        {
+            "value": 9,
+            "label": "Non Profit"
+        },
+        {
+            "value": 20,
+            "label": "Other - Private"
+        },
+        {
+            "value": 12,
+            "label": "Other/Unknown-Instl"
+        },
+        {
+            "value": 7,
+            "label": "Pension Fund"
+        },
+        {
+            "value": 19,
+            "label": "Private REIT"
+        },
+        {
+            "value": 2,
+            "label": "Public REIT"
+        },
+        {
+            "value": 24,
+            "label": "Religious"
+        },
+        {
+            "value": 14,
+            "label": "REOC"
+        },
+        {
+            "value": 13,
+            "label": "Sovereign Wealth Fund"
+        },
+        {
+            "value": 26,
+            "label": "Special Servicer"
+        },
+        {
+            "value": 18,
+            "label": "Tenants In Common"
+        },
+        {
+            "value": 17,
+            "label": "Trust"
+        }
+    ],
+    "saleStatus": [
+        {
+            "value": 1,
+            "label": "Active"
+        },
+        {
+            "value": 14,
+            "label": "Cancelled"
+        },
+        {
+            "value": 2,
+            "label": "Escrow"
+        },
+        {
+            "value": 7,
+            "label": "Leased"
+        },
+        {
+            "value": 15,
+            "label": "Not Sold"
+        },
+        {
+            "value": 13,
+            "label": "Occupied"
+        },
+        {
+            "value": 3,
+            "label": "Pending"
+        },
+        {
+            "value": 12,
+            "label": "Rubbish"
+        },
+        {
+            "value": 5,
+            "label": "Sold"
+        },
+        {
+            "value": 4,
+            "label": "Under Contract"
+        },
+        {
+            "value": 6,
+            "label": "Withdrawn"
+        }
+    ],
+    "parkingCategory": [
+        {
+            "value": 2,
+            "label": "Covered"
+        },
+        {
+            "value": 3,
+            "label": "Reserved"
+        },
+        {
+            "value": 1,
+            "label": "Surface"
+        }
+    ],
+    "belowMarketSaleReason": [
+        {
+            "value": 1,
+            "label": "ABI Deed"
+        },
+        {
+            "value": 2,
+            "label": "Affidavit of Death"
+        },
+        {
+            "value": 4,
+            "label": "Assignment of Lease"
+        },
+        {
+            "value": 7,
+            "label": "Business Sale/Zero RE Allocation."
+        },
+        {
+            "value": 8,
+            "label": "Change in Title Vesting"
+        },
+        {
+            "value": 9,
+            "label": "Contract/Installment Sale"
+        },
+        {
+            "value": 10,
+            "label": "Correction Deed"
+        },
+        {
+            "value": 11,
+            "label": "Dated Sale Price"
+        },
+        {
+            "value": 12,
+            "label": "Deed In Lieu Of Foreclosure"
+        },
+        {
+            "value": 13,
+            "label": "Development Authority Sale"
+        },
+        {
+            "value": 15,
+            "label": "Easement/Right-Of-Way"
+        },
+        {
+            "value": 44,
+            "label": "Eminent Domain"
+        },
+        {
+            "value": 43,
+            "label": "Foreclosure"
+        },
+        {
+            "value": 16,
+            "label": "Gift Deed"
+        },
+        {
+            "value": 17,
+            "label": "Inter-Related Parties"
+        },
+        {
+            "value": 21,
+            "label": "Mortgage/Release of Mortgage"
+        },
+        {
+            "value": 25,
+            "label": "Package Sale/Random Allocation"
+        },
+        {
+            "value": 27,
+            "label": "Partnership Dissolution"
+        },
+        {
+            "value": 28,
+            "label": "Quit Claim Deed"
+        },
+        {
+            "value": 29,
+            "label": "Re-Recording"
+        },
+        {
+            "value": 30,
+            "label": "Redevelopment Agency Sale"
+        },
+        {
+            "value": 31,
+            "label": "Refinance"
+        },
+        {
+            "value": 32,
+            "label": "Related Principals"
+        },
+        {
+            "value": 33,
+            "label": "Release of Co-Signer"
+        },
+        {
+            "value": 35,
+            "label": "Right of Way"
+        },
+        {
+            "value": 39,
+            "label": "Trust Deed"
+        },
+        {
+            "value": 40,
+            "label": "Trust Transfer"
+        },
+        {
+            "value": 41,
+            "label": "Trustees Deed"
+        },
+        {
+            "value": 42,
+            "label": "Unknown Reason"
+        }
+    ],
+    "shoppingCenterType": [
+        {
+            "value": 1,
+            "label": "Airport Retail"
+        },
+        {
+            "value": 2,
+            "label": "Community Center"
+        },
+        {
+            "value": 14,
+            "label": "District"
+        },
+        {
+            "value": 20,
+            "label": "Industrial Park"
+        },
+        {
+            "value": 18,
+            "label": "Leisure Park"
+        },
+        {
+            "value": 3,
+            "label": "Lifestyle Center"
+        },
+        {
+            "value": 12,
+            "label": "Major Urban Centre"
+        },
+        {
+            "value": 4,
+            "label": "Neighborhood Center"
+        },
+        {
+            "value": 19,
+            "label": "Office Park"
+        },
+        {
+            "value": 5,
+            "label": "Outlet Center"
+        },
+        {
+            "value": 6,
+            "label": "Power Center"
+        },
+        {
+            "value": 7,
+            "label": "Regional Mall"
+        },
+        {
+            "value": 11,
+            "label": "Regional Prime"
+        },
+        {
+            "value": 17,
+            "label": "Retail Park"
+        },
+        {
+            "value": 16,
+            "label": "Shopping Park"
+        },
+        {
+            "value": 15,
+            "label": "Solus Unit"
+        },
+        {
+            "value": 9,
+            "label": "Strip Center"
+        },
+        {
+            "value": 10,
+            "label": "Super Regional Mall"
+        },
+        {
+            "value": 8,
+            "label": "Theme/Festival Center"
+        },
+        {
+            "value": 13,
+            "label": "Urban Centre"
+        }
+    ],
+    "apartmentStyleType": [
+        {
+            "value": 1,
+            "label": "Garden"
+        },
+        {
+            "value": 3,
+            "label": "Hi-Rise"
+        },
+        {
+            "value": 4,
+            "label": "Low-Rise"
+        },
+        {
+            "value": 2,
+            "label": "Mid-Rise"
+        },
+        {
+            "value": 5,
+            "label": "Single-Family Home"
+        },
+        {
+            "value": 6,
+            "label": "Townhome"
+        }
+    ],
+    "affordableRentSubtype": [
+        {
+            "value": 5,
+            "label": "Affordable Units"
+        },
+        {
+            "value": 3,
+            "label": "Rent Controlled"
+        },
+        {
+            "value": 1,
+            "label": "Rent Restricted"
+        },
+        {
+            "value": 4,
+            "label": "Rent Stabilized"
+        },
+        {
+            "value": 2,
+            "label": "Rent Subsidized"
+        }
+    ],
+    "spacePosition": [
+        {
+            "value": 5,
+            "label": "Corner"
+        },
+        {
+            "value": 3,
+            "label": "End Cap"
+        },
+        {
+            "value": 1,
+            "label": "Food Court"
+        },
+        {
+            "value": 2,
+            "label": "In-Line"
+        },
+        {
+            "value": 4,
+            "label": "Outparcel"
+        }
+    ],
+    "spaceUseCategory": [
+        {
+            "value": 6,
+            "label": "Flex"
+        },
+        {
+            "value": 7,
+            "label": "Industrial"
+        },
+        {
+            "value": 4,
+            "label": "Medical"
+        },
+        {
+            "value": 1,
+            "label": "Office"
+        },
+        {
+            "value": 5,
+            "label": "Retail"
+        }
+    ],
+    "apartmentRentType": [
+        {
+            "value": 2,
+            "label": "Affordable"
+        },
+        {
+            "value": 1,
+            "label": "Market"
+        },
+        {
+            "value": 3,
+            "label": "Market/Affordable"
+        }
+    ],
+    "hospitalityExpansions": [
+        {
+            "value": 1,
+            "label": "Existing"
+        },
+        {
+            "value": 4,
+            "label": "Under Construction"
+        },
+        {
+            "value": 5,
+            "label": "Under Renovation"
+        },
+        {
+            "value": 2,
+            "label": "Demolished"
+        },
+        {
+            "value": 6,
+            "label": "Converted"
+        },
+        {
+            "value": 3,
+            "label": "Proposed"
+        },
+        {
+            "value": 10,
+            "label": "Final Planning"
+        },
+        {
+            "value": 8,
+            "label": "Deferred"
+        },
+        {
+            "value": 9,
+            "label": "Abandoned"
+        }
+    ],
+    "proposedLandUse": [
+        {
+            "value": 111,
+            "label": "Agribusiness"
+        },
+        {
+            "value": 110,
+            "label": "Agricultural"
+        },
+        {
+            "value": 8,
+            "label": "Airplane Hangar"
+        },
+        {
+            "value": 9,
+            "label": "Airport"
+        },
+        {
+            "value": 109,
+            "label": "Amusement Park"
+        },
+        {
+            "value": 10,
+            "label": "Apartment Units"
+        },
+        {
+            "value": 11,
+            "label": "Apartment Units - Condo"
+        },
+        {
+            "value": 12,
+            "label": "Apartment Units - Dorms"
+        },
+        {
+            "value": 13,
+            "label": "Apartment Units - Senior"
+        },
+        {
+            "value": 14,
+            "label": "Apartment Units - Subsdzd"
+        },
+        {
+            "value": 15,
+            "label": "Auto Dealership"
+        },
+        {
+            "value": 16,
+            "label": "Auto Repair"
+        },
+        {
+            "value": 17,
+            "label": "Auto Salvage Facility"
+        },
+        {
+            "value": 18,
+            "label": "Bank"
+        },
+        {
+            "value": 19,
+            "label": "Bar"
+        },
+        {
+            "value": 20,
+            "label": "Baseball Field"
+        },
+        {
+            "value": 21,
+            "label": "Bowling Alley"
+        },
+        {
+            "value": 22,
+            "label": "Car Wash"
+        },
+        {
+            "value": 23,
+            "label": "Casino"
+        },
+        {
+            "value": 24,
+            "label": "Cement/Gravel Plant"
+        },
+        {
+            "value": 25,
+            "label": "Cemetery/Mausoleum"
+        },
+        {
+            "value": 26,
+            "label": "Chemical/Oil Refinery"
+        },
+        {
+            "value": 1,
+            "label": "Commercial"
+        },
+        {
+            "value": 27,
+            "label": "Community Center"
+        },
+        {
+            "value": 28,
+            "label": "Contractor Storage Yard"
+        },
+        {
+            "value": 29,
+            "label": "Convenience Store"
+        },
+        {
+            "value": 30,
+            "label": "Correctional Facility"
+        },
+        {
+            "value": 115,
+            "label": "Data Centers"
+        },
+        {
+            "value": 31,
+            "label": "Day Care Center"
+        },
+        {
+            "value": 32,
+            "label": "Department Store"
+        },
+        {
+            "value": 33,
+            "label": "Distribution"
+        },
+        {
+            "value": 34,
+            "label": "Drug Store"
+        },
+        {
+            "value": 35,
+            "label": "Fast Food"
+        },
+        {
+            "value": 36,
+            "label": "Food Processing"
+        },
+        {
+            "value": 37,
+            "label": "Funeral Home"
+        },
+        {
+            "value": 38,
+            "label": "Garden Center"
+        },
+        {
+            "value": 39,
+            "label": "General Freestanding"
+        },
+        {
+            "value": 40,
+            "label": "Golf Course/Driving Range"
+        },
+        {
+            "value": 41,
+            "label": "Health Care"
+        },
+        {
+            "value": 42,
+            "label": "Health Club"
+        },
+        {
+            "value": 43,
+            "label": "Hold for Development"
+        },
+        {
+            "value": 44,
+            "label": "Hold for Investment"
+        },
+        {
+            "value": 45,
+            "label": "Horse Stables"
+        },
+        {
+            "value": 46,
+            "label": "Hospital"
+        },
+        {
+            "value": 7,
+            "label": "Hospitality"
+        },
+        {
+            "value": 47,
+            "label": "Hotel"
+        },
+        {
+            "value": 2,
+            "label": "Industrial"
+        },
+        {
+            "value": 48,
+            "label": "Industrial Live/Work Unit"
+        },
+        {
+            "value": 49,
+            "label": "Industrial Park"
+        },
+        {
+            "value": 50,
+            "label": "Landfill"
+        },
+        {
+            "value": 51,
+            "label": "Lodge/Meeting Hall"
+        },
+        {
+            "value": 52,
+            "label": "Loft/Creative Space"
+        },
+        {
+            "value": 53,
+            "label": "Lumberyard"
+        },
+        {
+            "value": 54,
+            "label": "Manuftrd Hms/Mobl Hm Prk"
+        },
+        {
+            "value": 55,
+            "label": "Marina"
+        },
+        {
+            "value": 56,
+            "label": "Master Planned Community"
+        },
+        {
+            "value": 57,
+            "label": "Medical"
+        },
+        {
+            "value": 5,
+            "label": "Mixed Use"
+        },
+        {
+            "value": 58,
+            "label": "Motel"
+        },
+        {
+            "value": 59,
+            "label": "Movie Theater"
+        },
+        {
+            "value": 60,
+            "label": "Movie/Radio/TV Studio"
+        },
+        {
+            "value": 6,
+            "label": "MultiFamily"
+        },
+        {
+            "value": 61,
+            "label": "Neighborhood Center"
+        },
+        {
+            "value": 4,
+            "label": "Office"
+        },
+        {
+            "value": 62,
+            "label": "Office Park"
+        },
+        {
+            "value": 63,
+            "label": "Open Space"
+        },
+        {
+            "value": 64,
+            "label": "Outlet Center"
+        },
+        {
+            "value": 65,
+            "label": "Parking Garage"
+        },
+        {
+            "value": 66,
+            "label": "Parking Lot"
+        },
+        {
+            "value": 112,
+            "label": "Pasture/Ranch"
+        },
+        {
+            "value": 67,
+            "label": "Planned Unit Development"
+        },
+        {
+            "value": 68,
+            "label": "Police/Fire Station"
+        },
+        {
+            "value": 69,
+            "label": "Post Office"
+        },
+        {
+            "value": 70,
+            "label": "Power Center"
+        },
+        {
+            "value": 71,
+            "label": "Public Library"
+        },
+        {
+            "value": 72,
+            "label": "Public Park"
+        },
+        {
+            "value": 73,
+            "label": "Public Swimming Pool"
+        },
+        {
+            "value": 74,
+            "label": "R&D"
+        },
+        {
+            "value": 75,
+            "label": "Race Track"
+        },
+        {
+            "value": 76,
+            "label": "Radio/TV Transmn Facility"
+        },
+        {
+            "value": 77,
+            "label": "Railroad Yard"
+        },
+        {
+            "value": 78,
+            "label": "Recycling Center"
+        },
+        {
+            "value": 79,
+            "label": "Refrigeration/Cold Stor"
+        },
+        {
+            "value": 80,
+            "label": "Regional Mall"
+        },
+        {
+            "value": 81,
+            "label": "Rehabilitation Center"
+        },
+        {
+            "value": 82,
+            "label": "Religious Facility"
+        },
+        {
+            "value": 83,
+            "label": "Restaurant"
+        },
+        {
+            "value": 3,
+            "label": "Retail"
+        },
+        {
+            "value": 84,
+            "label": "Retail Warehouse"
+        },
+        {
+            "value": 85,
+            "label": "Schools"
+        },
+        {
+            "value": 86,
+            "label": "Self-Storage"
+        },
+        {
+            "value": 87,
+            "label": "Service Station"
+        },
+        {
+            "value": 88,
+            "label": "Shelter"
+        },
+        {
+            "value": 89,
+            "label": "Shipyard"
+        },
+        {
+            "value": 90,
+            "label": "Single Family Development"
+        },
+        {
+            "value": 114,
+            "label": "Single Family Residence"
+        },
+        {
+            "value": 91,
+            "label": "Skating Rink"
+        },
+        {
+            "value": 92,
+            "label": "Spclty/Festvl/Entertnmnt"
+        },
+        {
+            "value": 95,
+            "label": "Storefrnt Retail/Residntl"
+        },
+        {
+            "value": 93,
+            "label": "Storefront"
+        },
+        {
+            "value": 94,
+            "label": "Storefront Retail/Office"
+        },
+        {
+            "value": 96,
+            "label": "Strip Center"
+        },
+        {
+            "value": 97,
+            "label": "Supermarket"
+        },
+        {
+            "value": 98,
+            "label": "Theater/Concert Hall"
+        },
+        {
+            "value": 113,
+            "label": "Timberland"
+        },
+        {
+            "value": 99,
+            "label": "Trailer/Camper Park"
+        },
+        {
+            "value": 100,
+            "label": "Truck Stop"
+        },
+        {
+            "value": 101,
+            "label": "Truck Terminal"
+        },
+        {
+            "value": 102,
+            "label": "Unknown"
+        },
+        {
+            "value": 103,
+            "label": "Utility Sub-Station"
+        },
+        {
+            "value": 104,
+            "label": "Veterinarian/Kennel"
+        },
+        {
+            "value": 105,
+            "label": "Warehouse"
+        },
+        {
+            "value": 106,
+            "label": "Water Retention Facility"
+        },
+        {
+            "value": 107,
+            "label": "Water Treatment Facility"
+        },
+        {
+            "value": 108,
+            "label": "Winery/Vineyard"
+        }
+    ],
+    "sprinklerType": [
+        {
+            "value": 2,
+            "label": "Dry"
+        },
+        {
+            "value": 3,
+            "label": "ESFR"
+        },
+        {
+            "value": 1,
+            "label": "Wet"
+        }
+    ],
+    "corridorType": [
+        {
+            "value": 2,
+            "label": "Exterior"
+        },
+        {
+            "value": 1,
+            "label": "Interior"
+        }
+    ],
+    "hotelLocationType": [
+        {
+            "value": 3,
+            "label": "Airport"
+        },
+        {
+            "value": 4,
+            "label": "Interstate"
+        },
+        {
+            "value": 5,
+            "label": "Resort"
+        },
+        {
+            "value": 6,
+            "label": "Small Metro/Town"
+        },
+        {
+            "value": 2,
+            "label": "Suburban"
+        },
+        {
+            "value": 1,
+            "label": "Urban"
+        }
+    ],
+    "locationType": [
+        {
+            "value": 1,
+            "label": "CBD"
+        },
+        {
+            "value": 6,
+            "label": "Urban"
+        },
+        {
+            "value": 2,
+            "label": "Suburban"
+        }
+    ],
+    "loanPaymentStatus": [
+        {
+            "value": 2,
+            "label": "30 Days Delinquent"
+        },
+        {
+            "value": 3,
+            "label": "60 Days Delinquent"
+        },
+        {
+            "value": 4,
+            "label": "90+ Days Delinquent"
+        },
+        {
+            "value": 8,
+            "label": "Bankrupt"
+        },
+        {
+            "value": 7,
+            "label": "Defeased"
+        },
+        {
+            "value": 6,
+            "label": "In Foreclosure"
+        },
+        {
+            "value": 5,
+            "label": "Maturity Default"
+        },
+        {
+            "value": 1,
+            "label": "Performing"
+        },
+        {
+            "value": 9,
+            "label": "Real Estate Owned"
+        }
+    ],
+    "loanPaymentFrequency": [
+        {
+            "value": 1,
+            "label": "Monthly"
+        },
+        {
+            "value": 2,
+            "label": "Quarterly"
+        },
+        {
+            "value": 4,
+            "label": "Semi-Annually"
+        },
+        {
+            "value": 3,
+            "label": "Yearly"
+        }
+    ],
+    "country": {
+        "AFG": "Afghanistan",
+        "ALB": "Albania",
+        "DZA": "Algeria",
+        "ASM": "American Samoa",
+        "AND": "Andorra",
+        "AGO": "Angola",
+        "AIA": "Anguilla",
+        "ATG": "Antigua and Barbuda",
+        "ARG": "Argentina",
+        "ARM": "Armenia",
+        "ABW": "Aruba",
+        "SHN": "Ascension",
+        "AUS": "Australia",
+        "AUT": "Austria",
+        "AZE": "Azerbaijan",
+        "BHS": "Bahamas",
+        "BHR": "Bahrain",
+        "BGD": "Bangladesh",
+        "BRB": "Barbados",
+        "BLR": "Belarus",
+        "BEL": "Belgium",
+        "BLZ": "Belize",
+        "BEN": "Benin",
+        "BMU": "Bermuda",
+        "BTN": "Bhutan",
+        "BOL": "Bolivia",
+        "BES": "Bonaire, Sint Eustatius and Saba",
+        "BIH": "Bosnia and Herzegovina",
+        "BWA": "Botswana",
+        "BRA": "Brazil",
+        "IOT": "British Indian Ocean Territory",
+        "VGB": "British Virgin Islands",
+        "BRN": "Brunei",
+        "BGR": "Bulgaria",
+        "BFA": "Burkina Faso",
+        "MMR": "Burma (Myanmar)",
+        "BDI": "Burundi",
+        "TCA": "Caicos Islands",
+        "KHM": "Cambodia",
+        "CMR": "Cameroon",
+        "CAN": "Canada",
+        "CPV": "Cape Verde",
+        "CYM": "Cayman Islands",
+        "CAF": "Central African Republic",
+        "TCD": "Chad",
+        "CHL": "Chile",
+        "CHN": "China",
+        "CXR": "Christmas Island",
+        "CCK": "Cocos (Keeling) Islands",
+        "COL": "Colombia",
+        "COM": "Comoros",
+        "COK": "Cook Islands",
+        "CRI": "Costa Rica",
+        "HRV": "Croatia",
+        "CUB": "Cuba",
+        "CUW": "Curaçao",
+        "CYP": "Cyprus",
+        "CZE": "Czech Republic",
+        "COD": "Democratic Republic of the Congo",
+        "DNK": "Denmark",
+        "DJI": "Djibouti",
+        "DMA": "Dominica",
+        "DOM": "Dominican Republic",
+        "TLS": "East Timor (Timor-Leste)",
+        "ECU": "Ecuador",
+        "EGY": "Egypt",
+        "SLV": "El Salvador",
+        "GNQ": "Equatorial Guinea",
+        "ERI": "Eritrea",
+        "EST": "Estonia",
+        "ETH": "Ethiopia",
+        "FLK": "Falkland Islands",
+        "FRO": "Faroe Islands",
+        "FJI": "Fiji",
+        "FIN": "Finland",
+        "FRA": "France",
+        "GUF": "French Guiana",
+        "PYF": "French Polynesia",
+        "ATF": "French Southern Territories",
+        "WLF": "Futuna Islands",
+        "GAB": "Gabon",
+        "GMB": "Gambia",
+        "GEO": "Georgia",
+        "DEU": "Germany",
+        "GHA": "Ghana",
+        "GIB": "Gibraltar",
+        "GRC": "Greece",
+        "GRL": "Greenland",
+        "GRD": "Grenada",
+        "GLP": "Guadeloupe",
+        "GUM": "Guam",
+        "GTM": "Guatemala",
+        "GIN": "Guinea",
+        "GNB": "Guinea-Bissau",
+        "GUY": "Guyana",
+        "HTI": "Haiti",
+        "HND": "Honduras",
+        "HKG": "Hong Kong",
+        "HUN": "Hungary",
+        "ISL": "Iceland",
+        "IND": "India",
+        "IDN": "Indonesia",
+        "IRN": "Iran",
+        "IRQ": "Iraq",
+        "IRL": "Ireland",
+        "ISR": "Israel",
+        "ITA": "Italy",
+        "CIV": "Ivory Coast",
+        "JAM": "Jamaica",
+        "JPN": "Japan",
+        "JOR": "Jordan",
+        "KAZ": "Kazakhstan",
+        "KEN": "Kenya",
+        "KIR": "Kiribati",
+        "PRK": "Korea, Dem. People's Rep. (Nor",
+        "KOR": "Korea, Republic of (South)",
+        "UNK": "Kosovo",
+        "KWT": "Kuwait",
+        "KGZ": "Kyrgyzstan",
+        "LAO": "Laos",
+        "LVA": "Latvia",
+        "LBN": "Lebanon",
+        "LSO": "Lesotho",
+        "LBR": "Liberia",
+        "LBY": "Libya",
+        "LIE": "Liechtenstein",
+        "LTU": "Lithuania",
+        "LUX": "Luxembourg",
+        "MAC": "Macau",
+        "MKD": "Macedonia",
+        "MDG": "Madagascar",
+        "MWI": "Malawi",
+        "MYS": "Malaysia",
+        "MDV": "Maldives",
+        "MLI": "Mali",
+        "MLT": "Malta",
+        "MHL": "Marshall Islands",
+        "MTQ": "Martinique",
+        "MRT": "Mauritania",
+        "MUS": "Mauritius",
+        "MYT": "Mayotte",
+        "MEX": "Mexico",
+        "FSM": "Micronesia",
+        "MDA": "Moldova",
+        "MCO": "Monaco",
+        "MNG": "Mongolia",
+        "MNE": "Montenegro",
+        "MSR": "Montserrat",
+        "MAR": "Morocco",
+        "MOZ": "Mozambique",
+        "NAM": "Namibia",
+        "NRU": "Nauru",
+        "NPL": "Nepal",
+        "NLD": "Netherlands",
+        "NES": "Netherlands Antilles",
+        "NCL": "New Caledonia",
+        "NZL": "New Zealand",
+        "NIC": "Nicaragua",
+        "NER": "Niger",
+        "NGA": "Nigeria",
+        "NIU": "Niue",
+        "MNP": "Northern Mariana Islands",
+        "NOR": "Norway",
+        "OMN": "Oman",
+        "PAK": "Pakistan",
+        "PLW": "Palau",
+        "PSE": "Palestinian Territories",
+        "PAN": "Panama",
+        "PNG": "Papua New Guinea",
+        "PRY": "Paraguay",
+        "PER": "Peru",
+        "PHL": "Philippines",
+        "PCN": "Pitcairn Islands",
+        "POL": "Poland",
+        "PRT": "Portugal",
+        "PRI": "Puerto Rico",
+        "QAT": "Qatar",
+        "COG": "Republic of the Congo",
+        "REU": "Reunion",
+        "ROU": "Romania",
+        "RUS": "Russia",
+        "RWA": "Rwanda",
+        "KNA": "Saint Kitts and Nevis",
+        "LCA": "Saint Lucia",
+        "SPM": "Saint Pierre and Miquelon",
+        "VCT": "Saint Vincent and the Grenadines",
+        "BLM": "Saint-Barthélemy",
+        "MAF": "Saint-Martin (French part)",
+        "WSM": "Samoa",
+        "SMR": "San Marino",
+        "STP": "Sao Tome and Principe",
+        "SAU": "Saudi Arabia",
+        "SEN": "Senegal",
+        "SRB": "Serbia",
+        "SYC": "Seychelles",
+        "SLE": "Sierra Leone",
+        "SGP": "Singapore",
+        "SXM": "Sint Maarten (Dutch part)",
+        "SVK": "Slovakia",
+        "SVN": "Slovenia",
+        "SLB": "Solomon Islands",
+        "SOM": "Somalia",
+        "ZAF": "South Africa",
+        "SGS": "South Georgia and the South Sandwich Islands",
+        "SSD": "South Sudan",
+        "ESP": "Spain",
+        "LKA": "Sri Lanka",
+        "SDN": "Sudan Suriname",
+        "SUR": "Suriname",
+        "SWZ": "Swaziland",
+        "SWE": "Sweden",
+        "CHE": "Switzerland",
+        "SYR": "Syria",
+        "TWN": "Taiwan (China)",
+        "TJK": "Tajikistan",
+        "TZA": "Tanzania",
+        "THA": "Thailand",
+        "TGO": "Togo",
+        "TKL": "Tokelau",
+        "TON": "Tonga",
+        "TTO": "Trinidad",
+        "TRS": "Tristan da Cunha",
+        "TUN": "Tunisia",
+        "TUR": "Turkey",
+        "TKM": "Turkmenistan",
+        "TUV": "Tuvalu",
+        "UGA": "Uganda",
+        "UKR": "Ukraine",
+        "ARE": "United Arab Emirates",
+        "GBR": "United Kingdom",
+        "USA": "United States",
+        "UMI": "United States Minor Outlying Islands",
+        "URY": "Uruguay",
+        "VIR": "US Virgin Islands",
+        "UZB": "Uzbekistan",
+        "VUT": "Vanuatu",
+        "VAT": "Vatican City",
+        "VEN": "Venezuela",
+        "VNM": "Vietnam",
+        "YEM": "Yemen",
+        "ZMB": "Zambia",
+        "ZWE": "Zimbabwe"
+    },
+    "investmentType": [
+        {
+            "label": "Core",
+            "value": 1
+        },
+        {
+            "label": "Value Add",
+            "value": 2
+        },
+        {
+            "label": "Opportunistic",
+            "value": 4
+        },
+        {
+            "label": "NNN",
+            "value": 8
+        }
+    ],
+    "floodRiskAreas": [
+        {
+            "value": 3,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 4,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 5,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 6,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 7,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 8,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 9,
+            "label": "High Risk Areas"
+        },
+        {
+            "value": 10,
+            "label": "High Risk Coastal Areas"
+        },
+        {
+            "value": 11,
+            "label": "High Risk Coastal Areas"
+        },
+        {
+            "value": 1,
+            "label": "Moderate to Low Risk Areas"
+        },
+        {
+            "value": 2,
+            "label": "Moderate to Low Risk Areas"
+        },
+        {
+            "value": 12,
+            "label": "Undetermined Risk Areas"
+        }
+    ],
+    "floodRiskZones": [
+        {
+            "value": 1,
+            "label": "B and X"
+        },
+        {
+            "value": 2,
+            "label": "C and X"
+        },
+        {
+            "value": 3,
+            "label": "A"
+        },
+        {
+            "value": 4,
+            "label": "AE"
+        },
+        {
+            "value": 5,
+            "label": "A1-30"
+        },
+        {
+            "value": 6,
+            "label": "AH"
+        },
+        {
+            "value": 7,
+            "label": "AO"
+        },
+        {
+            "value": 8,
+            "label": "AR"
+        },
+        {
+            "value": 9,
+            "label": "A99"
+        },
+        {
+            "value": 10,
+            "label": "V"
+        },
+        {
+            "value": 11,
+            "label": "VE, V1-30"
+        },
+        {
+            "value": 12,
+            "label": "D"
+        }
+    ],
+    "floodPlainAreas": [
+        {
+            "value": 1,
+            "label": "100-year and 500-year Floodplain"
+        },
+        {
+            "value": 3,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 4,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 5,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 6,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 7,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 8,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 9,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 10,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 11,
+            "label": "100-year Floodplain"
+        },
+        {
+            "value": 2,
+            "label": "500-year Floodplain"
+        }
+    ]
+}

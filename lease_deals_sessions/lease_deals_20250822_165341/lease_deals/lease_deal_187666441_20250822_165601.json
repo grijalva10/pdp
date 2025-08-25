@@ -1,0 +1,788 @@
+{
+  "Location": null,
+  "MarketingAddress": {
+    "BuildingNumber": null,
+    "BuildingName": null,
+    "BuildingPark": null,
+    "Building": null,
+    "CityName": "Irvine",
+    "DeliveryAddress": "111 Academy Way",
+    "Subaddress": null,
+    "CrossStreetDescription": null,
+    "OneLine": "111 Academy Way, Irvine, CA 92617",
+    "AllLines": [
+      "111 Academy Way",
+      "Irvine, CA 92617"
+    ],
+    "Locality": "Irvine, CA",
+    "PostalCode": "92617",
+    "LocalityAndPostalCode": "Irvine, CA 92617",
+    "LocalityAndFullPostalCode": "Irvine, CA 92617-3030",
+    "PostalCodeAndLocality": "92617, Irvine, CA",
+    "CountryCode": "US",
+    "CountryName": "United States",
+    "Subdivision": null,
+    "SubdivisionCode": "CA",
+    "SubdivisionDescription": "California",
+    "RegionName": null,
+    "CountyName": "Orange",
+    "CityId": 25931,
+    "StateId": 5,
+    "StreetDirectionId": null,
+    "StreetName": "Academy",
+    "StreetNumber": "111",
+    "StreetNumberEndRange": null,
+    "StreetSuffixId": null,
+    "StreetTypeId": 101
+  },
+  "PropertyId": 279991,
+  "Suite": "100",
+  "IsVerified": false,
+  "IsConfidential": false,
+  "LeaseDealSourceTypeId": 2,
+  "DateAvailable": {
+    "Year": "2020",
+    "Month": "Jan 2020",
+    "Full": "Jan 1, 2020",
+    "Raw": "2020-01-01"
+  },
+  "ExpirationDate": {
+    "Year": "2026",
+    "Month": "Sep 2026",
+    "Full": "Sep 30, 2026",
+    "Raw": "2026-09-30"
+  },
+  "IsMonthToMonth": "No",
+  "MoveInDate": {
+    "Year": "2021",
+    "Month": "Oct 2021",
+    "Full": "Oct 1, 2021",
+    "Raw": "2021-10-01"
+  },
+  "SignDate": {
+    "Year": "2021",
+    "Month": "Apr 2021",
+    "Full": "Apr 28, 2021",
+    "Raw": "2021-04-28"
+  },
+  "StartDate": {
+    "Year": "2021",
+    "Month": "Oct 2021",
+    "Full": "Oct 1, 2021",
+    "Raw": "2021-10-01"
+  },
+  "Term": {
+    "Display": "5 Years",
+    "Value": "60",
+    "Code": "mo",
+    "Raw": 60
+  },
+  "TimeOnMarket": {
+    "Display": "20 Mos",
+    "Value": "20",
+    "Code": "mo",
+    "Raw": 20
+  },
+  "TimeVacant": {
+    "Display": "21 Months",
+    "Value": "9",
+    "Code": "mo",
+    "Raw": 9
+  },
+  "CreatedDate": {
+    "Year": "2021",
+    "Month": "Apr 30, 2021",
+    "Full": "Apr 30, 2021",
+    "Raw": "2021-04-30"
+  },
+  "LastUpdated": "Apr 15, 2025",
+  "LastUpdatedRaw": {
+    "Year": "2025",
+    "Month": "April 2025",
+    "Full": null,
+    "Raw": "2025-04-15"
+  },
+  "LastUpdatedByName": "CoStar Staff",
+  "AskingRent": {
+    "Display": "$2.25/NNN",
+    "AlternateDisplay": null,
+    "Minimum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$27.00",
+          "Raw": 27,
+          "Value": "27.00",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    },
+    "Maximum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": {
+          "Display": "$27.00",
+          "Raw": 27,
+          "Value": "27.00",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "AreaCode": "[sft_i]"
+      },
+      "Services": null
+    }
+  },
+  "AskingRentPerYear": null,
+  "BestAvailableRent": {
+    "DisplayValue": "$2.31/NNN",
+    "Rate": null,
+    "Services": null
+  },
+  "BestAvailableRentType": "Effective",
+  "BestAvailableRentTypeId": 3,
+  "RentPlus": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "GrossRent": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "BusinessRates": {
+    "Display": null,
+    "Raw": 0,
+    "Value": null,
+    "Code": null,
+    "Symbol": null
+  },
+  "BusinessRatesAreaCode": null,
+  "BusinessRatesPerYear": null,
+  "EffectiveRent": {
+    "DisplayValue": "$2.31/NNN",
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": {
+        "Display": "$27.72",
+        "Raw": 27.72,
+        "Value": "27.72",
+        "Code": "USD",
+        "Symbol": "$"
+      },
+      "AreaCode": "[sft_i]"
+    },
+    "Services": null
+  },
+  "EffectiveRentPerYear": null,
+  "FirstYearCashFlow": null,
+  "RentDiscount": {
+    "Display": "23.11%",
+    "Raw": 0.2311111111111111
+  },
+  "StartingRent": {
+    "DisplayValue": "$1.73/NNN",
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": {
+        "Display": "$20.76",
+        "Raw": 20.76,
+        "Value": "20.76",
+        "Code": "USD",
+        "Symbol": "$"
+      },
+      "AreaCode": "[sft_i]"
+    },
+    "Services": null
+  },
+  "StartingRentPerYear": null,
+  "HasServiceCharge": null,
+  "ServiceRate": {
+    "DisplayValue": null,
+    "Amount": {
+      "Display": null,
+      "Raw": 0,
+      "Value": null,
+      "Code": null,
+      "Symbol": null
+    },
+    "AreaCode": null
+  },
+  "ServiceRatePerYear": null,
+  "TotalCashFlow": null,
+  "ZoneARent": null,
+  "LandAreaSmallUnits": null,
+  "LandAreaLargeUnits": {
+    "AlternateDisplay": "0.34",
+    "Display": "0.34 AC",
+    "Value": "0.34",
+    "Code": "[acr_us]",
+    "Raw": 0.33996786115178546
+  },
+  "LeasedArea": {
+    "AlternateDisplay": "14,809",
+    "Display": "14,809 SF",
+    "Value": "14,809",
+    "Code": "[sft_i]",
+    "Raw": 14809
+  },
+  "UseableArea": null,
+  "MainSalesArea": null,
+  "OtherSalesArea": null,
+  "AncillarySalesArea": null,
+  "CeilingHeight": null,
+  "OfficeInUnit": null,
+  "UnitDriveIns": null,
+  "HasUnitDriveIns": null,
+  "NumberofUnitDriveIns": null,
+  "UnitDocks": null,
+  "HasUnitDocks": null,
+  "ExternalUnitDocks": null,
+  "InternalUnitDocks": null,
+  "Condition": null,
+  "BuildOutConditionId": null,
+  "LeedInteriors": null,
+  "LeedTypeId": null,
+  "DealType": "New Lease",
+  "LeaseDealTypeId": 1,
+  "LeaseStatus": "Executed",
+  "LeaseDealStatusId": 1,
+  "LeaseType": "Direct",
+  "LeaseTypeId": 1,
+  "ServiceType": {
+    "DisplayValue": "Triple Net",
+    "DisplayShortValue": "NNN"
+  },
+  "ServiceTypeId": 13,
+  "SpaceType": "Direct",
+  "SpaceTypeId": 1,
+  "SpaceUse": "Office",
+  "SpaceUseId": 1,
+  "UseClass": null,
+  "UseClassId": null,
+  "OwnerContactName": null,
+  "LandlordRepresentative": "The Irvine Company",
+  "TenantName": "Netlist, Inc",
+  "TenantIndustry": "Manufacturing",
+  "TenantIndustryType": 5,
+  "TenantSIC": "Electronic Components",
+  "TenantSICId": 304,
+  "TenantNAICS": "Electronic Component Manufacturing - 334419",
+  "TenantNAICSCode": 334419,
+  "TenantNAICSId": 779,
+  "ResearcherCompanyContact": null,
+  "OwnerCompanyContact": null,
+  "BuildOut": null,
+  "BuildOutId": null,
+  "BuildOutStatus": null,
+  "BuildOutStatusId": null,
+  "Layout": null,
+  "SpaceLayoutId": null,
+  "EpcRating": null,
+  "EpcRatingId": null,
+  "CanEdit": false,
+  "CanDelete": false,
+  "IndustryTypeId": 5,
+  "ExternalNote": null,
+  "InternalNote": null,
+  "Features": {
+    "Summary": null,
+    "Items": []
+  },
+  "LandlordConcessions": {
+    "Summary": null,
+    "Items": []
+  },
+  "Floors": {
+    "Summary": "1st",
+    "SpacePositionSummary": null,
+    "Items": [
+      {
+        "Floor": "1st",
+        "FloorNameId": 24,
+        "FullFloor": null,
+        "FloorSortOrder": 10000,
+        "FloorCoverage": null,
+        "SpacePosition": null,
+        "SpacePositionIds": null
+      }
+    ]
+  },
+  "FreeRents": {
+    "FreeRentMethodType": 0,
+    "MonthsFree": {
+      "Display": "0 Months",
+      "Raw": 0
+    },
+    "Summary": "0 Mos",
+    "Items": []
+  },
+  "Reviews": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseBreaks": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseTermOptions": {
+    "Items": [
+      {
+        "OptionArea": null,
+        "OptionComment": null,
+        "OptionCount": 1,
+        "OptionDate": null,
+        "OptionPenalty": null,
+        "OptionTermInMonths": 36,
+        "OptionType": "Renewal",
+        "OptionTypeId": 1,
+        "OptionDetailDesc": "(1) 3 Year Renewal Option"
+      }
+    ]
+  },
+  "PropertyOperatingExpenses": {
+    "Summary": null,
+    "SummaryRaw": null,
+    "OperatingExpense": null,
+    "OperatingExpenseRaw": null,
+    "Taxes": "$0.15/SF (2020)",
+    "TaxesRaw": {
+      "ExpenseYear": {
+        "Display": "2020",
+        "Value": "2020",
+        "Code": null,
+        "Raw": 2020
+      },
+      "ExpenseMonth": null,
+      "MonthlyExpense": null,
+      "GrossBuildingArea": null,
+      "AnnualizedRate": {
+        "Display": null,
+        "Raw": 1.75955406698565,
+        "Value": null,
+        "Code": "USD",
+        "Symbol": "$"
+      },
+      "AnnualizedRateAreaCode": "[sft_i]",
+      "IsAnnualizedRateEstimate": false
+    },
+    "Items": [
+      {
+        "ExpenseYear": {
+          "Display": "2021",
+          "Value": "2021",
+          "Code": null,
+          "Raw": 2021
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$9,246.92",
+          "Raw": 9246.9183,
+          "Value": "9,246.92",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "62,700 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 62700
+        },
+        "AnnualizedRate": {
+          "Display": "$1.77/SF",
+          "Raw": {
+            "amount": 1.7697451291866
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2020",
+          "Value": "2020",
+          "Code": null,
+          "Raw": 2020
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$9,193.67",
+          "Raw": 9193.67,
+          "Value": "9,193.67",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "62,700 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 62700
+        },
+        "AnnualizedRate": {
+          "Display": "$1.76/SF",
+          "Raw": {
+            "amount": 1.75955406698565
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2019",
+          "Value": "2019",
+          "Code": null,
+          "Raw": 2019
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$8,990.90",
+          "Raw": 8990.9,
+          "Value": "8,990.90",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "62,700 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 62700
+        },
+        "AnnualizedRate": {
+          "Display": "$1.72/SF",
+          "Raw": {
+            "amount": 1.72074641148325
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2018",
+          "Value": "2018",
+          "Code": null,
+          "Raw": 2018
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$8,834.16",
+          "Raw": 8834.165,
+          "Value": "8,834.16",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "62,700 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 62700
+        },
+        "AnnualizedRate": {
+          "Display": "$1.69/SF",
+          "Raw": {
+            "amount": 1.69074928229665
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      }
+    ]
+  },
+  "LeaseDealOperatingExpenses": {
+    "TotalOperatingExpenses": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "HasVariableRateOperatingExpenses": false,
+    "Items": []
+  },
+  "RentEscalations": {
+    "EscalationTypes": "Steps",
+    "Summary": "Steps",
+    "Items": [
+      {
+        "EscalationType": "Fixed Percent Increase",
+        "EscalationTypeId": 3,
+        "EscalationAmount": null,
+        "EscalationPercent": {
+          "Display": "3%",
+          "Raw": 0.03
+        },
+        "FromLeaseMonth": {
+          "Display": "13",
+          "Raw": 13
+        },
+        "ToLeaseMonth": null,
+        "EscalationAmountType": "Steps",
+        "EscalationAmountTypeId": 2,
+        "DisplayValue": null,
+        "IsRepeatToEnd": null,
+        "IntervalMonthCount": null
+      },
+      {
+        "EscalationType": "Monetary Increase",
+        "EscalationTypeId": 1,
+        "EscalationAmount": {
+          "Display": "$0.88",
+          "Raw": 0.88,
+          "Value": null,
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "EscalationPercent": null,
+        "FromLeaseMonth": {
+          "Display": "25",
+          "Raw": 25
+        },
+        "ToLeaseMonth": null,
+        "EscalationAmountType": "Steps",
+        "EscalationAmountTypeId": 1,
+        "DisplayValue": null,
+        "IsRepeatToEnd": null,
+        "IntervalMonthCount": null
+      },
+      {
+        "EscalationType": "Fixed Percent Increase",
+        "EscalationTypeId": 3,
+        "EscalationAmount": null,
+        "EscalationPercent": {
+          "Display": "3%",
+          "Raw": 0.03
+        },
+        "FromLeaseMonth": {
+          "Display": "37",
+          "Raw": 37
+        },
+        "ToLeaseMonth": null,
+        "EscalationAmountType": "Steps",
+        "EscalationAmountTypeId": 2,
+        "DisplayValue": null,
+        "IsRepeatToEnd": null,
+        "IntervalMonthCount": null
+      },
+      {
+        "EscalationType": "Fixed Percent Increase",
+        "EscalationTypeId": 3,
+        "EscalationAmount": null,
+        "EscalationPercent": {
+          "Display": "3%",
+          "Raw": 0.03
+        },
+        "FromLeaseMonth": {
+          "Display": "49",
+          "Raw": 49
+        },
+        "ToLeaseMonth": null,
+        "EscalationAmountType": "Steps",
+        "EscalationAmountTypeId": 2,
+        "DisplayValue": null,
+        "IsRepeatToEnd": null,
+        "IntervalMonthCount": null
+      }
+    ]
+  },
+  "TenantImprovements": {
+    "Allowance": null,
+    "AllowanceRate": null,
+    "Items": []
+  },
+  "SourceGroupTypes": {
+    "Items": [
+      {
+        "SortOrder": 1,
+        "SourceGroup": "Public Record",
+        "SourceGroupType": 3,
+        "SourceType": "Public Record - SEC filing",
+        "SourceTypeId": 2
+      }
+    ]
+  },
+  "TenantReps": {
+    "Items": []
+  },
+  "LeasingReps": {
+    "Items": [
+      {
+        "CompanyId": 39046,
+        "CompanyKey": "2mn6wrc",
+        "Name": "Irvine Company Office Properties",
+        "RoleId": 0,
+        "Address": {
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "BuildingPark": null,
+          "Building": null,
+          "CityName": "Irvine",
+          "DeliveryAddress": "111 Innovation Dr",
+          "Subaddress": null,
+          "CrossStreetDescription": null,
+          "OneLine": "111 Innovation Dr, Irvine, CA 92617",
+          "AllLines": [
+            "111 Innovation Dr",
+            "Irvine, CA 92617"
+          ],
+          "Locality": "Irvine, CA",
+          "PostalCode": "92617",
+          "LocalityAndPostalCode": "Irvine, CA 92617",
+          "LocalityAndFullPostalCode": "Irvine, CA 92617",
+          "PostalCodeAndLocality": "92617, Irvine, CA",
+          "CountryCode": "US",
+          "CountryName": "United States",
+          "Subdivision": null,
+          "SubdivisionCode": "CA",
+          "SubdivisionDescription": "California",
+          "RegionName": null,
+          "CountyName": "Orange",
+          "CityId": 25931,
+          "StateId": 5,
+          "StreetDirectionId": null,
+          "StreetName": "Innovation",
+          "StreetNumber": "111",
+          "StreetNumberEndRange": null,
+          "StreetSuffixId": null,
+          "StreetTypeId": 26
+        },
+        "AvailableInProfessionalDirectory": false,
+        "SortableAddress": null,
+        "DisplayAddress": null,
+        "PhoneNumbers": {
+          "Items": [
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(949) 720-2550",
+              "NumberRaw": "9497202550",
+              "Desc": "(p)"
+            },
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 3,
+              "Number": "(949) 721-1125",
+              "NumberRaw": "9497211125",
+              "Desc": "(f)"
+            }
+          ]
+        },
+        "Website": {
+          "Uri": "https://www.irvinecompanyoffice.com/",
+          "HostName": "www.irvinecompanyoffice.com"
+        },
+        "Contacts": {
+          "Items": [
+            {
+              "PersonId": 4693977,
+              "PersonKey": "qtxqyvy",
+              "Name": "Office Leasing",
+              "Title": null,
+              "Role": null,
+              "RoleId": 0,
+              "AvailableInProfessionalDirectory": false,
+              "ExistsInEnterprise": null,
+              "IsBestLeasingContact": false,
+              "IsDedicatedRealEstateContact": false,
+              "PhoneNumbers": {
+                "Items": [
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 1,
+                    "Number": "(949) 720-2550",
+                    "NumberRaw": "9497202550",
+                    "Desc": "(p)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 3,
+                    "Number": "(949) 721-1125",
+                    "NumberRaw": "9497211125",
+                    "Desc": "(f)"
+                  }
+                ]
+              },
+              "SortablePhoneNumbers": null,
+              "EmailAddress": "ocleasing@irvinecompany.com",
+              "FaceTimeId": null,
+              "ManagerEmailAddress": null,
+              "Thumbnail": {
+                "Width": 111,
+                "Height": 110,
+                "AttachmentMasterId": 382479011,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UIk_j00yDND59ODFiP3ylyQNfEMqBxWIAw5s0OC6r6M/105/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 32,
+                "AttachmentTypeDescription": "Primary Contact Photo",
+                "Description": "Primary Contact Photo",
+                "FileExtension": null,
+                "EncryptedUri": true
+              },
+              "SortOrder": 0,
+              "ContactMethods": null
+            }
+          ]
+        },
+        "InCoStarRealEstate": false,
+        "IndustryTypeId": null,
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 211,
+          "Height": 58,
+          "AttachmentMasterId": 316917819,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/5uJfWmNNP-gWXVEI_EhXTVyy5eF8K0lOoCyc1H_h45U/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": null,
+          "EncryptedUri": true
+        },
+        "CoStarResearchContact": null,
+        "DateAssumedRole": null,
+        "Suite": null,
+        "BuyerOrSellerType": null,
+        "PreviousActivity": null,
+        "ExistsInEnterprise": null,
+        "OwnerTypeId": null,
+        "OwnerSuperTypeId": null,
+        "OriginCountyCode": null,
+        "OwnerType": null,
+        "OwnerSuperType": null,
+        "OriginCountry": null,
+        "OriginType": null
+      }
+    ]
+  },
+  "LeaseDealId": 187666441,
+  "LeaseOriginId": 1,
+  "AclId": 0,
+  "OwnerContactId": null,
+  "OwnerContactKey": null,
+  "IsShared": false,
+  "_lease_deal_id": 187666441,
+  "_collected_at": "2025-08-22T16:56:01.096394"
+}

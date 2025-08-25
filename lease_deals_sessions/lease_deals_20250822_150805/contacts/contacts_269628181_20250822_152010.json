@@ -1,0 +1,403 @@
+{
+  "_lease_deal_id": 269628181,
+  "_collected_at": "2025-08-22T15:20:10.478079",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39047,
+        "CompanyKey": "62e2tcs",
+        "Name": "The Irvine Company",
+        "DisplayAddress": {
+          "Lines": [
+            "550 Newport Center Dr",
+            "Newport Beach, CA 92660-7010"
+          ],
+          "Location": {
+            "Latitude": 33.616647,
+            "Longitude": -117.871747
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "550",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "A-B",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "550 Newport Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 720-2122",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompany.com/",
+          "HostName": "www.irvinecompany.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 600,
+          "Height": 60,
+          "AttachmentMasterId": 428789307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zDfWJ7fy-Gt5U7yddhDdSvJwXeXGcbgXckpbZBKn15Y/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 921,
+        "CompanyKey": "th04yy8",
+        "Name": "Savills",
+        "DisplayAddress": {
+          "Lines": [
+            "520 Newport Center Dr, Suite 800",
+            "Newport Beach, CA 92660-7020"
+          ],
+          "Location": {
+            "Latitude": 33.6163743,
+            "Longitude": -117.8711267
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "520",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "520 Newport Center Dr",
+          "Suite": "800"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 706-6600",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 660-3556",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.savills.com",
+          "HostName": "www.savills.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 921,
+              "CompanyKey": "th04yy8",
+              "Name": "Savills",
+              "DisplayAddress": {
+                "Lines": [
+                  "520 Newport Center Dr, Suite 800",
+                  "Newport Beach, CA 92660-7020"
+                ],
+                "Location": {
+                  "Latitude": 33.6163743,
+                  "Longitude": -117.8711267
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "520 Newport Center Dr",
+                "Suite": "800"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 706-6600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 660-3556",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.savills.com",
+                "HostName": "www.savills.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 1024,
+                "AttachmentMasterId": 585420958,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4341492,
+            "PersonKey": "vbmyy0f",
+            "Name": "Brad Schmitt",
+            "Title": "Corporate Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 660-3546",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 660-3556",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "BSchmitt@savills.us",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 683,
+              "AttachmentMasterId": 231501152,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-v633JOzn5S0sEMrcvvpYXfVUATRPL3kX184UFyHj44/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 921,
+              "CompanyKey": "th04yy8",
+              "Name": "Savills",
+              "DisplayAddress": {
+                "Lines": [
+                  "520 Newport Center Dr, Suite 800",
+                  "Newport Beach, CA 92660-7020"
+                ],
+                "Location": {
+                  "Latitude": 33.6163743,
+                  "Longitude": -117.8711267
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "520 Newport Center Dr",
+                "Suite": "800"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 706-6600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 660-3556",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.savills.com",
+                "HostName": "www.savills.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 1024,
+                "AttachmentMasterId": 585420958,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 179721261,
+            "PersonKey": "0w6qvp0",
+            "Name": "Eli Barry",
+            "Title": "Assistant Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 660-3547",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 660-3556",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "ebarry@savills.us",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 565,
+              "Height": 714,
+              "AttachmentMasterId": 488071307,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Y27hhSjrMc_Nbckj-z92OwX7a35T4dz8O4zDGsHZ7Io/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 1024,
+          "AttachmentMasterId": 585420958,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

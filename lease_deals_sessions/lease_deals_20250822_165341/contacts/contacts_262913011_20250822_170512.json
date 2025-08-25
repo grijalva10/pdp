@@ -1,0 +1,321 @@
+{
+  "_lease_deal_id": 262913011,
+  "_collected_at": "2025-08-22T17:05:12.974451",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 32142106,
+        "CompanyKey": "5rln2wp",
+        "Name": "Samtam USA, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17910 Sky Park Cir, Suite 104",
+            "Irvine, CA 92614"
+          ],
+          "Location": {
+            "Latitude": 33.69038,
+            "Longitude": -117.86085
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17910",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17910 Sky Park Cir",
+          "Suite": "104"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 851-5300",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 32142106,
+              "CompanyKey": "5rln2wp",
+              "Name": "Samtam USA, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17910 Sky Park Cir, Suite 104",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.69038,
+                  "Longitude": -117.86085
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17910",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17910 Sky Park Cir",
+                "Suite": "104"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 851-5300",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "4",
+                "Full": "Apr 2020",
+                "Raw": "2020-04-29"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 100578931,
+            "PersonKey": "b95w5nc",
+            "Name": "Sang Duck Yoo",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 851-5300",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 40559301,
+        "CompanyKey": "gyr3m3z",
+        "Name": "Realty ONE Group West",
+        "DisplayAddress": {
+          "Lines": [
+            "2134 Main St, Suite 140",
+            "Huntington Beach, CA 92648-2462"
+          ],
+          "Location": null,
+          "City": "Huntington Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2134",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Main",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92648",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2134 Main St",
+          "Suite": "140"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 698-5300",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.realtyonegroup.com/",
+          "HostName": "www.realtyonegroup.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 40559301,
+              "CompanyKey": "gyr3m3z",
+              "Name": "Realty ONE Group West",
+              "DisplayAddress": {
+                "Lines": [
+                  "2134 Main St, Suite 140",
+                  "Huntington Beach, CA 92648-2462"
+                ],
+                "Location": null,
+                "City": "Huntington Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2134",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Main",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92648",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2134 Main St",
+                "Suite": "140"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 698-5300",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.realtyonegroup.com/",
+                "HostName": "www.realtyonegroup.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 321,
+                "Height": 102,
+                "AttachmentMasterId": 610509607,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/TCZeTPfSWJWB_299tSrpjamm2c1pGB7It_nv3dCX7os/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 6006200,
+            "PersonKey": "j7qdzt4",
+            "Name": "Lei Hebel",
+            "Title": "Real Estate Agent",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 357-6651",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 357-6651",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 960-6498",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "Leihebel@gmail.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 321,
+          "Height": 102,
+          "AttachmentMasterId": 610509607,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/TCZeTPfSWJWB_299tSrpjamm2c1pGB7It_nv3dCX7os/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

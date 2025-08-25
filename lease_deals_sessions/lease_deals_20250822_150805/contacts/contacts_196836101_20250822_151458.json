@@ -1,0 +1,629 @@
+{
+  "_lease_deal_id": 196836101,
+  "_collected_at": "2025-08-22T15:14:58.635021",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 3481378,
+        "CompanyKey": "95n5937",
+        "Name": "Hines",
+        "DisplayAddress": {
+          "Lines": [
+            "4000 MacArthur, Suite 280",
+            "Newport Beach, CA 92660"
+          ],
+          "Location": {
+            "Latitude": 33.6599777,
+            "Longitude": -117.8617195
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4000",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "MacArthur",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": "32",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4000 MacArthur",
+          "Suite": "280"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 313-2200",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 313-2201",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.hines.com",
+          "HostName": "www.hines.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 757,
+              "CompanyKey": "95n5937",
+              "Name": "Hines",
+              "DisplayAddress": {
+                "Lines": [
+                  "444 S Flower St, Suite 2100",
+                  "Los Angeles, CA 90071-2901"
+                ],
+                "Location": {
+                  "Latitude": 34.0517497,
+                  "Longitude": -118.2551655
+                },
+                "City": "Los Angeles",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "444",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "S",
+                "StreetName": "Flower",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "90071",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "444 S Flower St",
+                "Suite": "2100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(213) 629-5200",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(213) 629-1423",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.hines.com",
+                "HostName": "www.hines.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2015",
+                "Month": "8",
+                "Full": "Aug 2015",
+                "Raw": "2015-08-05"
+              },
+              "LogoImage": {
+                "Width": 640,
+                "Height": 258,
+                "AttachmentMasterId": 498200743,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/JH2TY1LiTNu5i9ua_g9pssgaFxnrZrP5-qPGZU_mTz8/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4626776,
+            "PersonKey": "sbw0167",
+            "Name": "Ray Lawler",
+            "Title": "Managing Partner, Head of Americas",
+            "PhoneNumbers": [],
+            "EmailAddress": "ray.lawler@hines.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 233,
+              "Height": 231,
+              "AttachmentMasterId": 576586887,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/mEMoXmv3Uu7NgLI-PO1G8K1by5wKvpJw_vL_onCiCEE/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 640,
+          "Height": 258,
+          "AttachmentMasterId": 498200743,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/JH2TY1LiTNu5i9ua_g9pssgaFxnrZrP5-qPGZU_mTz8/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 455843,
+        "CompanyKey": "16ybec5",
+        "Name": "JLL",
+        "DisplayAddress": {
+          "Lines": [
+            "17877 Von Karman Ave, Suite 500",
+            "Irvine, CA 92614-6213"
+          ],
+          "Location": {
+            "Latitude": 33.685553,
+            "Longitude": -117.848014
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17877",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": "Main",
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17877 Von Karman Ave",
+          "Suite": "500"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 885-2900",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 885-2901",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.us.jll.com/",
+          "HostName": "www.us.jll.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 455843,
+              "CompanyKey": "16ybec5",
+              "Name": "JLL",
+              "DisplayAddress": {
+                "Lines": [
+                  "17877 Von Karman Ave, Suite 500",
+                  "Irvine, CA 92614-6213"
+                ],
+                "Location": {
+                  "Latitude": 33.685553,
+                  "Longitude": -117.848014
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17877",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": "Main",
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17877 Von Karman Ave",
+                "Suite": "500"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 885-2900",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 885-2901",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.us.jll.com/",
+                "HostName": "www.us.jll.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 640,
+                "Height": 258,
+                "AttachmentMasterId": 470344772,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DRQoiAmPk-9bllVvbZ3y65Mceu7DGvKA5KmqsdTiwHw/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 3898575,
+            "PersonKey": "g8me1qw",
+            "Name": "Joe Bevan",
+            "Title": "Senior Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 885-2993",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 675-3777",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "joe.bevan@am.jll.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 158,
+              "Height": 158,
+              "AttachmentMasterId": 278036614,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Glnn7C9p4ijIc39POifvZFYdqejtRrVgWOQ7k2GThPM/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 455843,
+              "CompanyKey": "16ybec5",
+              "Name": "JLL",
+              "DisplayAddress": {
+                "Lines": [
+                  "17877 Von Karman Ave, Suite 500",
+                  "Irvine, CA 92614-6213"
+                ],
+                "Location": {
+                  "Latitude": 33.685553,
+                  "Longitude": -117.848014
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17877",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": "Main",
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17877 Von Karman Ave",
+                "Suite": "500"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 885-2900",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 885-2901",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.us.jll.com/",
+                "HostName": "www.us.jll.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 640,
+                "Height": 258,
+                "AttachmentMasterId": 470344772,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DRQoiAmPk-9bllVvbZ3y65Mceu7DGvKA5KmqsdTiwHw/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2022404,
+            "PersonKey": "94tvfz6",
+            "Name": "Wade Clark",
+            "Title": "Senior Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 885-2992",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 697-4583",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "wade.clark@am.jll.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 159,
+              "Height": 158,
+              "AttachmentMasterId": 278036648,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/a9iy_zYpeMLk7FPSrsbzkwaQ6jkNcZo8EM2fK1QnCMU/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 208011321,
+              "CompanyKey": "16ybec5",
+              "Name": "MedWest Realty",
+              "DisplayAddress": {
+                "Lines": [
+                  "18211 Leon Way, Suite 100",
+                  "Tustin, CA 92780"
+                ],
+                "Location": null,
+                "City": "Tustin",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18211",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Leon",
+                "StreetType": "Way",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92780",
+                "County": null,
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18211 Leon Way",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 478-0087",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://medwestrealty.com",
+                "HostName": "medwestrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 291,
+                "Height": 198,
+                "AttachmentMasterId": 406668102,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/la_9_7zVXYb1ubKGPYyIrZnJCGg7m8D2vtoewwmX35A/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5769884,
+            "PersonKey": "8r8k4f2",
+            "Name": "Kellie Hill",
+            "Title": "Landlord & Tenant Rep Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(858) 461-8776",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(858) 437-7294",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 725-8545",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "Kellie@MedWestRealty.com",
+            "SortOrder": 3,
+            "Thumbnail": {
+              "Width": 481,
+              "Height": 492,
+              "AttachmentMasterId": 574248364,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/3YKx3r3uxfpMbFWIiKlVpDmTvBJTycFycwU1dJKHoho/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 640,
+          "Height": 258,
+          "AttachmentMasterId": 470344772,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DRQoiAmPk-9bllVvbZ3y65Mceu7DGvKA5KmqsdTiwHw/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

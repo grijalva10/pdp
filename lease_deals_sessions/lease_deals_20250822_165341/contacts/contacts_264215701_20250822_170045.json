@@ -1,0 +1,333 @@
+{
+  "_lease_deal_id": 264215701,
+  "_collected_at": "2025-08-22T17:00:45.910415",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 1823121,
+        "CompanyKey": "nl6ntsq",
+        "Name": "Ring Financial, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "1880 Century Park E, Suite 716",
+            "Los Angeles, CA 90067-1600"
+          ],
+          "Location": {
+            "Latitude": 34.0620034,
+            "Longitude": -118.4140717
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1880",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Century",
+          "StreetType": "Park",
+          "StreetSuffix": "E",
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90067",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1880 Century Park E",
+          "Suite": "716"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(310) 458-0458",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(310) 458-9241",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 145,
+          "Height": 25,
+          "AttachmentMasterId": 128712047,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LGvtCTPlwVTpGKUlOQILsA6e4I9jHXx0D4mjdPwMavI/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 574,
+        "NAICId": 1149,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 273706421,
+        "CompanyKey": "cg4rqmg",
+        "Name": "Luxara Body Studio",
+        "DisplayAddress": {
+          "Lines": [
+            "17910 Sky Park Cir, Suite 210",
+            "Irvine, CA 92614-6438"
+          ],
+          "Location": {
+            "Latitude": 33.6908381,
+            "Longitude": -117.8585909
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17910",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": "1",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17910 Sky Park Cir",
+          "Suite": "210"
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": 13,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 39002,
+        "CompanyKey": "9j3q116",
+        "Name": "Karen A Sunday & Associates",
+        "DisplayAddress": {
+          "Lines": [
+            "23 Corporate Plaza Dr, Suite 15",
+            "Newport Beach, CA 92660-7911"
+          ],
+          "Location": {
+            "Latitude": 33.608577,
+            "Longitude": -117.875265
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "23",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Corporate Plaza",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "15",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "23 Corporate Plaza Dr",
+          "Suite": "15"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 632-7727",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 737-1420",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.karensunday.com",
+          "HostName": "www.karensunday.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 39002,
+              "CompanyKey": "9j3q116",
+              "Name": "Karen A Sunday & Associates",
+              "DisplayAddress": {
+                "Lines": [
+                  "23 Corporate Plaza Dr, Suite 15",
+                  "Newport Beach, CA 92660-7911"
+                ],
+                "Location": {
+                  "Latitude": 33.608577,
+                  "Longitude": -117.875265
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "23",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Corporate Plaza",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": "15",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "23 Corporate Plaza Dr",
+                "Suite": "15"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 632-7727",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 737-1420",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.karensunday.com",
+                "HostName": "www.karensunday.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 450,
+                "Height": 121,
+                "AttachmentMasterId": 16533086,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/BtyRGsVGlC7r_iTZyfyjTGNzN4ipmVC2WiI6bZ0u7M8/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 333288,
+            "PersonKey": "8l09wq0",
+            "Name": "Karen Sunday",
+            "Title": "Karen A. Sunday & Associates, Inc., Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 632-7727",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 632-7727",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 737-1420",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "karen@karensunday.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 768,
+              "Height": 1024,
+              "AttachmentMasterId": 490482484,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/2kLUJ6c0I-zLC3Y2n75r2n-0qZIc2l4GDwySpOj18cA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 450,
+          "Height": 121,
+          "AttachmentMasterId": 16533086,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/BtyRGsVGlC7r_iTZyfyjTGNzN4ipmVC2WiI6bZ0u7M8/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

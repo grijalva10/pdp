@@ -1,0 +1,46 @@
+CoStar API Endpoints Discovered
+==================================================
+
+GET https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/property-context/5728260
+GET https://product.costar.com/bff2/alert-counts
+GET https://product.costar.com/bff2/demographics/resources/USA/47
+GET https://product.costar.com/bff2/demographics/resources/USA/5
+GET https://product.costar.com/bff2/detail/context/5728260
+GET https://product.costar.com/bff2/for-sale/detail/entity/4992363
+GET https://product.costar.com/bff2/user/costarContacts/USA/13799/41607621
+GET https://product.costar.com/bff2/user/data/favorites/5
+GET https://product.costar.com/bff2/user/data/favorites/for-sale/get-all
+GET https://product.costar.com/bff2/user/storageGet/SuiteUserChoice
+GET https://product.costar.com/pds/properties/19630348/detailPageContext
+GET https://product.costar.com/pds/properties/5728260/detailPageContext
+GET https://product.costar.com/pds/user/current/info
+GET https://product.costar.com/suiteapps/owners/api/get-folders
+GET https://product.costar.com/suiteapps/owners/api/saved-searches/912
+GET https://product.costar.com/suiteapps/owners/api/user-entities/listviewlayout/ownercompanies
+POST https://product.costar.com/app/suite-analytics-mfe/api/analytic-results/discrete
+POST https://product.costar.com/app/suite-analytics-mfe/api/analytic-results/time-series
+POST https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/geography-detail
+POST https://product.costar.com/app/suite-analytics-mfe/api/market-analytics/property-detail
+POST https://product.costar.com/bff2/for-sale/detail/kpi-header
+POST https://product.costar.com/bff2/for-sale/search/count
+POST https://product.costar.com/bff2/for-sale/search/placards
+POST https://product.costar.com/bff2/log/event/for-sale/detail-viewed
+POST https://product.costar.com/bff2/log/event/for-sale/placard-results-viewed
+POST https://product.costar.com/bff2/log/event/sale-comps/detail-viewed
+POST https://product.costar.com/bff2/log/event/sale-comps/placard-results-viewed
+POST https://product.costar.com/bff2/property/detail/detail-header-sale-comp
+POST https://product.costar.com/bff2/sale-comps/search/count
+POST https://product.costar.com/bff2/sale-comps/search/placards
+POST https://product.costar.com/bff2/surveys
+POST https://product.costar.com/bff2/user/TermsOfUseDate
+POST https://product.costar.com/graphql
+POST https://product.costar.com/home/api/log-error
+POST https://product.costar.com/mfe-universal-ui/api/graphql
+POST https://product.costar.com/suiteapps/mfe-universal-ui/api/graphql
+POST https://product.costar.com/suiteapps/owners/api/log-error
+POST https://product.costar.com/suiteapps/owners/api/ownersCompanies/detail-viewed
+POST https://product.costar.com/suiteapps/owners/api/ownersCompanies/listview-results-viewed
+POST https://product.costar.com/suiteapps/owners/api/ownersCompanies/search-performed
+POST https://product.costar.com/suiteapps/owners/graphql
+PUT https://product.costar.com/bff2/user/recents/recents/product/47
+PUT https://product.costar.com/bff2/user/recents/recents/product/5

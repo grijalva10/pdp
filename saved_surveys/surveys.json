@@ -1,0 +1,68 @@
+[
+    {
+        "id": "1_f13276d8-9f10-4ab0-af27-83d9ac3ec7d2",
+        "criteria": {
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.85799585839351,
+                    "Longitude": -118.05148749443354
+                },
+                "LowerRight": {
+                    "Latitude": 33.51919609693295,
+                    "Longitude": -117.49187140556636
+                }
+            },
+            "Geography": {
+                "Filter": {
+                    "FilterType": 3,
+                    "Ids": [
+                        25931
+                    ]
+                }
+            },
+            "ListingType": 1
+        },
+        "clientId": "c42b9275-4232-46d8-91cf-0e550061c573",
+        "name": "Irvine, CA - Office - For Lease",
+        "notes": "",
+        "isOwner": true,
+        "isAlert": false,
+        "isSuppressed": false,
+        "isAlertSuppressed": true,
+        "queryTypeId": 1,
+        "showAlertedFirst": true,
+        "boundsComputed": false,
+        "originalBounds": {
+            "UpperLeft": {
+                "Latitude": 33.85799585839351,
+                "Longitude": -118.05148749443354
+            },
+            "LowerRight": {
+                "Latitude": 33.51919609693295,
+                "Longitude": -117.49187140556636
+            }
+        },
+        "searchFilters": {
+            "filterType": 3,
+            "filters": [
+                {
+                    "Id": 25931,
+                    "BoundingBox": {
+                        "UpperLeft": {
+                            "Latitude": 33.786309,
+                            "Longitude": -117.8689399
+                        },
+                        "LowerRight": {
+                            "Latitude": 33.591106,
+                            "Longitude": -117.674419
+                        }
+                    },
+                    "CityId": 25931,
+                    "Name": "Irvine, CA"
+                }
+            ]
+        },
+        "companiesOrContacts": [],
+        "surveySuiteFilterModePreference": "USA"
+    }
+]

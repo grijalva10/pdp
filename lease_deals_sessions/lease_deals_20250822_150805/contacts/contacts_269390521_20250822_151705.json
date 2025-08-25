@@ -1,0 +1,280 @@
+{
+  "_lease_deal_id": 269390521,
+  "_collected_at": "2025-08-22T15:17:05.921024",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39691,
+        "CompanyKey": "glnt1fw",
+        "Name": "Signature Services",
+        "DisplayAddress": {
+          "Lines": [
+            "4425 Jamboree Rd, Suite 250",
+            "Newport Beach, CA 92660-3024"
+          ],
+          "Location": {
+            "Latitude": 33.663027,
+            "Longitude": -117.858008
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4425",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Jamboree",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4425 Jamboree Rd",
+          "Suite": "250"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 851-9391",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 851-0450",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.signatureservices.net",
+          "HostName": "www.signatureservices.net"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 486,
+          "Height": 111,
+          "AttachmentMasterId": 243733494,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/r8fUgoyo0vH_gepiMz5HFotjkjLwCiPyixs7HtDJAY0/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 468,
+        "NAICId": 982,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 39691,
+        "CompanyKey": "glnt1fw",
+        "Name": "Signature Services",
+        "DisplayAddress": {
+          "Lines": [
+            "4425 Jamboree Rd, Suite 250",
+            "Newport Beach, CA 92660-3024"
+          ],
+          "Location": {
+            "Latitude": 33.663027,
+            "Longitude": -117.858008
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4425",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Jamboree",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4425 Jamboree Rd",
+          "Suite": "250"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 851-9391",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 851-0450",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.signatureservices.net",
+          "HostName": "www.signatureservices.net"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 39691,
+              "CompanyKey": "glnt1fw",
+              "Name": "Signature Services",
+              "DisplayAddress": {
+                "Lines": [
+                  "4425 Jamboree Rd, Suite 250",
+                  "Newport Beach, CA 92660-3024"
+                ],
+                "Location": {
+                  "Latitude": 33.663027,
+                  "Longitude": -117.858008
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4425",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4425 Jamboree Rd",
+                "Suite": "250"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 851-9391",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 851-0450",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.signatureservices.net",
+                "HostName": "www.signatureservices.net"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 486,
+                "Height": 111,
+                "AttachmentMasterId": 243733494,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/r8fUgoyo0vH_gepiMz5HFotjkjLwCiPyixs7HtDJAY0/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 468,
+              "NAICId": 982,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5526398,
+            "PersonKey": "4e8md9h",
+            "Name": "Vanessa Sanchez",
+            "Title": "Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 391-2059",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 391-2059",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 851-0450",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "vanessa@signatureservices.net",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 486,
+          "Height": 111,
+          "AttachmentMasterId": 243733494,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/r8fUgoyo0vH_gepiMz5HFotjkjLwCiPyixs7HtDJAY0/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 468,
+        "NAICId": 982,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

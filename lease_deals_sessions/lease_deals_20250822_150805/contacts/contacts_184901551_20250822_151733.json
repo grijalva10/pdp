@@ -1,0 +1,280 @@
+{
+  "_lease_deal_id": 184901551,
+  "_collected_at": "2025-08-22T15:17:33.213336",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 1277976,
+        "CompanyKey": "pghl8et",
+        "Name": "Dolphin Sports, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "881-883 S Rose Pl",
+            "Anaheim, CA 92805-5337"
+          ],
+          "Location": {
+            "Latitude": 33.826193,
+            "Longitude": -117.900354
+          },
+          "City": "Anaheim",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "881",
+          "StreetNumberEndRange": "883",
+          "StreetDirection": "S",
+          "StreetName": "Rose",
+          "StreetType": "Pl",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92805",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "881-883 S Rose Pl",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 687-9160",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 687-9162",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.hiltsmolds.com",
+          "HostName": "www.hiltsmolds.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 912,
+        "NAICId": 1256,
+        "IndustryTypeId": 6,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 1468533,
+        "CompanyKey": "63yfyqv",
+        "Name": "DKN Hotels",
+        "DisplayAddress": {
+          "Lines": [
+            "42 Corporate Park, Suite 200",
+            "Irvine, CA 92606-5134"
+          ],
+          "Location": {
+            "Latitude": 33.689223,
+            "Longitude": -117.826974
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "42",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Corporate",
+          "StreetType": "Park",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92606",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "42 Corporate Park",
+          "Suite": "200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 427-4320",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 427-4352",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.dknhotels.com",
+          "HostName": "www.dknhotels.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 1468533,
+              "CompanyKey": "63yfyqv",
+              "Name": "DKN Hotels",
+              "DisplayAddress": {
+                "Lines": [
+                  "42 Corporate Park, Suite 200",
+                  "Irvine, CA 92606-5134"
+                ],
+                "Location": {
+                  "Latitude": 33.689223,
+                  "Longitude": -117.826974
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "42",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Corporate",
+                "StreetType": "Park",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92606",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "42 Corporate Park",
+                "Suite": "200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 427-4320",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 427-4352",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.dknhotels.com",
+                "HostName": "www.dknhotels.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 200,
+                "Height": 200,
+                "AttachmentMasterId": 490622207,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/IBOc3NjBb7_-6SIVCN_HEHti6mPOdaVLUj99WowpPoE/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 478,
+              "NAICId": 184,
+              "IndustryTypeId": 17,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 39734431,
+            "PersonKey": "zb74frz",
+            "Name": "Ana Almada",
+            "Title": "Chief Executive Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 800-9024",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 800-9024",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 427-4352",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "anaa@dknhotels.com",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 270,
+              "Height": 294,
+              "AttachmentMasterId": 326939763,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/cokCXPs6oxLNyBKlf3mce_TUjgF9r9QIMLIkMkKBWdw/114/image.png",
+              "ContentType": "image/png",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "PNG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 200,
+          "Height": 200,
+          "AttachmentMasterId": 490622207,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/IBOc3NjBb7_-6SIVCN_HEHti6mPOdaVLUj99WowpPoE/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 478,
+        "NAICId": 184,
+        "IndustryTypeId": 17,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

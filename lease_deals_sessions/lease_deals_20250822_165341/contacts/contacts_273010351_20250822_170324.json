@@ -1,0 +1,374 @@
+{
+  "_lease_deal_id": 273010351,
+  "_collected_at": "2025-08-22T17:03:24.775644",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 41315,
+        "CompanyKey": "dls1zqk",
+        "Name": "Hager Pacific Properties",
+        "DisplayAddress": {
+          "Lines": [
+            "8222 Melrose Ave, Suite 202",
+            "Los Angeles, CA 90046-6825"
+          ],
+          "Location": {
+            "Latitude": 34.083481,
+            "Longitude": -118.368825
+          },
+          "City": "Los Angeles",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "8222",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Melrose",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "90046",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "8222 Melrose Ave",
+          "Suite": "202"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(323) 653-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(818) 995-8092",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://hagerpacific.com/",
+          "HostName": "hagerpacific.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 41315,
+              "CompanyKey": "dls1zqk",
+              "Name": "Hager Pacific Properties",
+              "DisplayAddress": {
+                "Lines": [
+                  "8222 Melrose Ave, Suite 202",
+                  "Los Angeles, CA 90046-6825"
+                ],
+                "Location": {
+                  "Latitude": 34.083481,
+                  "Longitude": -118.368825
+                },
+                "City": "Los Angeles",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "8222",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Melrose",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "90046",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "8222 Melrose Ave",
+                "Suite": "202"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(323) 653-2000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(818) 995-8092",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://hagerpacific.com/",
+                "HostName": "hagerpacific.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2019",
+                "Month": "12",
+                "Full": "Dec 2019",
+                "Raw": "2019-12-06"
+              },
+              "LogoImage": {
+                "Width": 251,
+                "Height": 54,
+                "AttachmentMasterId": 556176074,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LWKb-UHklXfhMFx9touXghre2HHhRODwDifCttWiO9o/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 14125021,
+            "PersonKey": "qm190ew",
+            "Name": "Moshe Hager",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(818) 501-7411",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(818) 995-8092",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "mhager@hagerpacific.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 251,
+          "Height": 54,
+          "AttachmentMasterId": 556176074,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LWKb-UHklXfhMFx9touXghre2HHhRODwDifCttWiO9o/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 204587121,
+        "CompanyKey": "mrq58ek",
+        "Name": "Beta Bionics",
+        "DisplayAddress": {
+          "Lines": [
+            "11 Hughes",
+            "Irvine, CA 92618-1902"
+          ],
+          "Location": {
+            "Latitude": 33.652316,
+            "Longitude": -117.718857
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "11",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Hughes",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "11 Hughes",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(855) 745-3800",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.betabionics.com/",
+          "HostName": "www.betabionics.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 204587121,
+              "CompanyKey": "mrq58ek",
+              "Name": "Beta Bionics",
+              "DisplayAddress": {
+                "Lines": [
+                  "11 Hughes",
+                  "Irvine, CA 92618-1902"
+                ],
+                "Location": {
+                  "Latitude": 33.652316,
+                  "Longitude": -117.718857
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "11",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Hughes",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "11 Hughes",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(855) 745-3800",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.betabionics.com/",
+                "HostName": "www.betabionics.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 286,
+                "Height": 176,
+                "AttachmentMasterId": 524551776,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/c7DC_3Q4NujJkD2PoW453SJMcXRJ0zmSXNlCCb1GnnM/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 828,
+              "NAICId": 420,
+              "IndustryTypeId": 5,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 99336111,
+            "PersonKey": "hkrlq41",
+            "Name": "Stephen Feider",
+            "Title": "Chief Financial Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(855) 745-3800",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "sfeider@betabionics.com",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 225,
+              "Height": 225,
+              "AttachmentMasterId": 558224800,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Jsuj49gP3wBwaS7m8Rvgry7FBo2Z6IRjJ8QR9fXksHQ/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 286,
+          "Height": 176,
+          "AttachmentMasterId": 524551776,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/c7DC_3Q4NujJkD2PoW453SJMcXRJ0zmSXNlCCb1GnnM/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 828,
+        "NAICId": 420,
+        "IndustryTypeId": 5,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

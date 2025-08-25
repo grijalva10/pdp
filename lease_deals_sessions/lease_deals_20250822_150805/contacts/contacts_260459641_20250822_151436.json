@@ -1,0 +1,298 @@
+{
+  "_lease_deal_id": 260459641,
+  "_collected_at": "2025-08-22T15:14:36.736440",
+  "contacts": {
+    "Landlord": [],
+    "LeasingRep": [
+      {
+        "CompanyId": 39685,
+        "CompanyKey": "yvmj94t",
+        "Name": "Olen Properties",
+        "DisplayAddress": {
+          "Lines": [
+            "7 Corporate Plaza Dr",
+            "Newport Beach, CA 92660-7904"
+          ],
+          "Location": {
+            "Latitude": 33.606852,
+            "Longitude": -117.875179
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "7",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Corporate Plaza",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "1",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "7 Corporate Plaza Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 644-6536",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 719-7200",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.olen.com/",
+          "HostName": "www.olen.com"
+        },
+        "Contacts": [
+          {
+            "Company": null,
+            "PersonId": 3919403,
+            "PersonKey": "f5dmbqs",
+            "Name": "Muna Solati",
+            "Title": "Senior Leasing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 644-6536",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 244-8917",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 719-7200",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "munaleasing@olenproperties.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 450,
+              "Height": 450,
+              "AttachmentMasterId": 238427855,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/bOXD6Hsj8Cvyw7juvgNwKP9O9SVH2y3342caL14io2U/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 662,
+          "Height": 417,
+          "AttachmentMasterId": 1971530,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dcK3IdPHGU9HKGgs4PS1Wiaz-3PSiU9_fEipbOrMkho/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 100242301,
+        "CompanyKey": "84m6de0",
+        "Name": "ShiftPixy, Inc",
+        "DisplayAddress": {
+          "Lines": [
+            "1 Venture, Suite 150",
+            "Irvine, CA 92618-3328"
+          ],
+          "Location": {
+            "Latitude": 33.6601893,
+            "Longitude": -117.752076
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Venture",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1 Venture",
+          "Suite": "150"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 207-7184",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.shiftpixy.com",
+          "HostName": "www.shiftpixy.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 100242301,
+              "CompanyKey": "84m6de0",
+              "Name": "ShiftPixy, Inc",
+              "DisplayAddress": {
+                "Lines": [
+                  "1 Venture, Suite 150",
+                  "Irvine, CA 92618-3328"
+                ],
+                "Location": {
+                  "Latitude": 33.6601893,
+                  "Longitude": -117.752076
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Venture",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1 Venture",
+                "Suite": "150"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 207-7184",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.shiftpixy.com",
+                "HostName": "www.shiftpixy.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 400,
+                "Height": 151,
+                "AttachmentMasterId": 327314770,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/2UJsB3M6_F8z5R9MGVy21Tb2JWpzcU2Es4Gr3hxIkYA/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 44725691,
+            "PersonKey": "bms90b9",
+            "Name": "Scott W. Absher",
+            "Title": "Co-Founder /Chief Executive Officer",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 207-7184",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 400,
+          "Height": 151,
+          "AttachmentMasterId": 327314770,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/2UJsB3M6_F8z5R9MGVy21Tb2JWpzcU2Es4Gr3hxIkYA/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "_lease_deal_id": 263485051,
+  "_collected_at": "2025-08-22T17:05:02.281533",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39047,
+        "CompanyKey": "62e2tcs",
+        "Name": "The Irvine Company",
+        "DisplayAddress": {
+          "Lines": [
+            "550 Newport Center Dr",
+            "Newport Beach, CA 92660-7010"
+          ],
+          "Location": {
+            "Latitude": 33.616647,
+            "Longitude": -117.871747
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "550",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "A-B",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "550 Newport Center Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 720-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 720-2122",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.irvinecompany.com/",
+          "HostName": "www.irvinecompany.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 600,
+          "Height": 60,
+          "AttachmentMasterId": 428789307,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zDfWJ7fy-Gt5U7yddhDdSvJwXeXGcbgXckpbZBKn15Y/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 286562671,
+        "CompanyKey": "39b6kpe",
+        "Name": "Trinh Real Estate",
+        "DisplayAddress": {
+          "Lines": [
+            "5151 California Ave, Suite 100",
+            "Irvine, CA 92617-3205"
+          ],
+          "Location": {
+            "Latitude": 33.640513,
+            "Longitude": -117.8561
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "5151",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "California",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92617",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "5151 California Ave",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 751-7595",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 286562671,
+              "CompanyKey": "39b6kpe",
+              "Name": "Trinh Real Estate",
+              "DisplayAddress": {
+                "Lines": [
+                  "5151 California Ave, Suite 100",
+                  "Irvine, CA 92617-3205"
+                ],
+                "Location": {
+                  "Latitude": 33.640513,
+                  "Longitude": -117.8561
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "5151",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "California",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92617",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "5151 California Ave",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 751-7595",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 16094991,
+            "PersonKey": "64bt5nr",
+            "Name": "Tammy Hoang",
+            "Title": null,
+            "PhoneNumbers": [],
+            "EmailAddress": "tammyre@gmail.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 684,
+              "Height": 1024,
+              "AttachmentMasterId": 271026008,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/_SzVYhaTQeiJhQQKvlE6zaevZ7OxOq9kGYdGyGKU1ec/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,844 @@
+{
+  "_lease_deal_id": 179599471,
+  "_collected_at": "2025-08-22T17:02:02.036288",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 171156391,
+        "CompanyKey": "039r2v2",
+        "Name": "McCabe Group LLC",
+        "DisplayAddress": {
+          "Lines": [
+            "18627 Brookhurst St, Suite 445",
+            "Fountain Valley, CA 92708"
+          ],
+          "Location": {
+            "Latitude": 33.6924798,
+            "Longitude": -117.9543011
+          },
+          "City": "Fountain Valley",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18627",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Brookhurst",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92708",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18627 Brookhurst St",
+          "Suite": "445"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 784-0375",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 171156391,
+              "CompanyKey": "039r2v2",
+              "Name": "McCabe Group LLC",
+              "DisplayAddress": {
+                "Lines": [
+                  "18627 Brookhurst St, Suite 445",
+                  "Fountain Valley, CA 92708"
+                ],
+                "Location": {
+                  "Latitude": 33.6924798,
+                  "Longitude": -117.9543011
+                },
+                "City": "Fountain Valley",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18627",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Brookhurst",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92708",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18627 Brookhurst St",
+                "Suite": "445"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 784-0375",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "1",
+                "Full": "Jan 2020",
+                "Raw": "2020-01-22"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 104861461,
+            "PersonKey": "l62m10g",
+            "Name": "Eric Nguyen",
+            "Title": "Asset Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 784-0375",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 1349,
+        "CompanyKey": "j2dx927",
+        "Name": "Newmark",
+        "DisplayAddress": {
+          "Lines": [
+            "18401 Von Karman Ave, Suite 150",
+            "Irvine, CA 92612-1542"
+          ],
+          "Location": {
+            "Latitude": 33.6772346,
+            "Longitude": -117.8540039
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18401",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Von Karman",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18401 Von Karman Ave",
+          "Suite": "150"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 608-2000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 608-2003",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.nmrk.com/",
+          "HostName": "www.nmrk.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 1349,
+              "CompanyKey": "j2dx927",
+              "Name": "Newmark",
+              "DisplayAddress": {
+                "Lines": [
+                  "18401 Von Karman Ave, Suite 150",
+                  "Irvine, CA 92612-1542"
+                ],
+                "Location": {
+                  "Latitude": 33.6772346,
+                  "Longitude": -117.8540039
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18401",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Von Karman",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18401 Von Karman Ave",
+                "Suite": "150"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 608-2000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 608-2003",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.nmrk.com/",
+                "HostName": "www.nmrk.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 160,
+                "AttachmentMasterId": 432290633,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 6014270,
+            "PersonKey": "48pjt2j",
+            "Name": "Richard Sung",
+            "Title": "Managing Director",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 608-2178",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(408) 205-3412",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "Richard.Sung@nmrk.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 683,
+              "AttachmentMasterId": 416834758,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/MXni3t7hKdvmc1qpr9CakzUQxtto9Z7xZDANcY214QQ/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 605,
+              "CompanyKey": "j2dx927",
+              "Name": "CBRE",
+              "DisplayAddress": {
+                "Lines": [
+                  "18565-18575 Jamboree Rd",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.6701347,
+                  "Longitude": -117.8508778
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18565",
+                "StreetNumberEndRange": "18575",
+                "StreetDirection": null,
+                "StreetName": "Jamboree",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18565-18575 Jamboree Rd",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 725-8500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 725-8545",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cbre.com/",
+                "HostName": "www.cbre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 338,
+                "Height": 85,
+                "AttachmentMasterId": 429765097,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/KusPisvc_OVaY0NA5w4ICNRNDWlg5A5Igc5ulHzYZzc/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Sent from client.",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 79108261,
+            "PersonKey": "y2x5x5t",
+            "Name": "Daniel Nabavi",
+            "Title": "Senior Associate",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 225-7429",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 225-7429",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "daniel.nabavi@cbre.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 912,
+              "AttachmentMasterId": 423910313,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zNy5fGZJtI1MaI2nFG5L9jsX0ioKFxKhC54szdwx2t8/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 160,
+          "AttachmentMasterId": 432290633,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jnpzyGwdiz7GxTBX0HNFDWAh2aFQBMMapD4KrbYOqyc/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 197994661,
+        "CompanyKey": "1rysgc7",
+        "Name": "CommerceWest Bank",
+        "DisplayAddress": {
+          "Lines": [
+            "2445 McCabe Way, Suite 400,410,420",
+            "Irvine, CA 92614-4293"
+          ],
+          "Location": {
+            "Latitude": 33.679742,
+            "Longitude": -117.847651
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2445",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "McCabe",
+          "StreetType": "Way",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2445 McCabe Way",
+          "Suite": "400,410,420"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 251-6959",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.cwbk.com/",
+          "HostName": "www.cwbk.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 197994661,
+              "CompanyKey": "1rysgc7",
+              "Name": "CommerceWest Bank",
+              "DisplayAddress": {
+                "Lines": [
+                  "2445 McCabe Way, Suite 400,410,420",
+                  "Irvine, CA 92614-4293"
+                ],
+                "Location": {
+                  "Latitude": 33.679742,
+                  "Longitude": -117.847651
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2445",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "McCabe",
+                "StreetType": "Way",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2445 McCabe Way",
+                "Suite": "400,410,420"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 251-6959",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.cwbk.com/",
+                "HostName": "www.cwbk.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 484,
+                "Height": 206,
+                "AttachmentMasterId": 359577638,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/tw_9wqdWeLcvozB_cK3DRhMteCT0jPWpVDS-pxo9R2c/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 923,
+              "NAICId": 81,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 146961671,
+            "PersonKey": "yqj5f6v",
+            "Name": "Ivo Tjan",
+            "Title": "Chairman, President, CEO",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 251-6959",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 200,
+              "Height": 200,
+              "AttachmentMasterId": 359577633,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/LTWpKp5HySHUDwHbZH1lBM52gPa_eo8n5GZDV2RIFvo/114/image.png",
+              "ContentType": "image/png",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "PNG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 484,
+          "Height": 206,
+          "AttachmentMasterId": 359577638,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/tw_9wqdWeLcvozB_cK3DRhMteCT0jPWpVDS-pxo9R2c/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 923,
+        "NAICId": 81,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 921,
+        "CompanyKey": "th04yy8",
+        "Name": "Savills",
+        "DisplayAddress": {
+          "Lines": [
+            "520 Newport Center Dr, Suite 800",
+            "Newport Beach, CA 92660-7020"
+          ],
+          "Location": {
+            "Latitude": 33.6163743,
+            "Longitude": -117.8711267
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "520",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "520 Newport Center Dr",
+          "Suite": "800"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 706-6600",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 660-3556",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.savills.com",
+          "HostName": "www.savills.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 921,
+              "CompanyKey": "th04yy8",
+              "Name": "Savills",
+              "DisplayAddress": {
+                "Lines": [
+                  "520 Newport Center Dr, Suite 800",
+                  "Newport Beach, CA 92660-7020"
+                ],
+                "Location": {
+                  "Latitude": 33.6163743,
+                  "Longitude": -117.8711267
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "520 Newport Center Dr",
+                "Suite": "800"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 706-6600",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 660-3556",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.savills.com",
+                "HostName": "www.savills.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 1024,
+                "AttachmentMasterId": 585420958,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5624502,
+            "PersonKey": "m54sv7k",
+            "Name": "Taylor Wood",
+            "Title": "Vice Chairman",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 706-6924",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 254-0000",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 706-6565",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "twood@savills.us",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 683,
+              "AttachmentMasterId": 231502534,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/o1cb694F1lfJUo_dZoE1jkUEPd6WO7xfF0aQpK77V6c/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 1024,
+          "AttachmentMasterId": 585420958,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/qTimBp5Mj2DFdpYZZOzXlfSNfPrlbDQ2M2s2nZowdFw/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ]
+  }
+}

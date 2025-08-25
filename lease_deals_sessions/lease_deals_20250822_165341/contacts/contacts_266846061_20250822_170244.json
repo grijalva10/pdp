@@ -1,0 +1,259 @@
+{
+  "_lease_deal_id": 266846061,
+  "_collected_at": "2025-08-22T17:02:44.166739",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 45140,
+        "CompanyKey": "sjx70n7",
+        "Name": "In-N-Out Burger",
+        "DisplayAddress": {
+          "Lines": [
+            "4199 Campus Dr, Suite 900",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.650909,
+            "Longitude": -117.838333
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4199",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Campus",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4199 Campus Dr",
+          "Suite": "900"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 509-6352",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 509-6300",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.in-n-out.com/history",
+          "HostName": "www.in-n-out.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 576,
+          "AttachmentMasterId": 426804027,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/z7cJ5TVm36VGeb9avjOPU5MG1dwLpPVgsUePY1Kd5V0/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 444,
+        "NAICId": 950,
+        "IndustryTypeId": 17,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [],
+    "Tenant": [
+      {
+        "CompanyId": 279039441,
+        "CompanyKey": "zxh449x",
+        "Name": "Two Aspirins Corporation",
+        "DisplayAddress": {
+          "Lines": [
+            "4199 Campus Dr, Suite 550",
+            "Irvine, CA 92612"
+          ],
+          "Location": {
+            "Latitude": 33.650909,
+            "Longitude": -117.838333
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4199",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Campus",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92612",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4199 Campus Dr",
+          "Suite": "550"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 259-6952",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.twoaspirins.com/",
+          "HostName": "www.twoaspirins.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 279039441,
+              "CompanyKey": "zxh449x",
+              "Name": "Two Aspirins Corporation",
+              "DisplayAddress": {
+                "Lines": [
+                  "4199 Campus Dr, Suite 550",
+                  "Irvine, CA 92612"
+                ],
+                "Location": {
+                  "Latitude": 33.650909,
+                  "Longitude": -117.838333
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4199",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Campus",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4199 Campus Dr",
+                "Suite": "550"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 259-6952",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.twoaspirins.com/",
+                "HostName": "www.twoaspirins.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 270,
+                "Height": 65,
+                "AttachmentMasterId": 520320335,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/88LmHPgUmoaQi5-nRlUgnzCZqmGkxLMYdi0hLiwBgEs/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 489,
+              "NAICId": 36,
+              "IndustryTypeId": 13,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 220218931,
+            "PersonKey": "fw18v5t",
+            "Name": "Kim Miller",
+            "Title": "President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 259-6952",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "kim@twoaspirins.com",
+            "SortOrder": 0,
+            "Thumbnail": {
+              "Width": 326,
+              "Height": 346,
+              "AttachmentMasterId": 520321502,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/oOS7od3F5WbGz1yRmzyjMNcIWIRit-VgEYTbxfEKNjA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 270,
+          "Height": 65,
+          "AttachmentMasterId": 520320335,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/88LmHPgUmoaQi5-nRlUgnzCZqmGkxLMYdi0hLiwBgEs/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 489,
+        "NAICId": 36,
+        "IndustryTypeId": 13,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "_lease_deal_id": 207366491,
+  "_collected_at": "2025-08-22T17:00:55.097661",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 1512894,
+        "CompanyKey": "72zjk9z",
+        "Name": "Metro Commercial Realty Group",
+        "DisplayAddress": {
+          "Lines": [
+            "227 20th St, Suite 100",
+            "Newport Beach, CA 92663"
+          ],
+          "Location": {
+            "Latitude": 33.608162,
+            "Longitude": -117.927325
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "227",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "20th",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92663",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "227 20th St",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 644-6000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 644-6886",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 49959,
+        "CompanyKey": "q55l93w",
+        "Name": "Commercial Property Services",
+        "DisplayAddress": {
+          "Lines": [
+            "18022 Cowan, Suite 295",
+            "Irvine, CA 92614-6806"
+          ],
+          "Location": {
+            "Latitude": 33.690087,
+            "Longitude": -117.864396
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18022",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Cowan",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18022 Cowan",
+          "Suite": "295"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 474-8191",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 474-5990",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://cpsoffice.com",
+          "HostName": "cpsoffice.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 49959,
+              "CompanyKey": "q55l93w",
+              "Name": "Commercial Property Services",
+              "DisplayAddress": {
+                "Lines": [
+                  "18022 Cowan, Suite 295",
+                  "Irvine, CA 92614-6806"
+                ],
+                "Location": {
+                  "Latitude": 33.690087,
+                  "Longitude": -117.864396
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18022",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Cowan",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18022 Cowan",
+                "Suite": "295"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 474-8191",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 474-5990",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://cpsoffice.com",
+                "HostName": "cpsoffice.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 177,
+                "Height": 116,
+                "AttachmentMasterId": 241085556,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/NYqD9efBfpUqTtChD_8LfDEf-5wB7H9mmvomE4fUbVU/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 948,
+              "NAICId": 216,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 483411,
+            "PersonKey": "3c7ypkg",
+            "Name": "David Bradburne",
+            "Title": "Founder & President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 474-8191",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 422-6969",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 955-0719",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "David@cpsoffice.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 217,
+              "Height": 260,
+              "AttachmentMasterId": 241085772,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/7U8NqE4HJkEZvkQPdcjBR62jl0EqEhTHiRQnzitdiJ8/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 177,
+          "Height": 116,
+          "AttachmentMasterId": 241085556,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/NYqD9efBfpUqTtChD_8LfDEf-5wB7H9mmvomE4fUbVU/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 948,
+        "NAICId": 216,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "_lease_deal_id": 257528861,
+  "_collected_at": "2025-08-22T15:16:03.223556",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 153186911,
+        "CompanyKey": "erktknn",
+        "Name": "Steven E Schroeder & Hiroko Schroeder",
+        "DisplayAddress": {
+          "Lines": [
+            "316 MId Valley Center",
+            "Carmel, CA 93923"
+          ],
+          "Location": {
+            "Latitude": 36.5233846,
+            "Longitude": -121.8094103
+          },
+          "City": "Carmel",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "316 ",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "MId Valley Center",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "93923",
+          "County": "Monterey",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "316 MId Valley Center",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(831) 384-2158",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 153186911,
+              "CompanyKey": "erktknn",
+              "Name": "Steven E Schroeder & Hiroko Schroeder",
+              "DisplayAddress": {
+                "Lines": [
+                  "316 MId Valley Center",
+                  "Carmel, CA 93923"
+                ],
+                "Location": {
+                  "Latitude": 36.5233846,
+                  "Longitude": -121.8094103
+                },
+                "City": "Carmel",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "316 ",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "MId Valley Center",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "93923",
+                "County": "Monterey",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "316 MId Valley Center",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(831) 384-2158",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "7",
+                "Full": "Jul 2020",
+                "Raw": "2020-07-15"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 106815151,
+            "PersonKey": "pffjcvs",
+            "Name": "Steven Schroeder",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(831) 384-2158",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(831) 646-9911",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "stevenschroeder1955@gmail.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 36760559,
+        "CompanyKey": "y3497st",
+        "Name": "Gold Coast Investments",
+        "DisplayAddress": {
+          "Lines": [
+            "316 Mid Valley Center",
+            "Carmel-by-the-Sea, CA 93921"
+          ],
+          "Location": null,
+          "City": "Carmel-by-the-Sea",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "316 ",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Mid Valley Center",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "93921",
+          "County": "Monterey",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "316 Mid Valley Center",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(831) 646-9911",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.gcpm.io/",
+          "HostName": "www.gcpm.io"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 75335991,
+              "CompanyKey": "y3497st",
+              "Name": "Pacific Coast Management Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "2646 DuPont Dr, Suite 60 102",
+                  "Irvine, CA 92612-8887"
+                ],
+                "Location": {
+                  "Latitude": 33.6687223,
+                  "Longitude": -117.8527506
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2646",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "DuPont",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92612",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2646 DuPont Dr",
+                "Suite": "60 102"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 729-1620",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": null,
+              "SICId": 469,
+              "NAICId": null,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 107355681,
+            "PersonKey": "sf8f4l4",
+            "Name": "Rafael Mouradyan",
+            "Title": "Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 529-2429",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "rafael@irvinebcd.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 945,
+              "Height": 1024,
+              "AttachmentMasterId": 582421496,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/JSkOM6AFWBwK7XCeyH3VBbSwl5oVcTnrejCtE_SnNdA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 294,
+          "Height": 103,
+          "AttachmentMasterId": 260990155,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/PwT88exK_pZsq1LtFTIMkJhfwAtN1Xy34wswkRCLXMU/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

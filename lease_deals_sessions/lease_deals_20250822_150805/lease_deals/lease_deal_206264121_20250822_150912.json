@@ -1,0 +1,697 @@
+{
+  "Location": null,
+  "MarketingAddress": {
+    "BuildingNumber": null,
+    "BuildingName": null,
+    "BuildingPark": null,
+    "Building": null,
+    "CityName": "Irvine",
+    "DeliveryAddress": "17900 Sky Park Cir",
+    "Subaddress": null,
+    "CrossStreetDescription": null,
+    "OneLine": "17900 Sky Park Cir, Irvine, CA 92614",
+    "AllLines": [
+      "17900 Sky Park Cir",
+      "Irvine, CA 92614"
+    ],
+    "Locality": "Irvine, CA",
+    "PostalCode": "92614",
+    "LocalityAndPostalCode": "Irvine, CA 92614",
+    "LocalityAndFullPostalCode": "Irvine, CA 92614-6436",
+    "PostalCodeAndLocality": "92614, Irvine, CA",
+    "CountryCode": "US",
+    "CountryName": "United States",
+    "Subdivision": null,
+    "SubdivisionCode": "CA",
+    "SubdivisionDescription": "California",
+    "RegionName": null,
+    "CountyName": "Orange",
+    "CityId": 25931,
+    "StateId": 5,
+    "StreetDirectionId": null,
+    "StreetName": "Sky Park",
+    "StreetNumber": "17900",
+    "StreetNumberEndRange": null,
+    "StreetSuffixId": null,
+    "StreetTypeId": 11
+  },
+  "PropertyId": 279683,
+  "Suite": "106",
+  "IsVerified": false,
+  "IsConfidential": false,
+  "LeaseDealSourceTypeId": 12,
+  "DateAvailable": {
+    "Year": "2020",
+    "Month": "Oct 2020",
+    "Full": "Oct 1, 2020",
+    "Raw": "2020-10-01"
+  },
+  "ExpirationDate": {
+    "Year": "2026",
+    "Month": "Sep 2026",
+    "Full": "Sep 30, 2026",
+    "Raw": "2026-09-30"
+  },
+  "IsMonthToMonth": "No",
+  "MoveInDate": {
+    "Year": "2021",
+    "Month": "Aug 2021",
+    "Full": "Aug 1, 2021",
+    "Raw": "2021-08-01"
+  },
+  "SignDate": {
+    "Year": "2021",
+    "Month": "Aug 2021",
+    "Full": "Aug 1, 2021",
+    "Raw": "2021-08-01"
+  },
+  "StartDate": {
+    "Year": "2021",
+    "Month": "Aug 2021",
+    "Full": "Aug 1, 2021",
+    "Raw": "2021-08-01"
+  },
+  "Term": {
+    "Display": "5 Years 2 Months",
+    "Value": "62",
+    "Code": "mo",
+    "Raw": 62
+  },
+  "TimeOnMarket": {
+    "Display": "10 Mos",
+    "Value": "10",
+    "Code": "mo",
+    "Raw": 10
+  },
+  "TimeVacant": {
+    "Display": "10 Months",
+    "Value": "10",
+    "Code": "mo",
+    "Raw": 10
+  },
+  "CreatedDate": {
+    "Year": "2022",
+    "Month": "Sep 7, 2022",
+    "Full": "Sep 7, 2022",
+    "Raw": "2022-09-07"
+  },
+  "LastUpdated": "Sep 7, 2022",
+  "LastUpdatedRaw": {
+    "Year": "2022",
+    "Month": "September 2022",
+    "Full": null,
+    "Raw": "2022-09-07"
+  },
+  "LastUpdatedByName": "CoStar Staff",
+  "AskingRent": {
+    "Display": null,
+    "AlternateDisplay": null,
+    "Minimum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": null,
+        "AreaCode": null
+      },
+      "Services": null
+    },
+    "Maximum": {
+      "DisplayValue": null,
+      "Rate": {
+        "DisplayValue": null,
+        "Amount": null,
+        "AreaCode": null
+      },
+      "Services": null
+    }
+  },
+  "AskingRentPerYear": null,
+  "BestAvailableRent": {
+    "DisplayValue": null,
+    "Rate": null,
+    "Services": null
+  },
+  "BestAvailableRentType": null,
+  "BestAvailableRentTypeId": 0,
+  "RentPlus": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "GrossRent": {
+    "DisplayValue": null,
+    "Amount": null,
+    "AreaCode": null
+  },
+  "BusinessRates": {
+    "Display": null,
+    "Raw": 0,
+    "Value": null,
+    "Code": null,
+    "Symbol": null
+  },
+  "BusinessRatesAreaCode": null,
+  "BusinessRatesPerYear": null,
+  "EffectiveRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "EffectiveRentPerYear": null,
+  "FirstYearCashFlow": null,
+  "RentDiscount": null,
+  "StartingRent": {
+    "DisplayValue": null,
+    "Rate": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "Services": null
+  },
+  "StartingRentPerYear": null,
+  "HasServiceCharge": null,
+  "ServiceRate": {
+    "DisplayValue": null,
+    "Amount": {
+      "Display": null,
+      "Raw": 0,
+      "Value": null,
+      "Code": null,
+      "Symbol": null
+    },
+    "AreaCode": null
+  },
+  "ServiceRatePerYear": null,
+  "TotalCashFlow": null,
+  "ZoneARent": null,
+  "LandAreaSmallUnits": null,
+  "LandAreaLargeUnits": {
+    "AlternateDisplay": "0.06",
+    "Display": "0.06 AC",
+    "Value": "0.06",
+    "Code": "[acr_us]",
+    "Raw": 0.06225895330161673
+  },
+  "LeasedArea": {
+    "AlternateDisplay": "2,712",
+    "Display": "2,712 SF",
+    "Value": "2,712",
+    "Code": "[sft_i]",
+    "Raw": 2712
+  },
+  "UseableArea": null,
+  "MainSalesArea": null,
+  "OtherSalesArea": null,
+  "AncillarySalesArea": null,
+  "CeilingHeight": null,
+  "OfficeInUnit": null,
+  "UnitDriveIns": null,
+  "HasUnitDriveIns": null,
+  "NumberofUnitDriveIns": null,
+  "UnitDocks": null,
+  "HasUnitDocks": null,
+  "ExternalUnitDocks": null,
+  "InternalUnitDocks": null,
+  "Condition": "Excellent",
+  "BuildOutConditionId": 4,
+  "LeedInteriors": null,
+  "LeedTypeId": null,
+  "DealType": "New Lease",
+  "LeaseDealTypeId": 1,
+  "LeaseStatus": "Executed",
+  "LeaseDealStatusId": 1,
+  "LeaseType": "Direct",
+  "LeaseTypeId": 1,
+  "ServiceType": {
+    "DisplayValue": "Full Service",
+    "DisplayShortValue": "FS"
+  },
+  "ServiceTypeId": 7,
+  "SpaceType": "Direct",
+  "SpaceTypeId": 1,
+  "SpaceUse": "Office",
+  "SpaceUseId": 1,
+  "UseClass": null,
+  "UseClassId": null,
+  "OwnerContactName": null,
+  "LandlordRepresentative": "Ring Financial, Inc.",
+  "TenantName": "Integrity Legal Corp",
+  "TenantIndustry": "Administrative and Support Services",
+  "TenantIndustryType": 18,
+  "TenantSIC": "Photocopying Services",
+  "TenantSICId": 964,
+  "TenantNAICS": "Business Service Centers and Copy Shops - 561439",
+  "TenantNAICSCode": 561439,
+  "TenantNAICSId": 283,
+  "ResearcherCompanyContact": null,
+  "OwnerCompanyContact": null,
+  "BuildOut": "Standard Office",
+  "BuildOutId": 1,
+  "BuildOutStatus": "Partial Build-Out",
+  "BuildOutStatusId": 3,
+  "Layout": null,
+  "SpaceLayoutId": null,
+  "EpcRating": null,
+  "EpcRatingId": null,
+  "CanEdit": false,
+  "CanDelete": false,
+  "IndustryTypeId": 18,
+  "ExternalNote": null,
+  "InternalNote": null,
+  "Features": {
+    "Summary": null,
+    "Items": []
+  },
+  "LandlordConcessions": {
+    "Summary": null,
+    "Items": []
+  },
+  "Floors": {
+    "Summary": "1st",
+    "SpacePositionSummary": null,
+    "Items": [
+      {
+        "Floor": "1st",
+        "FloorNameId": 24,
+        "FullFloor": null,
+        "FloorSortOrder": 10000,
+        "FloorCoverage": null,
+        "SpacePosition": null,
+        "SpacePositionIds": null
+      }
+    ]
+  },
+  "FreeRents": {
+    "FreeRentMethodType": 1,
+    "MonthsFree": null,
+    "Summary": "Spread Over Term",
+    "Items": []
+  },
+  "Reviews": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseBreaks": {
+    "Summary": null,
+    "Items": []
+  },
+  "LeaseTermOptions": {
+    "Items": []
+  },
+  "PropertyOperatingExpenses": {
+    "Summary": null,
+    "SummaryRaw": null,
+    "OperatingExpense": null,
+    "OperatingExpenseRaw": null,
+    "Taxes": "$0.55/SF (2021)",
+    "TaxesRaw": {
+      "ExpenseYear": {
+        "Display": "2021",
+        "Value": "2021",
+        "Code": null,
+        "Raw": 2021
+      },
+      "ExpenseMonth": null,
+      "MonthlyExpense": null,
+      "GrossBuildingArea": null,
+      "AnnualizedRate": {
+        "Display": null,
+        "Raw": 6.54778299426187,
+        "Value": null,
+        "Code": "USD",
+        "Symbol": "$"
+      },
+      "AnnualizedRateAreaCode": "[sft_i]",
+      "IsAnnualizedRateEstimate": false
+    },
+    "Items": [
+      {
+        "ExpenseYear": {
+          "Display": "2021",
+          "Value": "2021",
+          "Code": null,
+          "Raw": 2021
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$6,276.05",
+          "Raw": 6276.05,
+          "Value": "6,276.05",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "13,348 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 13348
+        },
+        "AnnualizedRate": {
+          "Display": "$6.55/SF",
+          "Raw": {
+            "amount": 6.54778299426187
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2020",
+          "Value": "2020",
+          "Code": null,
+          "Raw": 2020
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$6,294.77",
+          "Raw": 6294.77,
+          "Value": "6,294.77",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "13,348 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 13348
+        },
+        "AnnualizedRate": {
+          "Display": "$6.57/SF",
+          "Raw": {
+            "amount": 6.56731351069379
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2019",
+          "Value": "2019",
+          "Code": null,
+          "Raw": 2019
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$6,162.36",
+          "Raw": 6162.355,
+          "Value": "6,162.36",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "13,348 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 13348
+        },
+        "AnnualizedRate": {
+          "Display": "$6.43/SF",
+          "Raw": {
+            "amount": 6.42916536254564
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2018",
+          "Value": "2018",
+          "Code": null,
+          "Raw": 2018
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$5,913.13",
+          "Raw": 5913.1266,
+          "Value": "5,913.13",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "13,348 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 13348
+        },
+        "AnnualizedRate": {
+          "Display": "$6.17/SF",
+          "Raw": {
+            "amount": 6.16914616588419
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      },
+      {
+        "ExpenseYear": {
+          "Display": "2010",
+          "Value": "2010",
+          "Code": null,
+          "Raw": 2010
+        },
+        "ExpenseMonth": null,
+        "MonthlyExpense": {
+          "Display": "$5,222.87",
+          "Raw": 5222.8733,
+          "Value": "5,222.87",
+          "Code": "USD",
+          "Symbol": "$"
+        },
+        "GrossBuildingArea": {
+          "AlternateDisplay": null,
+          "Display": "13,348 SF",
+          "Value": null,
+          "Code": "[sft_i]",
+          "Raw": 13348
+        },
+        "AnnualizedRate": {
+          "Display": "$5.45/SF",
+          "Raw": {
+            "amount": 5.44900709441836
+          },
+          "Value": null,
+          "Code": "[sft_i]",
+          "Symbol": null
+        },
+        "AnnualizedRateAreaCode": null,
+        "IsAnnualizedRateEstimate": null
+      }
+    ]
+  },
+  "LeaseDealOperatingExpenses": {
+    "TotalOperatingExpenses": {
+      "DisplayValue": null,
+      "Amount": null,
+      "AreaCode": null
+    },
+    "HasVariableRateOperatingExpenses": false,
+    "Items": []
+  },
+  "RentEscalations": {
+    "EscalationTypes": null,
+    "Summary": null,
+    "Items": []
+  },
+  "TenantImprovements": {
+    "Allowance": null,
+    "AllowanceRate": null,
+    "Items": []
+  },
+  "SourceGroupTypes": {
+    "Items": [
+      {
+        "SortOrder": 1,
+        "SourceGroup": "Direct",
+        "SourceGroupType": 1,
+        "SourceType": "Direct - Tenant",
+        "SourceTypeId": 12
+      }
+    ]
+  },
+  "TenantReps": {
+    "Items": []
+  },
+  "LeasingReps": {
+    "Items": [
+      {
+        "CompanyId": 45665,
+        "CompanyKey": "s3tqgt6",
+        "Name": "Flinn West",
+        "RoleId": 0,
+        "Address": {
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "BuildingPark": null,
+          "Building": null,
+          "CityName": "Costa Mesa",
+          "DeliveryAddress": "129 Cabrillo St, Suite 202",
+          "Subaddress": null,
+          "CrossStreetDescription": null,
+          "OneLine": "129 Cabrillo St, Costa Mesa, CA 92627",
+          "AllLines": [
+            "129 Cabrillo St",
+            "Costa Mesa, CA 92627"
+          ],
+          "Locality": "Costa Mesa, CA",
+          "PostalCode": "92627",
+          "LocalityAndPostalCode": "Costa Mesa, CA 92627",
+          "LocalityAndFullPostalCode": "Costa Mesa, CA 92627",
+          "PostalCodeAndLocality": "92627, Costa Mesa, CA",
+          "CountryCode": "US",
+          "CountryName": "United States",
+          "Subdivision": null,
+          "SubdivisionCode": "CA",
+          "SubdivisionDescription": "California",
+          "RegionName": null,
+          "CountyName": "Orange",
+          "CityId": 13205,
+          "StateId": 5,
+          "StreetDirectionId": null,
+          "StreetName": "Cabrillo",
+          "StreetNumber": "129",
+          "StreetNumberEndRange": null,
+          "StreetSuffixId": null,
+          "StreetTypeId": 85
+        },
+        "AvailableInProfessionalDirectory": false,
+        "SortableAddress": null,
+        "DisplayAddress": null,
+        "PhoneNumbers": {
+          "Items": [
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(949) 722-1131",
+              "NumberRaw": "9497221131",
+              "Desc": "(p)"
+            },
+            {
+              "CountryCode": "USA",
+              "Extension": null,
+              "NumberType": 3,
+              "Number": "(949) 722-9244",
+              "NumberRaw": "9497229244",
+              "Desc": "(f)"
+            }
+          ]
+        },
+        "Website": {
+          "Uri": "http://www.flinnwest.com/",
+          "HostName": "www.flinnwest.com"
+        },
+        "Contacts": {
+          "Items": [
+            {
+              "PersonId": 2062265,
+              "PersonKey": "kwqzsl9",
+              "Name": "Jill Welton",
+              "Title": "Director Leasing/Property Management",
+              "Role": null,
+              "RoleId": 0,
+              "AvailableInProfessionalDirectory": false,
+              "ExistsInEnterprise": null,
+              "IsBestLeasingContact": false,
+              "IsDedicatedRealEstateContact": false,
+              "PhoneNumbers": {
+                "Items": [
+                  {
+                    "CountryCode": "USA",
+                    "Extension": "207     ",
+                    "NumberType": 1,
+                    "Number": "(949) 722-1131 X207",
+                    "NumberRaw": "9497221131",
+                    "Desc": "(p)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 2,
+                    "Number": "(949) 463-3679",
+                    "NumberRaw": "9494633679",
+                    "Desc": "(m)"
+                  },
+                  {
+                    "CountryCode": "USA",
+                    "Extension": null,
+                    "NumberType": 3,
+                    "Number": "(949) 722-9244",
+                    "NumberRaw": "9497229244",
+                    "Desc": "(f)"
+                  }
+                ]
+              },
+              "SortablePhoneNumbers": null,
+              "EmailAddress": "jwelton@flinnwest.com",
+              "FaceTimeId": null,
+              "ManagerEmailAddress": null,
+              "Thumbnail": null,
+              "SortOrder": 0,
+              "ContactMethods": null
+            }
+          ]
+        },
+        "InCoStarRealEstate": false,
+        "IndustryTypeId": null,
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 249,
+          "Height": 129,
+          "AttachmentMasterId": 290839774,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/D-RnBsYGp9Z88yD889HbaZNtUT1muuKJOEqjaLAAA78/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": null,
+          "EncryptedUri": true
+        },
+        "CoStarResearchContact": null,
+        "DateAssumedRole": null,
+        "Suite": null,
+        "BuyerOrSellerType": null,
+        "PreviousActivity": null,
+        "ExistsInEnterprise": null,
+        "OwnerTypeId": null,
+        "OwnerSuperTypeId": null,
+        "OriginCountyCode": null,
+        "OwnerType": null,
+        "OwnerSuperType": null,
+        "OriginCountry": null,
+        "OriginType": null
+      }
+    ]
+  },
+  "LeaseDealId": 206264121,
+  "LeaseOriginId": 1,
+  "AclId": 0,
+  "OwnerContactId": null,
+  "OwnerContactKey": null,
+  "IsShared": false,
+  "_lease_deal_id": 206264121,
+  "_collected_at": "2025-08-22T15:09:12.812911"
+}

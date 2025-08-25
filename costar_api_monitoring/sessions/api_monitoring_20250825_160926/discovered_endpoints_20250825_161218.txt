@@ -1,0 +1,21 @@
+CoStar API Endpoints Discovered
+==================================================
+
+GET https://product.costar.com/bff2/alert-counts
+GET https://product.costar.com/bff2/demographics/resources/USA/1
+GET https://product.costar.com/bff2/track/property/280576
+GET https://product.costar.com/bff2/user/costarContacts/USA/13799/41607621
+GET https://product.costar.com/bff2/user/data/favorites/1
+GET https://product.costar.com/bff2/user/storageGet/SuiteUserChoice
+GET https://product.costar.com/pds/user/current/info
+POST https://product.costar.com/bff2/ads/geo
+POST https://product.costar.com/bff2/log/event/placard-results-viewed
+POST https://product.costar.com/bff2/log/event/property-detail-viewed
+POST https://product.costar.com/bff2/property/detail/detail-header
+POST https://product.costar.com/bff2/property/search/count
+POST https://product.costar.com/bff2/property/search/placards
+POST https://product.costar.com/bff2/surveys
+POST https://product.costar.com/bff2/user/TermsOfUseDate
+POST https://product.costar.com/graphql
+POST https://product.costar.com/home/api/log-error
+POST https://product.costar.com/mfe-universal-ui/api/graphql

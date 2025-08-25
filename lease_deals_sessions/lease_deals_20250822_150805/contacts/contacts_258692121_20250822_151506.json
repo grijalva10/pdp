@@ -1,0 +1,521 @@
+{
+  "_lease_deal_id": 258692121,
+  "_collected_at": "2025-08-22T15:15:06.587065",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 2649007,
+        "CompanyKey": "2l6spw9",
+        "Name": "Khatri Brothers Partnership",
+        "DisplayAddress": {
+          "Lines": [
+            "1608 Sunrise Ave, Suite 6",
+            "Modesto, CA 95350-4678"
+          ],
+          "Location": {
+            "Latitude": 37.667837,
+            "Longitude": -120.984346
+          },
+          "City": "Modesto",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1608",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sunrise",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "95350",
+          "County": "Stanislaus",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1608 Sunrise Ave",
+          "Suite": "6"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(209) 576-1481",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 2649007,
+              "CompanyKey": "2l6spw9",
+              "Name": "Khatri Brothers Partnership",
+              "DisplayAddress": {
+                "Lines": [
+                  "1608 Sunrise Ave, Suite 6",
+                  "Modesto, CA 95350-4678"
+                ],
+                "Location": {
+                  "Latitude": 37.667837,
+                  "Longitude": -120.984346
+                },
+                "City": "Modesto",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1608",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sunrise",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "95350",
+                "County": "Stanislaus",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1608 Sunrise Ave",
+                "Suite": "6"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(209) 576-1481",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2021",
+                "Month": "3",
+                "Full": "Mar 2021",
+                "Raw": "2021-03-04"
+              },
+              "LogoImage": null,
+              "SICId": 478,
+              "NAICId": 184,
+              "IndustryTypeId": 17,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4417193,
+            "PersonKey": "qv4ld8w",
+            "Name": "Narendra M. Kharti",
+            "Title": "GP",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(209) 576-1481",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 478,
+        "NAICId": 184,
+        "IndustryTypeId": 17,
+        "AvailableInProfessionalDirectory": true
+      },
+      {
+        "CompanyId": 34748198,
+        "CompanyKey": "dw13hnh",
+        "Name": "Khatri, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "6530 Carver Rd",
+            "Modesto, CA 95350"
+          ],
+          "Location": {
+            "Latitude": 37.735304,
+            "Longitude": -121.022665
+          },
+          "City": "Modesto",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "6530",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Carver",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "95350",
+          "County": "Stanislaus",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "6530 Carver Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(209) 576-1481",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 2649007,
+              "CompanyKey": "dw13hnh",
+              "Name": "Khatri Brothers Partnership",
+              "DisplayAddress": {
+                "Lines": [
+                  "1608 Sunrise Ave, Suite 6",
+                  "Modesto, CA 95350-4678"
+                ],
+                "Location": {
+                  "Latitude": 37.667837,
+                  "Longitude": -120.984346
+                },
+                "City": "Modesto",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1608",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sunrise",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "95350",
+                "County": "Stanislaus",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1608 Sunrise Ave",
+                "Suite": "6"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(209) 576-1481",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2021",
+                "Month": "3",
+                "Full": "Mar 2021",
+                "Raw": "2021-03-04"
+              },
+              "LogoImage": null,
+              "SICId": 478,
+              "NAICId": 184,
+              "IndustryTypeId": 17,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4417197,
+            "PersonKey": "phc876v",
+            "Name": "Anil M. Khatri",
+            "Title": "GP",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(209) 576-1481",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(209) 545-5052",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "akstox@aol.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 36290251,
+        "CompanyKey": "gd78m3x",
+        "Name": "Keystone Realty Group",
+        "DisplayAddress": {
+          "Lines": [
+            "18017 Sky Park Cir, Suite C",
+            "Irvine, CA 92614-6519"
+          ],
+          "Location": {
+            "Latitude": 33.687803,
+            "Longitude": -117.855357
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18017",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18017 Sky Park Cir",
+          "Suite": "C"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 508-2141",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.keystonefirm.com/",
+          "HostName": "www.keystonefirm.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 36290251,
+              "CompanyKey": "gd78m3x",
+              "Name": "Keystone Realty Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "18017 Sky Park Cir, Suite C",
+                  "Irvine, CA 92614-6519"
+                ],
+                "Location": {
+                  "Latitude": 33.687803,
+                  "Longitude": -117.855357
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "18017",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "18017 Sky Park Cir",
+                "Suite": "C"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 508-2141",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.keystonefirm.com/",
+                "HostName": "www.keystonefirm.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 324,
+                "Height": 100,
+                "AttachmentMasterId": 454609888,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/MRqUjhcCQdA3xFWnz72repEz5jtv1ei44tDEnVfpYuA/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 6773845,
+            "PersonKey": "7cd1jgw",
+            "Name": "Samir Rai",
+            "Title": "Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(909) 994-9090",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(909) 994-9090",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "samir@keystonefirm.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 640,
+              "Height": 640,
+              "AttachmentMasterId": 352564477,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/1qg9bCkNX92sa2xe-LYXv-PPDA3kUhCPdlUaY1joFHg/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 324,
+          "Height": 100,
+          "AttachmentMasterId": 454609888,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/MRqUjhcCQdA3xFWnz72repEz5jtv1ei44tDEnVfpYuA/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 260810931,
+        "CompanyKey": "pxp9sws",
+        "Name": "Technology",
+        "DisplayAddress": {
+          "Lines": [
+            "18008 Skypark Cir, Suite 155",
+            "Irvine, CA 92614-6433"
+          ],
+          "Location": {
+            "Latitude": 33.688861,
+            "Longitude": -117.857445
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "18008",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Skypark",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "18008 Skypark Cir",
+          "Suite": "155"
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

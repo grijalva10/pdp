@@ -1,0 +1,366 @@
+{
+  "_lease_deal_id": 194920271,
+  "_collected_at": "2025-08-22T17:05:18.329669",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 118350851,
+        "CompanyKey": "s64gm37",
+        "Name": "Yu Shao",
+        "DisplayAddress": {
+          "Lines": [
+            "1641 W Main St, Suite 222",
+            "Alhambra, CA 91801-1900"
+          ],
+          "Location": {
+            "Latitude": 34.0917586,
+            "Longitude": -118.141712
+          },
+          "City": "Alhambra",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1641",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "Main",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "91801",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1641 W Main St",
+          "Suite": "222"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(626) 623-0929",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 118350851,
+              "CompanyKey": "s64gm37",
+              "Name": "Yu Shao",
+              "DisplayAddress": {
+                "Lines": [
+                  "1641 W Main St, Suite 222",
+                  "Alhambra, CA 91801-1900"
+                ],
+                "Location": {
+                  "Latitude": 34.0917586,
+                  "Longitude": -118.141712
+                },
+                "City": "Alhambra",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1641",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "Main",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "91801",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1641 W Main St",
+                "Suite": "222"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(626) 623-0929",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2021",
+                "Month": "8",
+                "Full": "Aug 2021",
+                "Raw": "2021-08-04"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 61716941,
+            "PersonKey": "648zgqt",
+            "Name": "Yu Shao",
+            "Title": null,
+            "PhoneNumbers": [],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 23378759,
+        "CompanyKey": "ejne49p",
+        "Name": "Harvest Realty Development",
+        "DisplayAddress": {
+          "Lines": [
+            "50 N Hill Ave, Suite 301",
+            "Pasadena, CA 91106"
+          ],
+          "Location": {
+            "Latitude": 34.146911,
+            "Longitude": -118.12105
+          },
+          "City": "Pasadena",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "50",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "N",
+          "StreetName": "Hill",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "91106",
+          "County": "Los Angeles",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "50 N Hill Ave",
+          "Suite": "301"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(626) 593-7456",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.jiazhouwu.com/",
+          "HostName": "www.jiazhouwu.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 23378759,
+              "CompanyKey": "ejne49p",
+              "Name": "Harvest Realty Development",
+              "DisplayAddress": {
+                "Lines": [
+                  "50 N Hill Ave, Suite 301",
+                  "Pasadena, CA 91106"
+                ],
+                "Location": {
+                  "Latitude": 34.146911,
+                  "Longitude": -118.12105
+                },
+                "City": "Pasadena",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "50",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "N",
+                "StreetName": "Hill",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "91106",
+                "County": "Los Angeles",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "50 N Hill Ave",
+                "Suite": "301"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(626) 593-7456",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.jiazhouwu.com/",
+                "HostName": "www.jiazhouwu.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 309,
+                "AttachmentMasterId": 418603750,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/lbuPFjwPKjqtgL72-5ZjHwaFZy2-LsZ2bizGGmpxRe4/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 471,
+              "NAICId": 989,
+              "IndustryTypeId": 10,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 13671871,
+            "PersonKey": "s1sw4g7",
+            "Name": "Christine Li",
+            "Title": "Broker, MBA, CFA",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(626) 593-7456",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(310) 985-9956",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "Christine.Harvest@gmail.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 801,
+              "Height": 1024,
+              "AttachmentMasterId": 261035388,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/aC-nd63wwGz2yTuusivHT8Jbkx1lBj7DNFDmfxAihiQ/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 309,
+          "AttachmentMasterId": 418603750,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/lbuPFjwPKjqtgL72-5ZjHwaFZy2-LsZ2bizGGmpxRe4/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 471,
+        "NAICId": 989,
+        "IndustryTypeId": 10,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 206677801,
+        "CompanyKey": "wscxjnk",
+        "Name": "PrepSC Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "1220 Roosevelt Ave",
+            "Irvine, CA 92620-3675"
+          ],
+          "Location": {
+            "Latitude": 33.6928046,
+            "Longitude": -117.768123
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1220",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Roosevelt",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92620",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1220 Roosevelt Ave",
+          "Suite": null
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": []
+  }
+}

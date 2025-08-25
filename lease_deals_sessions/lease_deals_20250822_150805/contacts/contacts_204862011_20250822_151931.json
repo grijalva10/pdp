@@ -1,0 +1,293 @@
+{
+  "_lease_deal_id": 204862011,
+  "_collected_at": "2025-08-22T15:19:31.865174",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 98302191,
+        "CompanyKey": "wcsgpvh",
+        "Name": "Yoon Sung Han",
+        "DisplayAddress": {
+          "Lines": [
+            "810 Roosevelt Ave",
+            "Irvine, CA 92620"
+          ],
+          "Location": {
+            "Latitude": 33.692086,
+            "Longitude": -117.768638
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "810",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Roosevelt",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92620",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "810 Roosevelt Ave",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 777-5577",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 98302191,
+              "CompanyKey": "wcsgpvh",
+              "Name": "Yoon Sung Han",
+              "DisplayAddress": {
+                "Lines": [
+                  "810 Roosevelt Ave",
+                  "Irvine, CA 92620"
+                ],
+                "Location": {
+                  "Latitude": 33.692086,
+                  "Longitude": -117.768638
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "810",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Roosevelt",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92620",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "810 Roosevelt Ave",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 777-5577",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2016",
+                "Month": "12",
+                "Full": "Dec 2016",
+                "Raw": "2016-12-14"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 43293101,
+            "PersonKey": "50tns8p",
+            "Name": "Yoon S. Han",
+            "Title": null,
+            "PhoneNumbers": [],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 212236881,
+        "CompanyKey": "pjbyzvv",
+        "Name": "Calcote Realty",
+        "DisplayAddress": {
+          "Lines": [
+            "2522 Chambers Rd",
+            "Tustin, CA 92780-6936"
+          ],
+          "Location": {
+            "Latitude": 33.717673,
+            "Longitude": -117.808304
+          },
+          "City": "Tustin",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2522",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Chambers",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92780",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2522 Chambers Rd",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 562-3962",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 223616511,
+              "CompanyKey": "pjbyzvv",
+              "Name": "Calcote Group",
+              "DisplayAddress": {
+                "Lines": [
+                  "6230 Irvine Blvd, Suite 181",
+                  "Irvine, CA 92620-2103"
+                ],
+                "Location": {
+                  "Latitude": 33.700819,
+                  "Longitude": -117.741631
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "6230",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Irvine",
+                "StreetType": "Blvd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92620",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "6230 Irvine Blvd",
+                "Suite": "181"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 562-3962",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 60426871,
+            "PersonKey": "19qype4",
+            "Name": "Emily Calcote",
+            "Title": "CEO, Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 562-3962",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 562-3962",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "ocrealtoremily@gmail.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 805,
+              "Height": 1024,
+              "AttachmentMasterId": 484737148,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/biwUuMlN2Up6RdKBPJx3-47L20-yTZsJfekv2Cd0fvA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

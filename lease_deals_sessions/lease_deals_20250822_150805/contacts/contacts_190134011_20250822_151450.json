@@ -1,0 +1,505 @@
+{
+  "_lease_deal_id": 190134011,
+  "_collected_at": "2025-08-22T15:14:50.959660",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 39685,
+        "CompanyKey": "yvmj94t",
+        "Name": "Olen Properties",
+        "DisplayAddress": {
+          "Lines": [
+            "7 Corporate Plaza Dr",
+            "Newport Beach, CA 92660-7904"
+          ],
+          "Location": {
+            "Latitude": 33.606852,
+            "Longitude": -117.875179
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "7",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Corporate Plaza",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "1",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "7 Corporate Plaza Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 644-6536",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 719-7200",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.olen.com/",
+          "HostName": "www.olen.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 39685,
+              "CompanyKey": "yvmj94t",
+              "Name": "Olen Properties",
+              "DisplayAddress": {
+                "Lines": [
+                  "7 Corporate Plaza Dr",
+                  "Newport Beach, CA 92660-7904"
+                ],
+                "Location": {
+                  "Latitude": 33.606852,
+                  "Longitude": -117.875179
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "7",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Corporate Plaza",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": "1",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "7 Corporate Plaza Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 644-6536",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 719-7200",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.olen.com/",
+                "HostName": "www.olen.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "8",
+                "Full": "Aug 2020",
+                "Raw": "2020-08-06"
+              },
+              "LogoImage": {
+                "Width": 662,
+                "Height": 417,
+                "AttachmentMasterId": 1971530,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dcK3IdPHGU9HKGgs4PS1Wiaz-3PSiU9_fEipbOrMkho/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 606824,
+            "PersonKey": "7b4qm5x",
+            "Name": "Igor Olenicoff",
+            "Title": "President & Founder",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 644-6536",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 719-7200",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "iolenicoff@olen.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 620,
+              "Height": 434,
+              "AttachmentMasterId": 238432037,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/8y3vaxkJNHZkVCbrrNU2xNcbb9KGGTGR3h8CRVmyILg/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 662,
+          "Height": 417,
+          "AttachmentMasterId": 1971530,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dcK3IdPHGU9HKGgs4PS1Wiaz-3PSiU9_fEipbOrMkho/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 144250741,
+        "CompanyKey": "pxdjfzr",
+        "Name": "Cresa",
+        "DisplayAddress": {
+          "Lines": [
+            "660 Newport Center Dr, Suite 1260",
+            "Newport Beach, CA 92660"
+          ],
+          "Location": {
+            "Latitude": 33.6210544,
+            "Longitude": -117.8744099
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "660",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Newport Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "660 Newport Center Dr",
+          "Suite": "1260"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(312) 376-4100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.cresa.com",
+          "HostName": "www.cresa.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 144250741,
+              "CompanyKey": "pxdjfzr",
+              "Name": "Cresa",
+              "DisplayAddress": {
+                "Lines": [
+                  "660 Newport Center Dr, Suite 1260",
+                  "Newport Beach, CA 92660"
+                ],
+                "Location": {
+                  "Latitude": 33.6210544,
+                  "Longitude": -117.8744099
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "660",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "660 Newport Center Dr",
+                "Suite": "1260"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(312) 376-4100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.cresa.com",
+                "HostName": "www.cresa.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 228,
+                "AttachmentMasterId": 422038339,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hhki4jd6P9i7OGnuiqHqWjWnp1_7ESvT6j6hck5Pazo/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 71357901,
+            "PersonKey": "8z1h5g3",
+            "Name": "Mark Bennett",
+            "Title": "Managing Principal",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 697-4899",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 697-4899",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "mcbennett@cresa.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 220,
+              "Height": 220,
+              "AttachmentMasterId": 196075741,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UNyBozjrtqL8nUCQFp0zwnHmFAxUYD_T8d8cZ5fji10/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 144250741,
+              "CompanyKey": "pxdjfzr",
+              "Name": "Cresa",
+              "DisplayAddress": {
+                "Lines": [
+                  "660 Newport Center Dr, Suite 1260",
+                  "Newport Beach, CA 92660"
+                ],
+                "Location": {
+                  "Latitude": 33.6210544,
+                  "Longitude": -117.8744099
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "660",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Newport Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "660 Newport Center Dr",
+                "Suite": "1260"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(312) 376-4100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.cresa.com",
+                "HostName": "www.cresa.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 228,
+                "AttachmentMasterId": 422038339,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hhki4jd6P9i7OGnuiqHqWjWnp1_7ESvT6j6hck5Pazo/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 94813301,
+            "PersonKey": "c6mvv9g",
+            "Name": "Isabella Zelinger",
+            "Title": "Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(818) 903-9274",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(818) 903-9274",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "izelinger@cresa.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 683,
+              "AttachmentMasterId": 551121767,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/vL3VKyHh-EJeNmBxS1ciIV1ftXuzfa4txe2m0btCqzk/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 228,
+          "AttachmentMasterId": 422038339,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/hhki4jd6P9i7OGnuiqHqWjWnp1_7ESvT6j6hck5Pazo/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

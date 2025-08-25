@@ -1,0 +1,334 @@
+{
+  "_lease_deal_id": 205033261,
+  "_collected_at": "2025-08-22T17:05:20.984342",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 2075253,
+        "CompanyKey": "hek0h93",
+        "Name": "Saeed Yazdianpour",
+        "DisplayAddress": {
+          "Lines": [
+            "17662 Irvine Blvd, Suite 104",
+            "Tustin, CA 92780"
+          ],
+          "Location": {
+            "Latitude": 33.748112,
+            "Longitude": -117.82409
+          },
+          "City": "Tustin",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17662",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Irvine",
+          "StreetType": "Blvd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92780",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17662 Irvine Blvd",
+          "Suite": "104"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 925-2263",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 2075253,
+              "CompanyKey": "hek0h93",
+              "Name": "Saeed Yazdianpour",
+              "DisplayAddress": {
+                "Lines": [
+                  "17662 Irvine Blvd, Suite 104",
+                  "Tustin, CA 92780"
+                ],
+                "Location": {
+                  "Latitude": 33.748112,
+                  "Longitude": -117.82409
+                },
+                "City": "Tustin",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17662",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Irvine",
+                "StreetType": "Blvd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92780",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17662 Irvine Blvd",
+                "Suite": "104"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 925-2263",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2018",
+                "Month": "10",
+                "Full": "Oct 2018",
+                "Raw": "2018-10-08"
+              },
+              "LogoImage": null,
+              "SICId": 460,
+              "NAICId": null,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2656363,
+            "PersonKey": "rx3r4v0",
+            "Name": "Saeed Yazdianpour",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 925-2263",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 925-2263",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 460,
+        "NAICId": null,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 2118213,
+        "CompanyKey": "yzqwe0r",
+        "Name": "Pacific Empire Financial Services",
+        "DisplayAddress": {
+          "Lines": [
+            "17662 Irvine Blvd, Suite 2",
+            "Tustin, CA 92780-3149"
+          ],
+          "Location": {
+            "Latitude": 33.748065,
+            "Longitude": -117.824033
+          },
+          "City": "Tustin",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17662",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Irvine",
+          "StreetType": "Blvd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92780",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17662 Irvine Blvd",
+          "Suite": "2"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 925-2263",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 544-0312",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 2118213,
+              "CompanyKey": "yzqwe0r",
+              "Name": "Pacific Empire Financial Services",
+              "DisplayAddress": {
+                "Lines": [
+                  "17662 Irvine Blvd, Suite 2",
+                  "Tustin, CA 92780-3149"
+                ],
+                "Location": {
+                  "Latitude": 33.748065,
+                  "Longitude": -117.824033
+                },
+                "City": "Tustin",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17662",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Irvine",
+                "StreetType": "Blvd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92780",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17662 Irvine Blvd",
+                "Suite": "2"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 925-2263",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 544-0312",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": null,
+              "SICId": 936,
+              "NAICId": null,
+              "IndustryTypeId": 7,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 3013778,
+            "PersonKey": "d9y35yh",
+            "Name": "Saeed Yazdianpour",
+            "Title": "Owner",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 330-9455",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 925-2263",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 544-0312",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "pacificempire@yahoo.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 453,
+              "Height": 604,
+              "AttachmentMasterId": 132771382,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/DwtrtLDkQPPxcl4-C_GlA54LzNszGAggNraZnhcKpRA/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 936,
+        "NAICId": null,
+        "IndustryTypeId": 7,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

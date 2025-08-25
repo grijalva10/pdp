@@ -1,0 +1,257 @@
+{
+  "_lease_deal_id": 199276511,
+  "_collected_at": "2025-08-22T17:05:25.135510",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 210652391,
+        "CompanyKey": "mztj0vk",
+        "Name": "KINALY FAMILY TRUST",
+        "DisplayAddress": {
+          "Lines": [
+            "690 Diamond St",
+            "Laguna Beach, CA 92651-3406"
+          ],
+          "Location": null,
+          "City": "Laguna Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "690",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Diamond",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92651",
+          "County": null,
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "690 Diamond St",
+          "Suite": null
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 32191,
+        "CompanyKey": "jyjchs4",
+        "Name": "Colliers",
+        "DisplayAddress": {
+          "Lines": [
+            "3 Park Plaza, Suite 1200",
+            "Irvine, CA 92614"
+          ],
+          "Location": {
+            "Latitude": 33.677492,
+            "Longitude": -117.838458
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "3",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Park Plaza",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "3 Park Plaza",
+          "Suite": "1200"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 724-5500",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 724-5600",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.colliers.com/",
+          "HostName": "www.colliers.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 32191,
+              "CompanyKey": "jyjchs4",
+              "Name": "Colliers",
+              "DisplayAddress": {
+                "Lines": [
+                  "3 Park Plaza, Suite 1200",
+                  "Irvine, CA 92614"
+                ],
+                "Location": {
+                  "Latitude": 33.677492,
+                  "Longitude": -117.838458
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "3",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park Plaza",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "3 Park Plaza",
+                "Suite": "1200"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 724-5500",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 724-5600",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.colliers.com/",
+                "HostName": "www.colliers.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 584,
+                "AttachmentMasterId": 589794131,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/AkDe-FU_dZ3WmFkhzaoPLPZGk-aIjquhAUOb1fu5Irk/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 3747062,
+            "PersonKey": "gxq16tx",
+            "Name": "Aaron Phillips",
+            "Title": "First Vice President - Healthcare Services",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 724-5562",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 925-4224",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 724-5662",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "aaron.phillips@colliers.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 969,
+              "Height": 996,
+              "AttachmentMasterId": 360988660,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/RsIHTlR33WMPaKPZDeniN4yt4LNXaUo1Po4qoBAzGc0/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 584,
+          "AttachmentMasterId": 589794131,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/AkDe-FU_dZ3WmFkhzaoPLPZGk-aIjquhAUOb1fu5Irk/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}

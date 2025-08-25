@@ -1,0 +1,335 @@
+{
+  "_lease_deal_id": 259148771,
+  "_collected_at": "2025-08-22T17:04:53.070013",
+  "contacts": {
+    "Landlord": [
+      {
+        "CompanyId": 2158798,
+        "CompanyKey": "5tygqgm",
+        "Name": "Roya Toomarian DDS, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "16520 Bake Pky, Suite 155",
+            "Irvine, CA 92618-4668"
+          ],
+          "Location": {
+            "Latitude": 33.636204,
+            "Longitude": -117.7396978
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "16520",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Bake",
+          "StreetType": "Pky",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "16520 Bake Pky",
+          "Suite": "155"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 786-0640",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 2158798,
+              "CompanyKey": "5tygqgm",
+              "Name": "Roya Toomarian DDS, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "16520 Bake Pky, Suite 155",
+                  "Irvine, CA 92618-4668"
+                ],
+                "Location": {
+                  "Latitude": 33.636204,
+                  "Longitude": -117.7396978
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "16520",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Bake",
+                "StreetType": "Pky",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "16520 Bake Pky",
+                "Suite": "155"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 786-0640",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2015",
+                "Month": "11",
+                "Full": "Nov 2015",
+                "Raw": "2015-11-23"
+              },
+              "LogoImage": null,
+              "SICId": 534,
+              "NAICId": null,
+              "IndustryTypeId": 15,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5488422,
+            "PersonKey": "e21jgbq",
+            "Name": "Roya Toomarian",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 735-2064",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "royatoomarian@yahoo.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 534,
+        "NAICId": null,
+        "IndustryTypeId": 15,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 28485696,
+        "CompanyKey": "p5yvmvr",
+        "Name": "Miller Hill Realty",
+        "DisplayAddress": {
+          "Lines": [
+            "9070 Irvine Center Dr, Suite 250",
+            "Irvine, CA 92618"
+          ],
+          "Location": {
+            "Latitude": 33.6362087,
+            "Longitude": -117.7397304
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "9070",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Irvine Center",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": "3",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92618",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "9070 Irvine Center Dr",
+          "Suite": "250"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 748-1515",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 748-5154",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://milhil.com/",
+          "HostName": "milhil.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 28485696,
+              "CompanyKey": "p5yvmvr",
+              "Name": "Miller Hill Realty",
+              "DisplayAddress": {
+                "Lines": [
+                  "9070 Irvine Center Dr, Suite 250",
+                  "Irvine, CA 92618"
+                ],
+                "Location": {
+                  "Latitude": 33.6362087,
+                  "Longitude": -117.7397304
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "9070",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Irvine Center",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": "3",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92618",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "9070 Irvine Center Dr",
+                "Suite": "250"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 748-1515",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 748-5154",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://milhil.com/",
+                "HostName": "milhil.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 779,
+                "Height": 178,
+                "AttachmentMasterId": 270623922,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/8jD3_2mmtUfvRLecQfJPI8TXrKlWdrlrEamzEiWLL_c/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 508,
+              "NAICId": 1050,
+              "IndustryTypeId": 18,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 5367824,
+            "PersonKey": "6yh92ts",
+            "Name": "Matt Molkara",
+            "Title": "Founder/Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 278-1827",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 885-6175",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "matt@milhil.com",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 779,
+          "Height": 178,
+          "AttachmentMasterId": 270623922,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/8jD3_2mmtUfvRLecQfJPI8TXrKlWdrlrEamzEiWLL_c/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 508,
+        "NAICId": 1050,
+        "IndustryTypeId": 18,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": []
+  }
+}
