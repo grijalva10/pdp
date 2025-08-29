@@ -1,0 +1,1020 @@
+{
+    "subdivisionId": 2,
+    "name": "Alabama",
+    "nameWithoutCountryCode": "Alabama",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 35.007948,
+            "Longitude": -88.4720311,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 30.189623,
+            "Longitude": -84.8883809,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 1,
+    "name": "Alaska",
+    "nameWithoutCountryCode": "Alaska",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 71.428864,
+            "Longitude": -179.625856,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 51.294464,
+            "Longitude": -129.9795098,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 4,
+    "name": "Arizona",
+    "nameWithoutCountryCode": "Arizona",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 37.004585,
+            "Longitude": -114.8154149,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 31.329174,
+            "Longitude": -109.0448842,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 3,
+    "name": "Arkansas",
+    "nameWithoutCountryCode": "Arkansas",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 36.499657,
+            "Longitude": -94.618156,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 33.004528,
+            "Longitude": -89.6444089,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 5,
+    "name": "California",
+    "nameWithoutCountryCode": "California",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.009827,
+            "Longitude": -124.4111861,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 32.530426,
+            "Longitude": -114.129486,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 6,
+    "name": "Colorado",
+    "nameWithoutCountryCode": "Colorado",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 41.005611,
+            "Longitude": -109.0608059,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.992226,
+            "Longitude": -102.0419849,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 7,
+    "name": "Connecticut",
+    "nameWithoutCountryCode": "Connecticut",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.050414,
+            "Longitude": -73.727887,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 40.979533,
+            "Longitude": -71.7872108,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 9,
+    "name": "Delaware",
+    "nameWithoutCountryCode": "Delaware",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 39.840576,
+            "Longitude": -75.7886018,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 38.449348,
+            "Longitude": -75.0423971,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 8,
+    "name": "District of Columbia",
+    "nameWithoutCountryCode": "District of Columbia",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 38.995064,
+            "Longitude": -77.1207329,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 38.809009,
+            "Longitude": -76.909698,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 10,
+    "name": "Florida",
+    "nameWithoutCountryCode": "Florida",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 31.001046,
+            "Longitude": -87.6348299,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 24.543053,
+            "Longitude": -80.0272958,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 11,
+    "name": "Georgia",
+    "nameWithoutCountryCode": "Georgia",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 35.002037,
+            "Longitude": -85.605291,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 30.35565,
+            "Longitude": -80.8419571,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 12,
+    "name": "Hawaii",
+    "nameWithoutCountryCode": "Hawaii",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 22.232557,
+            "Longitude": -160.5548941,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 18.910787,
+            "Longitude": -154.8061718,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 14,
+    "name": "Idaho",
+    "nameWithoutCountryCode": "Idaho",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 49.00085,
+            "Longitude": -117.240196,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 41.989838,
+            "Longitude": -111.0436171,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 15,
+    "name": "Illinois",
+    "nameWithoutCountryCode": "Illinois",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.50948,
+            "Longitude": -91.5126271,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.971115,
+            "Longitude": -87.497078,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 16,
+    "name": "Indiana",
+    "nameWithoutCountryCode": "Indiana",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 41.762321,
+            "Longitude": -88.089745,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 37.773048,
+            "Longitude": -84.7876741,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 13,
+    "name": "Iowa",
+    "nameWithoutCountryCode": "Iowa",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 43.504646,
+            "Longitude": -96.6356662,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 40.374542,
+            "Longitude": -90.1393132,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 17,
+    "name": "Kansas",
+    "nameWithoutCountryCode": "Kansas",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 40.004513,
+            "Longitude": -102.0485531,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.992222,
+            "Longitude": -94.5927349,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 18,
+    "name": "Kentucky",
+    "nameWithoutCountryCode": "Kentucky",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 39.147232,
+            "Longitude": -89.5736768,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.496719,
+            "Longitude": -81.9642031,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 19,
+    "name": "Louisiana",
+    "nameWithoutCountryCode": "Louisiana",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 33.020599,
+            "Longitude": -94.0457761,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 28.918104,
+            "Longitude": -88.814056,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 22,
+    "name": "Maine",
+    "nameWithoutCountryCode": "Maine",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 47.45983,
+            "Longitude": -71.082,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 43.064774,
+            "Longitude": -66.954002,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 21,
+    "name": "Maryland",
+    "nameWithoutCountryCode": "Maryland",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 39.723143,
+            "Longitude": -79.4871439,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 37.91205,
+            "Longitude": -75.0458981,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 20,
+    "name": "Massachusetts",
+    "nameWithoutCountryCode": "Massachusetts",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.886848,
+            "Longitude": -73.50826,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 41.237003,
+            "Longitude": -69.926562,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 23,
+    "name": "Michigan",
+    "nameWithoutCountryCode": "Michigan",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 48.240128,
+            "Longitude": -90.4187092,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 41.695801,
+            "Longitude": -82.4193799,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 24,
+    "name": "Minnesota",
+    "nameWithoutCountryCode": "Minnesota",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 49.38447,
+            "Longitude": -97.238975,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 43.502102,
+            "Longitude": -89.48331,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 26,
+    "name": "Mississippi",
+    "nameWithoutCountryCode": "Mississippi",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 34.998322,
+            "Longitude": -91.6542511,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 30.174402,
+            "Longitude": -88.097738,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 25,
+    "name": "Missouri",
+    "nameWithoutCountryCode": "Missouri",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 40.614029,
+            "Longitude": -95.774414,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 35.995091,
+            "Longitude": -89.100594,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 27,
+    "name": "Montana",
+    "nameWithoutCountryCode": "Montana",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 49.0011,
+            "Longitude": -116.0507351,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 44.357689,
+            "Longitude": -104.0397109,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 30,
+    "name": "Nebraska",
+    "nameWithoutCountryCode": "Nebraska",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 43.002796,
+            "Longitude": -104.0528408,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 39.999886,
+            "Longitude": -95.3079991,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 34,
+    "name": "Nevada",
+    "nameWithoutCountryCode": "Nevada",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.000313,
+            "Longitude": -120.005348,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 35.002079,
+            "Longitude": -114.0393449,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 31,
+    "name": "New Hampshire",
+    "nameWithoutCountryCode": "New Hampshire",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 45.30634,
+            "Longitude": -72.5564351,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 42.696956,
+            "Longitude": -70.7135011,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 32,
+    "name": "New Jersey",
+    "nameWithoutCountryCode": "New Jersey",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 41.35755,
+            "Longitude": -75.5596012,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 38.926536,
+            "Longitude": -73.8937058,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 33,
+    "name": "New Mexico",
+    "nameWithoutCountryCode": "New Mexico",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 36.999424,
+            "Longitude": -109.050102,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 31.3319,
+            "Longitude": -103.0006559,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 35,
+    "name": "New York",
+    "nameWithoutCountryCode": "New York",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 45.01608,
+            "Longitude": -79.7619859,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 40.494183,
+            "Longitude": -71.8551511,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 28,
+    "name": "North Carolina",
+    "nameWithoutCountryCode": "North Carolina",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 36.588293,
+            "Longitude": -84.320969,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 33.844467,
+            "Longitude": -75.4595032,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 29,
+    "name": "North Dakota",
+    "nameWithoutCountryCode": "North Dakota",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 49.00072,
+            "Longitude": -104.0495879,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 45.935051,
+            "Longitude": -96.5551529,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 36,
+    "name": "Ohio",
+    "nameWithoutCountryCode": "Ohio",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 41.978249,
+            "Longitude": -84.8199308,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 38.4025,
+            "Longitude": -80.5177159,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 37,
+    "name": "Oklahoma",
+    "nameWithoutCountryCode": "Oklahoma",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 37.000931,
+            "Longitude": -103.0008701,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 33.615253,
+            "Longitude": -94.4307022,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 38,
+    "name": "Oregon",
+    "nameWithoutCountryCode": "Oregon",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 46.285763,
+            "Longitude": -124.566025,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 41.992462,
+            "Longitude": -116.4616391,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 39,
+    "name": "Pennsylvania",
+    "nameWithoutCountryCode": "Pennsylvania",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.269632,
+            "Longitude": -80.519562,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 39.719868,
+            "Longitude": -74.689591,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 40,
+    "name": "Rhode Island",
+    "nameWithoutCountryCode": "Rhode Island",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.019085,
+            "Longitude": -71.8883669,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 41.144325,
+            "Longitude": -71.1207158,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 41,
+    "name": "South Carolina",
+    "nameWithoutCountryCode": "South Carolina",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 35.21611,
+            "Longitude": -83.354355,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 32.04921,
+            "Longitude": -78.5536801,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 42,
+    "name": "South Dakota",
+    "nameWithoutCountryCode": "South Dakota",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 45.944363,
+            "Longitude": -104.0571292,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 42.481113,
+            "Longitude": -96.4365772,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 43,
+    "name": "Tennessee",
+    "nameWithoutCountryCode": "Tennessee",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 36.679245,
+            "Longitude": -90.3107452,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 34.983898,
+            "Longitude": -81.647001,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 44,
+    "name": "Texas",
+    "nameWithoutCountryCode": "Texas",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 36.503441,
+            "Longitude": -106.645783,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 25.83802,
+            "Longitude": -93.5087429,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 45,
+    "name": "Utah",
+    "nameWithoutCountryCode": "Utah",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 42.004196,
+            "Longitude": -114.05407,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.998631,
+            "Longitude": -109.0409468,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 47,
+    "name": "Vermont",
+    "nameWithoutCountryCode": "Vermont",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 45.01648,
+            "Longitude": -73.4434279,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 42.726744,
+            "Longitude": -71.4677119,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 46,
+    "name": "Virginia",
+    "nameWithoutCountryCode": "Virginia",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 39.465838,
+            "Longitude": -83.6751611,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 36.540792,
+            "Longitude": -75.2368478,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 48,
+    "name": "Washington",
+    "nameWithoutCountryCode": "Washington",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 49.00244,
+            "Longitude": -124.7565622,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 45.545394,
+            "Longitude": -116.912911,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 50,
+    "name": "West Virginia",
+    "nameWithoutCountryCode": "West Virginia",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 40.638554,
+            "Longitude": -82.6407781,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 37.201696,
+            "Longitude": -77.7189301,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 49,
+    "name": "Wisconsin",
+    "nameWithoutCountryCode": "Wisconsin",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 47.075748,
+            "Longitude": -92.885391,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 42.495724,
+            "Longitude": -86.809387,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+},
+{
+    "subdivisionId": 51,
+    "name": "Wyoming",
+    "nameWithoutCountryCode": "Wyoming",
+    "boundingBox": {
+        "UpperLeft": {
+            "Latitude": 45.004204,
+            "Longitude": -111.0551371,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "LowerRight": {
+            "Latitude": 40.996269,
+            "Longitude": -104.0519869,
+            "__typename": "CoStarApiGeographicCoordinate"
+        },
+        "__typename": "GeographicRectangle"
+    },
+    "countryCode": "USA",
+    "__typename": "GeographyFiltersSubdivisionByCountry"
+}

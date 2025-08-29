@@ -40,3 +40,6 @@ psutil>=5.9.0
 # Security and validation
 requests>=2.28.0
 urllib3>=1.26.0
+
+# Supabase integration
+supabase>=2.0.0

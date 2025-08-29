@@ -1,0 +1,123 @@
+{
+  "workflow_settings": {
+    "lease_expiration": {
+      "enabled": true,
+      "description": "Extract office lease expirations for tenant representation opportunities",
+      
+      "extraction_limits": {
+        "max_properties_to_process": 500,
+        "max_tenants_per_property": 50,
+        "max_api_calls_per_session": 1000
+      },
+      
+      "geographic_filters": {
+        "markets": [130],
+        "cities": [29208, 29209, 29210],
+        "city_names": ["Irvine", "Newport Beach", "Costa Mesa"],
+        "states": ["CA"],
+        "counties": ["Orange County"]
+      },
+      
+      "property_filters": {
+        "property_types": [5],
+        "property_type_names": ["Office"],
+        "min_building_size": 10000,
+        "max_building_size": null,
+        "building_classes": null,
+        "min_year_built": null,
+        "max_year_built": null,
+        "required_amenities": null,
+        "exclude_owner_occupied": false
+      },
+      
+      "tenant_filters": {
+        "min_tenant_size": 5000,
+        "include_anchor_tenants_only": false,
+        "exclude_month_to_month": true,
+        "focus_industries": []
+      },
+      
+      "lease_expiration_window": {
+        "start_months_from_now": 0,
+        "end_months_from_now": 12,
+        "exclude_past_expirations": true
+      },
+      
+      "data_extraction_scope": {
+        "include_property_details": true,
+        "include_property_contacts": true,
+        "include_tenant_details": true,
+        "include_market_context": false,
+        "include_financial_data": false
+      }
+    }
+  },
+  
+  "api_settings": {
+    "rate_limiting": {
+      "request_delay_seconds": 1.0,
+      "batch_delay_seconds": 2.0,
+      "max_retries": 3,
+      "retry_backoff_multiplier": 2.0
+    },
+    
+    "timeouts": {
+      "request_timeout_seconds": 30,
+      "authentication_timeout_seconds": 300,
+      "total_session_timeout_minutes": 120
+    }
+  },
+  
+  "database_settings": {
+    "upload_batch_size": 100,
+    "enable_local_backup": true,
+    "backup_directory": "output",
+    "enable_supabase_upload": true,
+    "supabase_retry_attempts": 3
+  },
+  
+  "logging_settings": {
+    "log_level": "INFO",
+    "save_logs_to_file": true,
+    "logs_directory": "logs",
+    "enable_debug_output": false,
+    "log_api_requests": false
+  },
+  
+  "notification_settings": {
+    "enable_email_reports": false,
+    "email_recipients": [],
+    "enable_slack_notifications": false,
+    "slack_webhook_url": "",
+    "notify_on_errors_only": true
+  },
+  
+  "quick_configurations": {
+    "orange_county_office": {
+      "description": "Orange County office buildings 10K+ SF",
+      "markets": [130],
+      "cities": [29208, 29209, 29210, 29211],
+      "property_types": [5],
+      "min_building_size": 10000,
+      "max_properties_to_process": 200
+    },
+    
+    "la_industrial": {
+      "description": "Los Angeles industrial properties 20K+ SF",
+      "markets": [129],
+      "property_types": [2],
+      "min_building_size": 20000,
+      "min_tenant_size": 10000,
+      "max_properties_to_process": 300
+    },
+    
+    "high_value_office": {
+      "description": "Large office buildings for enterprise clients",
+      "property_types": [5],
+      "min_building_size": 50000,
+      "min_tenant_size": 15000,
+      "building_classes": ["A", "Trophy"],
+      "max_properties_to_process": 100
+    }
+  }
+}

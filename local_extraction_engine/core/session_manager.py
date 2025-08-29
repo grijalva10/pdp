@@ -20,11 +20,24 @@ Authentication Flow:
 6. Maintain session for multiple workflow executions
 """
 
+import os
+import asyncio
+import logging
+from typing import Optional
+from pathlib import Path
+from datetime import datetime
+
+from pydoll.browser import Chrome
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
+
 class CoStarSessionManager:
     """
     Manages CoStar authentication and session lifecycle
     
-    Based on existing patterns from costar_api_monitor.py and lease_deals.py
+    Based on existing patterns from lease_deals.py
     but enhanced for production reliability and multi-workflow support.
     """
     
@@ -37,65 +50,193 @@ class CoStarSessionManager:
         - Session validation endpoints
         - Network monitoring configuration
         """
-        pass
-    
-    async def authenticate(self):
-        """
-        Complete CoStar login process:
+        # Load credentials from environment
+        self.username = os.getenv('COSTAR_USERNAME')
+        self.password = os.getenv('COSTAR_PW')
         
-        1. Launch browser and navigate to login page
-        2. Fill username/password credentials
-        3. Submit form and wait for QR code display
-        4. Monitor for successful authentication (home page detection)
-        5. Enable network monitoring for API capture
-        6. Validate session is ready for API requests
+        if not self.username or not self.password:
+            raise ValueError("COSTAR_USERNAME and COSTAR_PW environment variables must be set")
         
-        Error Handling:
-        - Timeout protection for QR code scanning
-        - Retry logic for network issues
-        - Session validation before proceeding
-        - Graceful failure with clear error messages
-        """
-        pass
+        # Configuration settings
+        self.LOGIN_URL = "https://product.costar.com/"
+        self.HOME_URL = "https://product.costar.com/home/"
+        self.LOGIN_FORM_ID = "signinform"
+        self.USERNAME_INPUT_ID = "username"
+        self.PASSWORD_INPUT_ID = "password"
+        self.LOGIN_BUTTON_ID = "loginButton"
+        self.FORM_LOAD_TIMEOUT = 10
+        self.ELEMENT_TIMEOUT = 5
+        self.URL_CHECK_INTERVAL = 2
+        self.QR_CODE_TIMEOUT = 300  # 5 minutes for QR code scanning
+        
+        # Session state
+        self.browser: Optional[Chrome] = None
+        self.tab: Optional[object] = None
+        self.is_authenticated = False
+        self.session_start_time: Optional[datetime] = None
+        
+        # Logging
+        logging.basicConfig(level=logging.INFO)
+        self.logger = logging.getLogger(__name__)
     
-    async def validate_session(self):
+    async def run_with_session(self, workflow_callback):
         """
-        Check if current session is still valid:
-        - Test API endpoint access
-        - Verify authentication headers are working
-        - Detect if re-authentication is needed
+        Run workflow with authenticated CoStar session
+        
+        Args:
+            workflow_callback: Async function to call with authenticated tab
+        
+        This manages the entire browser lifecycle and authentication
+        """
+        try:
+            self.logger.info("Starting CoStar session...")
+            self.browser = Chrome()
+            
+            async with self.browser:
+                self.tab = await self.browser.start()
+                
+                # Authenticate
+                auth_success = await self._authenticate()
+                if not auth_success:
+                    raise Exception("CoStar authentication failed")
+                
+                # Run the workflow with authenticated session
+                self.logger.info("Session ready - executing workflow...")
+                result = await workflow_callback(self.tab)
+                
+                self.logger.info("Workflow completed successfully")
+                return result
+                
+        except Exception as e:
+            self.logger.error(f"Session execution failed: {str(e)}")
+            raise
+        finally:
+            # Browser cleanup happens automatically with async context manager
+            self.is_authenticated = False
+            if self.session_start_time:
+                duration = datetime.now() - self.session_start_time
+                self.logger.info(f"Session duration: {duration}")
+    
+    async def _authenticate(self):
+        """
+        Complete CoStar login process within the browser context
         
         Returns:
-        - True if session is valid and ready for API calls
-        - False if re-authentication is required
+            True if authentication successful, False otherwise
         """
-        pass
+        try:
+            self.logger.info("Starting CoStar authentication...")
+            
+            # Navigate to login page
+            self.logger.info("Navigating to CoStar login page...")
+            await self.tab.go_to(self.LOGIN_URL)
+            
+            # Wait for login form to load
+            form = await self.tab.find(id=self.LOGIN_FORM_ID, timeout=self.FORM_LOAD_TIMEOUT)
+            if not form:
+                raise Exception("Login form not found")
+            
+            # Fill in credentials
+            self.logger.info("Filling login credentials...")
+            
+            # Find and fill username field
+            username_input = await self.tab.find(id=self.USERNAME_INPUT_ID, timeout=self.ELEMENT_TIMEOUT)
+            if username_input:
+                await username_input.click()
+                await asyncio.sleep(0.2)
+                await self.tab.execute_script(f"document.getElementById('{self.USERNAME_INPUT_ID}').value = '';")
+                await asyncio.sleep(0.3)
+                await username_input.insert_text(self.username)
+                await asyncio.sleep(0.5)
+                self.logger.info("Username entered successfully")
+            else:
+                raise Exception("Username field not found")
+            
+            # Find and fill password field
+            password_input = await self.tab.find(id=self.PASSWORD_INPUT_ID, timeout=self.ELEMENT_TIMEOUT)
+            if password_input:
+                await password_input.click()
+                await asyncio.sleep(0.2)
+                await self.tab.execute_script(f"document.getElementById('{self.PASSWORD_INPUT_ID}').value = '';")
+                await asyncio.sleep(0.3)
+                await password_input.insert_text(self.password)
+                await asyncio.sleep(0.5)
+                self.logger.info("Password entered successfully")
+            else:
+                raise Exception("Password field not found")
+            
+            # Submit login form
+            self.logger.info("Submitting login form...")
+            login_button = await self.tab.find(id=self.LOGIN_BUTTON_ID, timeout=self.ELEMENT_TIMEOUT)
+            if login_button:
+                await login_button.click()
+            else:
+                raise Exception("Login button not found")
+            
+            # Wait for QR code or direct login success
+            self.logger.info("Waiting for QR code scan or authentication...")
+            self.logger.info("Please scan the QR code on your mobile device if prompted")
+            
+            # Monitor URL changes for successful authentication
+            auth_timeout = self.QR_CODE_TIMEOUT
+            check_interval = self.URL_CHECK_INTERVAL
+            elapsed_time = 0
+            
+            while elapsed_time < auth_timeout:
+                try:
+                    # Get current URL using execute_script (exact lease_deals.py pattern)
+                    result = await self.tab.execute_script("return window.location.href;")
+                    
+                    # Handle CDP response structure properly (from lease_deals.py)
+                    if isinstance(result, dict):
+                        if 'result' in result and 'result' in result['result']:
+                            current_url = result['result']['result']['value']
+                        elif 'result' in result:
+                            current_url = str(result['result'])
+                        else:
+                            current_url = str(result)
+                    else:
+                        current_url = str(result)
+                    
+                    self.logger.debug(f"Current URL: {current_url}")
+                    
+                    # Check for successful authentication (exact lease_deals.py pattern)
+                    if self.HOME_URL in current_url:
+                        self.logger.info("Successfully logged in! Home page detected.")
+                        self.logger.info("CoStar session is ready - starting data extraction...")
+                        self.is_authenticated = True
+                        self.session_start_time = datetime.now()
+                        
+                        # Wait a bit before making API requests (from lease_deals.py)
+                        await asyncio.sleep(5)
+                        
+                        return True
+                    
+                except Exception as e:
+                    self.logger.warning(f"Error checking URL: {str(e)}")
+                    current_url = "unknown"
+                
+                await asyncio.sleep(check_interval)
+                elapsed_time += check_interval
+                
+                if elapsed_time % 10 == 0:  # Log every 10 seconds with URL
+                    self.logger.info(f"Still waiting for authentication... ({elapsed_time}/{auth_timeout}s) - URL: {current_url}")
+            
+            # Timeout reached
+            self.logger.error("Authentication timeout - QR code not scanned within time limit")
+            return False
+            
+        except Exception as e:
+            self.logger.error(f"Authentication failed: {str(e)}")
+            return False
     
-    async def get_authenticated_client(self):
+    def get_session_info(self):
         """
-        Return authenticated API client for workflow use:
-        - Provides PyDoll browser tab with network access
-        - Includes all necessary authentication headers
-        - Ready for immediate API requests
-        
-        Returns:
-        - CoStarAPIClient instance with authenticated session
+        Get current session information for logging/monitoring
         """
-        pass
-    
-    async def cleanup(self):
-        """
-        Clean up session resources:
-        - Close browser instances
-        - Clear temporary data
-        - Log session statistics
-        - Prepare for next execution
-        """
-        pass
-
-# TODO: Implementation based on existing patterns
-# - Use costar_api_monitor.py login logic as foundation
-# - Enhance error handling and retry mechanisms
-# - Add session persistence and validation
-# - Integrate with PyDoll browser automation
-# - Handle QR code timeout and user interaction requirements
+        return {
+            "authenticated": self.is_authenticated,
+            "session_start": self.session_start_time.isoformat() if self.session_start_time else None,
+            "username": self.username,
+            "browser_active": self.browser is not None
+        }

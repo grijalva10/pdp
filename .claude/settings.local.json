@@ -24,7 +24,9 @@
       "Bash(./venv/Scripts/python.exe -c \"from costar_monitor import CoStarMonitor; cm = CoStarMonitor(); print(''Import successful!'')\")",
       "WebFetch(domain:pydoll.tech)",
       "Bash(.venvScriptspython.exe -c \"from costar_intelligence import CoStarIntelligenceCollector; print(''Import successful!'')\")",
-      "Bash(cat:*)"
+      "Bash(cat:*)",
+      "Bash(./venv/Scripts/python.exe -c \"from local_extraction_engine.core.costar_client import CoStarAPIClient; print(''CoStar client imports successfully!'')\")",
+      "WebSearch"
     ],
     "deny": [],
     "ask": []
