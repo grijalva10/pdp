@@ -1,0 +1,3797 @@
+[
+  {
+    "Landlord": [
+      {
+        "CompanyId": 30391573,
+        "CompanyKey": "qckk0gy",
+        "Name": "Happy Pine, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "24456 Silver Spur Ln",
+            "Laguna Niguel, CA 92677"
+          ],
+          "Location": {
+            "Latitude": 33.558922,
+            "Longitude": -117.703194
+          },
+          "City": "Laguna Niguel",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "24456    ",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Silver Spur",
+          "StreetType": "Ln",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92677",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "24456 Silver Spur Ln",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 837-8979",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 215634191,
+        "CompanyKey": "wqrv0kj",
+        "Name": "Bieber Architectural Doors and Windows",
+        "DisplayAddress": {
+          "Lines": [
+            "1100 Quail St",
+            "Newport Beach, CA 92660-2701"
+          ],
+          "Location": {
+            "Latitude": 33.6598988,
+            "Longitude": -117.8662697
+          },
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1100",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Quail",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1100 Quail St",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 425-5234",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://bieberusa.com/",
+          "HostName": "bieberusa.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 215634191,
+              "CompanyKey": "wqrv0kj",
+              "Name": "Bieber Architectural Doors and Windows",
+              "DisplayAddress": {
+                "Lines": [
+                  "1100 Quail St",
+                  "Newport Beach, CA 92660-2701"
+                ],
+                "Location": {
+                  "Latitude": 33.6598988,
+                  "Longitude": -117.8662697
+                },
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1100",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Quail",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1100 Quail St",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 425-5234",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://bieberusa.com/",
+                "HostName": "bieberusa.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 233,
+                "Height": 50,
+                "AttachmentMasterId": 369764425,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/maMhAo_uniVK2s3vDMVT8UobYpiPbXeCykFvTFHjFr8/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 389,
+              "NAICId": 1226,
+              "IndustryTypeId": 6,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 166573851,
+            "PersonKey": "lq2w95g",
+            "Name": "Arnaud Ancenay",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 425-5234",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 425-5234",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "SALES@BIEBERUSA.COM",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 233,
+          "Height": 50,
+          "AttachmentMasterId": 369764425,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/maMhAo_uniVK2s3vDMVT8UobYpiPbXeCykFvTFHjFr8/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 389,
+        "NAICId": 1226,
+        "IndustryTypeId": 6,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 259928401,
+    "property_id": 30533,
+    "extraction_timestamp": "2025-09-01T11:55:01.843006"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 30391573,
+        "CompanyKey": "qckk0gy",
+        "Name": "Happy Pine, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "24456 Silver Spur Ln",
+            "Laguna Niguel, CA 92677"
+          ],
+          "Location": {
+            "Latitude": 33.558922,
+            "Longitude": -117.703194
+          },
+          "City": "Laguna Niguel",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "24456    ",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Silver Spur",
+          "StreetType": "Ln",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92677",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "24456 Silver Spur Ln",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 837-8979",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 46160,
+        "CompanyKey": "v78lcze",
+        "Name": "ESDI, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "4930 Campus Dr",
+            "Newport Beach, CA 92660-1815"
+          ],
+          "Location": null,
+          "City": "Newport Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "4930",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Campus",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92660",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "4930 Campus Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 252-5330",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 252-0975",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.esdicorp.com",
+          "HostName": "www.esdicorp.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 46160,
+              "CompanyKey": "v78lcze",
+              "Name": "ESDI, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "4930 Campus Dr",
+                  "Newport Beach, CA 92660-1815"
+                ],
+                "Location": null,
+                "City": "Newport Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "4930",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Campus",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92660",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "4930 Campus Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 252-5330",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 252-0975",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.esdicorp.com",
+                "HostName": "www.esdicorp.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 824,
+                "Height": 429,
+                "AttachmentMasterId": 327760079,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zhH1OJJlNMitn6HUDM-hPA0kW-E9wYItVUzcArrSFEM/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 468,
+              "NAICId": 982,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 421677,
+            "PersonKey": "s0y5274",
+            "Name": "Massy Farzine",
+            "Title": "Principal",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 252-5330",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 343-9888",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 252-0975",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "mfarzine@esdicorp.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 372,
+              "Height": 338,
+              "AttachmentMasterId": 426014280,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/dqiUTBzq9NHd5QocAcy6wXm1hWaO7QZLf37YxzYV4XI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 824,
+          "Height": 429,
+          "AttachmentMasterId": 327760079,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/zhH1OJJlNMitn6HUDM-hPA0kW-E9wYItVUzcArrSFEM/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 468,
+        "NAICId": 982,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 267350751,
+    "property_id": 30533,
+    "extraction_timestamp": "2025-09-01T11:55:03.064816"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 122529,
+        "CompanyKey": "y3h67ys",
+        "Name": "Landmark Realty Group",
+        "DisplayAddress": {
+          "Lines": [
+            "2727 Camino del Rio S, Suite 135   ",
+            "San Diego, CA 92108-3750"
+          ],
+          "Location": {
+            "Latitude": 32.769416,
+            "Longitude": -117.13442
+          },
+          "City": "San Diego",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2727",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Camino del Rio",
+          "StreetType": null,
+          "StreetSuffix": "S",
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92108",
+          "County": "San Diego",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2727 Camino del Rio S",
+          "Suite": "135   "
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(619) 299-6365",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(619) 299-6345",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.nnnexchange.com",
+          "HostName": "www.nnnexchange.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 109132621,
+        "CompanyKey": "60cw1dt",
+        "Name": "G&S Group – KW Commercial",
+        "DisplayAddress": {
+          "Lines": [
+            "1180 W Ball Rd, Suite 9131",
+            "Anaheim, CA 92812-1687"
+          ],
+          "Location": {
+            "Latitude": 33.8175225,
+            "Longitude": -117.9272931
+          },
+          "City": "Anaheim",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1180",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "Ball",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92812",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1180 W Ball Rd",
+          "Suite": "9131"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 293-2792",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 613-1237",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.gnsgroupcre.com/",
+          "HostName": "www.gnsgroupcre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 109132621,
+              "CompanyKey": "60cw1dt",
+              "Name": "G&S Group – KW Commercial",
+              "DisplayAddress": {
+                "Lines": [
+                  "1180 W Ball Rd, Suite 9131",
+                  "Anaheim, CA 92812-1687"
+                ],
+                "Location": {
+                  "Latitude": 33.8175225,
+                  "Longitude": -117.9272931
+                },
+                "City": "Anaheim",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1180",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "Ball",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92812",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1180 W Ball Rd",
+                "Suite": "9131"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 293-2792",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 613-1237",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.gnsgroupcre.com/",
+                "HostName": "www.gnsgroupcre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 768,
+                "AttachmentMasterId": 280548502,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4320757,
+            "PersonKey": "1gh01m4",
+            "Name": "Patrick Sharples",
+            "Title": "Associate Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "psharples@kwcommercial.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 337,
+              "Height": 399,
+              "AttachmentMasterId": 276093953,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/PXBCB_V5RZfhkFMLlOi9pr5O3s3ZEVmKZifk-Toj9l4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 768,
+          "AttachmentMasterId": 280548502,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 266315291,
+    "property_id": 30535,
+    "extraction_timestamp": "2025-09-01T11:55:04.331699"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 122529,
+        "CompanyKey": "y3h67ys",
+        "Name": "Landmark Realty Group",
+        "DisplayAddress": {
+          "Lines": [
+            "2727 Camino del Rio S, Suite 135   ",
+            "San Diego, CA 92108-3750"
+          ],
+          "Location": {
+            "Latitude": 32.769416,
+            "Longitude": -117.13442
+          },
+          "City": "San Diego",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2727",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Camino del Rio",
+          "StreetType": null,
+          "StreetSuffix": "S",
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92108",
+          "County": "San Diego",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2727 Camino del Rio S",
+          "Suite": "135   "
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(619) 299-6365",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(619) 299-6345",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.nnnexchange.com",
+          "HostName": "www.nnnexchange.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 109132621,
+        "CompanyKey": "60cw1dt",
+        "Name": "G&S Group – KW Commercial",
+        "DisplayAddress": {
+          "Lines": [
+            "1180 W Ball Rd, Suite 9131",
+            "Anaheim, CA 92812-1687"
+          ],
+          "Location": {
+            "Latitude": 33.8175225,
+            "Longitude": -117.9272931
+          },
+          "City": "Anaheim",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1180",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "Ball",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92812",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1180 W Ball Rd",
+          "Suite": "9131"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 293-2792",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 613-1237",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.gnsgroupcre.com/",
+          "HostName": "www.gnsgroupcre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 109132621,
+              "CompanyKey": "60cw1dt",
+              "Name": "G&S Group – KW Commercial",
+              "DisplayAddress": {
+                "Lines": [
+                  "1180 W Ball Rd, Suite 9131",
+                  "Anaheim, CA 92812-1687"
+                ],
+                "Location": {
+                  "Latitude": 33.8175225,
+                  "Longitude": -117.9272931
+                },
+                "City": "Anaheim",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1180",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "Ball",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92812",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1180 W Ball Rd",
+                "Suite": "9131"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 293-2792",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 613-1237",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.gnsgroupcre.com/",
+                "HostName": "www.gnsgroupcre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 768,
+                "AttachmentMasterId": 280548502,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4320757,
+            "PersonKey": "1gh01m4",
+            "Name": "Patrick Sharples",
+            "Title": "Associate Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "psharples@kwcommercial.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 337,
+              "Height": 399,
+              "AttachmentMasterId": 276093953,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/PXBCB_V5RZfhkFMLlOi9pr5O3s3ZEVmKZifk-Toj9l4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 768,
+          "AttachmentMasterId": 280548502,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 270106111,
+    "property_id": 30535,
+    "extraction_timestamp": "2025-09-01T11:55:05.721957"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 122529,
+        "CompanyKey": "y3h67ys",
+        "Name": "Landmark Realty Group",
+        "DisplayAddress": {
+          "Lines": [
+            "2727 Camino del Rio S, Suite 135   ",
+            "San Diego, CA 92108-3750"
+          ],
+          "Location": {
+            "Latitude": 32.769416,
+            "Longitude": -117.13442
+          },
+          "City": "San Diego",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2727",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Camino del Rio",
+          "StreetType": null,
+          "StreetSuffix": "S",
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92108",
+          "County": "San Diego",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2727 Camino del Rio S",
+          "Suite": "135   "
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(619) 299-6365",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(619) 299-6345",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.nnnexchange.com",
+          "HostName": "www.nnnexchange.com"
+        },
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 109132621,
+        "CompanyKey": "60cw1dt",
+        "Name": "G&S Group – KW Commercial",
+        "DisplayAddress": {
+          "Lines": [
+            "1180 W Ball Rd, Suite 9131",
+            "Anaheim, CA 92812-1687"
+          ],
+          "Location": {
+            "Latitude": 33.8175225,
+            "Longitude": -117.9272931
+          },
+          "City": "Anaheim",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "1180",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "Ball",
+          "StreetType": "Rd",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92812",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "1180 W Ball Rd",
+          "Suite": "9131"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 293-2792",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 613-1237",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://www.gnsgroupcre.com/",
+          "HostName": "www.gnsgroupcre.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 109132621,
+              "CompanyKey": "60cw1dt",
+              "Name": "G&S Group – KW Commercial",
+              "DisplayAddress": {
+                "Lines": [
+                  "1180 W Ball Rd, Suite 9131",
+                  "Anaheim, CA 92812-1687"
+                ],
+                "Location": {
+                  "Latitude": 33.8175225,
+                  "Longitude": -117.9272931
+                },
+                "City": "Anaheim",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "1180",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "Ball",
+                "StreetType": "Rd",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92812",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "1180 W Ball Rd",
+                "Suite": "9131"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 293-2792",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 613-1237",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://www.gnsgroupcre.com/",
+                "HostName": "www.gnsgroupcre.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 1024,
+                "Height": 768,
+                "AttachmentMasterId": 280548502,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4320757,
+            "PersonKey": "1gh01m4",
+            "Name": "Patrick Sharples",
+            "Title": "Associate Broker",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(714) 293-2792",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "psharples@kwcommercial.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 337,
+              "Height": 399,
+              "AttachmentMasterId": 276093953,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/PXBCB_V5RZfhkFMLlOi9pr5O3s3ZEVmKZifk-Toj9l4/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 1024,
+          "Height": 768,
+          "AttachmentMasterId": 280548502,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/-N3Czwg-1sHLkoWnzRE7pQoc_EqKbXyUp0-SVGIf_n0/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 270106121,
+    "property_id": 30535,
+    "extraction_timestamp": "2025-09-01T11:55:07.066850"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 24368668,
+        "CompanyKey": "mds3myl",
+        "Name": "Andrew Thorburn",
+        "DisplayAddress": {
+          "Lines": [
+            "27092 Burbank",
+            "Foothill Ranch, CA 92610"
+          ],
+          "Location": {
+            "Latitude": 33.67837,
+            "Longitude": -117.658106
+          },
+          "City": "Foothill Ranch",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "27092",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Burbank",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92610",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "27092 Burbank",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 941-9484",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 24368668,
+              "CompanyKey": "mds3myl",
+              "Name": "Andrew Thorburn",
+              "DisplayAddress": {
+                "Lines": [
+                  "27092 Burbank",
+                  "Foothill Ranch, CA 92610"
+                ],
+                "Location": {
+                  "Latitude": 33.67837,
+                  "Longitude": -117.658106
+                },
+                "City": "Foothill Ranch",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "27092",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Burbank",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92610",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "27092 Burbank",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 941-9484",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2019",
+                "Month": "11",
+                "Full": "Nov 2019",
+                "Raw": "2019-11-12"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4730205,
+            "PersonKey": "qbr3yxx",
+            "Name": "Andrew Thorburn",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 941-9484",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 46488,
+        "CompanyKey": "lcv2qxd",
+        "Name": "Essex Realty Management, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17744 Sky Park Cir, Suite 100",
+            "Irvine, CA 92614-6421"
+          ],
+          "Location": {
+            "Latitude": 33.688875,
+            "Longitude": -117.856234
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17744",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17744 Sky Park Cir",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 798-8100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 798-5904",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://essexrealty.com",
+          "HostName": "essexrealty.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2050608,
+            "PersonKey": "yjp9e7v",
+            "Name": "Angela Draper",
+            "Title": "Leasing Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(951) 858-5318",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 798-5904",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "adraper@essexrealty.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 1024,
+              "AttachmentMasterId": 527047721,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/6D3UJceDQBL1-quK_zN4l9Bb_UyemvLFtgNXuBpSV6k/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          },
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 161200061,
+            "PersonKey": "qphmfjz",
+            "Name": "Karen Reynolds",
+            "Title": "Senior Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 553-5113",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "kreynolds@essexrealty.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 683,
+              "Height": 1024,
+              "AttachmentMasterId": 377679071,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/7A1Jjqu7MeSIAVjp3SY8PKGyBrr2XhUjHs7wx-LBtFc/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 336,
+          "Height": 69,
+          "AttachmentMasterId": 565002554,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 259508871,
+    "property_id": 30540,
+    "extraction_timestamp": "2025-09-01T11:55:08.383457"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 24368668,
+        "CompanyKey": "mds3myl",
+        "Name": "Andrew Thorburn",
+        "DisplayAddress": {
+          "Lines": [
+            "27092 Burbank",
+            "Foothill Ranch, CA 92610"
+          ],
+          "Location": {
+            "Latitude": 33.67837,
+            "Longitude": -117.658106
+          },
+          "City": "Foothill Ranch",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "27092",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Burbank",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92610",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "27092 Burbank",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 941-9484",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 24368668,
+              "CompanyKey": "mds3myl",
+              "Name": "Andrew Thorburn",
+              "DisplayAddress": {
+                "Lines": [
+                  "27092 Burbank",
+                  "Foothill Ranch, CA 92610"
+                ],
+                "Location": {
+                  "Latitude": 33.67837,
+                  "Longitude": -117.658106
+                },
+                "City": "Foothill Ranch",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "27092",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Burbank",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92610",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "27092 Burbank",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 941-9484",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2019",
+                "Month": "11",
+                "Full": "Nov 2019",
+                "Raw": "2019-11-12"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4730205,
+            "PersonKey": "qbr3yxx",
+            "Name": "Andrew Thorburn",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 941-9484",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 46488,
+        "CompanyKey": "lcv2qxd",
+        "Name": "Essex Realty Management, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17744 Sky Park Cir, Suite 100",
+            "Irvine, CA 92614-6421"
+          ],
+          "Location": {
+            "Latitude": 33.688875,
+            "Longitude": -117.856234
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17744",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17744 Sky Park Cir",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 798-8100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 798-5904",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://essexrealty.com",
+          "HostName": "essexrealty.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2050608,
+            "PersonKey": "yjp9e7v",
+            "Name": "Angela Draper",
+            "Title": "Leasing Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(951) 858-5318",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 798-5904",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "adraper@essexrealty.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 1024,
+              "AttachmentMasterId": 527047721,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/6D3UJceDQBL1-quK_zN4l9Bb_UyemvLFtgNXuBpSV6k/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          },
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 161200061,
+            "PersonKey": "qphmfjz",
+            "Name": "Karen Reynolds",
+            "Title": "Senior Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 553-5113",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "kreynolds@essexrealty.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 683,
+              "Height": 1024,
+              "AttachmentMasterId": 377679071,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/7A1Jjqu7MeSIAVjp3SY8PKGyBrr2XhUjHs7wx-LBtFc/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 336,
+          "Height": 69,
+          "AttachmentMasterId": 565002554,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 261805221,
+    "property_id": 30540,
+    "extraction_timestamp": "2025-09-01T11:55:09.721456"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 24368668,
+        "CompanyKey": "mds3myl",
+        "Name": "Andrew Thorburn",
+        "DisplayAddress": {
+          "Lines": [
+            "27092 Burbank",
+            "Foothill Ranch, CA 92610"
+          ],
+          "Location": {
+            "Latitude": 33.67837,
+            "Longitude": -117.658106
+          },
+          "City": "Foothill Ranch",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "27092",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Burbank",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92610",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "27092 Burbank",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 941-9484",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 24368668,
+              "CompanyKey": "mds3myl",
+              "Name": "Andrew Thorburn",
+              "DisplayAddress": {
+                "Lines": [
+                  "27092 Burbank",
+                  "Foothill Ranch, CA 92610"
+                ],
+                "Location": {
+                  "Latitude": 33.67837,
+                  "Longitude": -117.658106
+                },
+                "City": "Foothill Ranch",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "27092",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Burbank",
+                "StreetType": null,
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92610",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "27092 Burbank",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 941-9484",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2019",
+                "Month": "11",
+                "Full": "Nov 2019",
+                "Raw": "2019-11-12"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 4730205,
+            "PersonKey": "qbr3yxx",
+            "Name": "Andrew Thorburn",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 941-9484",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 46488,
+        "CompanyKey": "lcv2qxd",
+        "Name": "Essex Realty Management, Inc.",
+        "DisplayAddress": {
+          "Lines": [
+            "17744 Sky Park Cir, Suite 100",
+            "Irvine, CA 92614-6421"
+          ],
+          "Location": {
+            "Latitude": 33.688875,
+            "Longitude": -117.856234
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17744",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Sky Park",
+          "StreetType": "Cir",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17744 Sky Park Cir",
+          "Suite": "100"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 798-8100",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 798-5904",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://essexrealty.com",
+          "HostName": "essexrealty.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2050608,
+            "PersonKey": "yjp9e7v",
+            "Name": "Angela Draper",
+            "Title": "Leasing Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(951) 858-5318",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(949) 798-5904",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "adraper@essexrealty.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 1024,
+              "Height": 1024,
+              "AttachmentMasterId": 527047721,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/6D3UJceDQBL1-quK_zN4l9Bb_UyemvLFtgNXuBpSV6k/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": false
+          },
+          {
+            "Company": {
+              "CompanyId": 46488,
+              "CompanyKey": "lcv2qxd",
+              "Name": "Essex Realty Management, Inc.",
+              "DisplayAddress": {
+                "Lines": [
+                  "17744 Sky Park Cir, Suite 100",
+                  "Irvine, CA 92614-6421"
+                ],
+                "Location": {
+                  "Latitude": 33.688875,
+                  "Longitude": -117.856234
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "17744",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Sky Park",
+                "StreetType": "Cir",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "17744 Sky Park Cir",
+                "Suite": "100"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 798-8100",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 798-5904",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://essexrealty.com",
+                "HostName": "essexrealty.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 336,
+                "Height": 69,
+                "AttachmentMasterId": 565002554,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+                "ContentType": "image/png",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "PNG",
+                "EncryptedUri": true
+              },
+              "SICId": 469,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 161200061,
+            "PersonKey": "qphmfjz",
+            "Name": "Karen Reynolds",
+            "Title": "Senior Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 798-8100",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 553-5113",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "kreynolds@essexrealty.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 683,
+              "Height": 1024,
+              "AttachmentMasterId": 377679071,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/7A1Jjqu7MeSIAVjp3SY8PKGyBrr2XhUjHs7wx-LBtFc/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 336,
+          "Height": 69,
+          "AttachmentMasterId": 565002554,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/14qYdILqkiJzTMI9OsHmaHn_yY-q65Wso8Ae3lB6C1w/114/image.png",
+          "ContentType": "image/png",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "PNG",
+          "EncryptedUri": true
+        },
+        "SICId": 469,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 269392081,
+    "property_id": 30540,
+    "extraction_timestamp": "2025-09-01T11:55:11.053692"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 271243,
+        "CompanyKey": "7xd1fdw",
+        "Name": "Lampson Beach Properties",
+        "DisplayAddress": {
+          "Lines": [
+            "440 W 1st St, Suite 201",
+            "Tustin, CA 92780"
+          ],
+          "Location": {
+            "Latitude": 33.74537,
+            "Longitude": -117.82832
+          },
+          "City": "Tustin",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "440",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "1st",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92780",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "440 W 1st St",
+          "Suite": "201"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 554-4851",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 46083,
+        "CompanyKey": "06dkkb3",
+        "Name": "Greenwood & McKenzie Real Estate Investments",
+        "DisplayAddress": {
+          "Lines": [
+            "440 W 1st St, Suite 201",
+            "Tustin, CA 92780-3019"
+          ],
+          "Location": {
+            "Latitude": 33.745392,
+            "Longitude": -117.828247
+          },
+          "City": "Tustin",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "440",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "W",
+          "StreetName": "1st",
+          "StreetType": "St",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92780",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "440 W 1st St",
+          "Suite": "201"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 544-4000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 544-2420",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://greenwoodandmckenzie.com/",
+          "HostName": "greenwoodandmckenzie.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 46083,
+              "CompanyKey": "06dkkb3",
+              "Name": "Greenwood & McKenzie Real Estate Investments",
+              "DisplayAddress": {
+                "Lines": [
+                  "440 W 1st St, Suite 201",
+                  "Tustin, CA 92780-3019"
+                ],
+                "Location": {
+                  "Latitude": 33.745392,
+                  "Longitude": -117.828247
+                },
+                "City": "Tustin",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "440",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "1st",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92780",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "440 W 1st St",
+                "Suite": "201"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 544-4000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 544-2420",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://greenwoodandmckenzie.com/",
+                "HostName": "greenwoodandmckenzie.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 581,
+                "Height": 72,
+                "AttachmentMasterId": 210753459,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Sd9eplcFEeqOOO2rkxX03pHlFj_CuOSTlk4xSLdIz58/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 468,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 159524611,
+            "PersonKey": "q7hk75y",
+            "Name": "Matt Anderson",
+            "Title": "Sr. Commercial Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 544-4000",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "matt@greenwoodandmckenzie.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 360,
+              "Height": 450,
+              "AttachmentMasterId": 559290648,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/jyRF52jiAO91Hovo9C3FZxuw1sKqPeE0v-dC2j7gQv0/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 46083,
+              "CompanyKey": "06dkkb3",
+              "Name": "Greenwood & McKenzie Real Estate Investments",
+              "DisplayAddress": {
+                "Lines": [
+                  "440 W 1st St, Suite 201",
+                  "Tustin, CA 92780-3019"
+                ],
+                "Location": {
+                  "Latitude": 33.745392,
+                  "Longitude": -117.828247
+                },
+                "City": "Tustin",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "440",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "W",
+                "StreetName": "1st",
+                "StreetType": "St",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92780",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "440 W 1st St",
+                "Suite": "201"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 544-4000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 544-2420",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://greenwoodandmckenzie.com/",
+                "HostName": "greenwoodandmckenzie.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 581,
+                "Height": 72,
+                "AttachmentMasterId": 210753459,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Sd9eplcFEeqOOO2rkxX03pHlFj_CuOSTlk4xSLdIz58/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": 468,
+              "NAICId": 983,
+              "IndustryTypeId": 4,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 187915251,
+            "PersonKey": "nbkczdq",
+            "Name": "Charles Tripp",
+            "Title": "Assistant Property Manager",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 544-4000",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "charles@greenwoodandmckenzie.com",
+            "SortOrder": 2,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 581,
+          "Height": 72,
+          "AttachmentMasterId": 210753459,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Sd9eplcFEeqOOO2rkxX03pHlFj_CuOSTlk4xSLdIz58/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": 468,
+        "NAICId": 983,
+        "IndustryTypeId": 4,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [],
+    "TenantRep": [],
+    "lease_deal_id": 256149321,
+    "property_id": 30547,
+    "extraction_timestamp": "2025-09-01T11:55:12.376397"
+  },
+  {
+    "Landlord": [
+      {
+        "CompanyId": 187853821,
+        "CompanyKey": "htg4md2",
+        "Name": "Jane Yoonjung Park",
+        "DisplayAddress": {
+          "Lines": [
+            "486 Panorama Dr",
+            "Laguna Beach, CA 92651"
+          ],
+          "Location": {
+            "Latitude": 33.553441,
+            "Longitude": -117.801469
+          },
+          "City": "Laguna Beach",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "486",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Panorama",
+          "StreetType": "Dr",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92651",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "486 Panorama Dr",
+          "Suite": null
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(617) 225-8656",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "Website": null,
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 187853821,
+              "CompanyKey": "htg4md2",
+              "Name": "Jane Yoonjung Park",
+              "DisplayAddress": {
+                "Lines": [
+                  "486 Panorama Dr",
+                  "Laguna Beach, CA 92651"
+                ],
+                "Location": {
+                  "Latitude": 33.553441,
+                  "Longitude": -117.801469
+                },
+                "City": "Laguna Beach",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "486",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Panorama",
+                "StreetType": "Dr",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92651",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "486 Panorama Dr",
+                "Suite": null
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(617) 225-8656",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                }
+              ],
+              "Website": null,
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": {
+                "Year": "2020",
+                "Month": "12",
+                "Full": "Dec 2020",
+                "Raw": "2020-12-23"
+              },
+              "LogoImage": null,
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 119173681,
+            "PersonKey": "wfpjn0h",
+            "Name": "Jane Y. Park",
+            "Title": null,
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(650) 814-4774",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              }
+            ],
+            "EmailAddress": "",
+            "SortOrder": 1,
+            "Thumbnail": null,
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "LeasingRep": [
+      {
+        "CompanyId": 56820181,
+        "CompanyKey": "b72sbg9",
+        "Name": "Kidder Mathews",
+        "DisplayAddress": {
+          "Lines": [
+            "5 Park Plz, Suite 1700",
+            "Irvine, CA 92614-5995"
+          ],
+          "Location": {
+            "Latitude": 33.676827,
+            "Longitude": -117.837646
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "5",
+          "StreetNumberEndRange": null,
+          "StreetDirection": null,
+          "StreetName": "Park",
+          "StreetType": "Plz",
+          "StreetSuffix": null,
+          "BuildingNumber": "17",
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "5 Park Plz",
+          "Suite": "1700"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(949) 557-5000",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(949) 861-6571",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "https://kidder.com/about/",
+          "HostName": "kidder.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 56820181,
+              "CompanyKey": "b72sbg9",
+              "Name": "Kidder Mathews",
+              "DisplayAddress": {
+                "Lines": [
+                  "5 Park Plz, Suite 1700",
+                  "Irvine, CA 92614-5995"
+                ],
+                "Location": {
+                  "Latitude": 33.676827,
+                  "Longitude": -117.837646
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "5",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park",
+                "StreetType": "Plz",
+                "StreetSuffix": null,
+                "BuildingNumber": "17",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "5 Park Plz",
+                "Suite": "1700"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 557-5000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 861-6571",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://kidder.com/about/",
+                "HostName": "kidder.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 601,
+                "Height": 136,
+                "AttachmentMasterId": 539794614,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UH-R_rbKCpA0EV9Qv-JLvM0dv5IWyUzf-dK0C4wV1BE/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2068393,
+            "PersonKey": "4qb6fkl",
+            "Name": "Oliver Ternate",
+            "Title": "Senior Vice President / Shareholder",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 557-5019",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 275-4431",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "Oliver.Ternate@Kidder.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 819,
+              "Height": 1024,
+              "AttachmentMasterId": 213787042,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/1I2BUpod4RpO6bnuFzLMAzxAYMxjwiDfDUyqL_UvLiY/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          },
+          {
+            "Company": {
+              "CompanyId": 56820181,
+              "CompanyKey": "b72sbg9",
+              "Name": "Kidder Mathews",
+              "DisplayAddress": {
+                "Lines": [
+                  "5 Park Plz, Suite 1700",
+                  "Irvine, CA 92614-5995"
+                ],
+                "Location": {
+                  "Latitude": 33.676827,
+                  "Longitude": -117.837646
+                },
+                "City": "Irvine",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "5",
+                "StreetNumberEndRange": null,
+                "StreetDirection": null,
+                "StreetName": "Park",
+                "StreetType": "Plz",
+                "StreetSuffix": null,
+                "BuildingNumber": "17",
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92614",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "5 Park Plz",
+                "Suite": "1700"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(949) 557-5000",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(949) 861-6571",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "https://kidder.com/about/",
+                "HostName": "kidder.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 601,
+                "Height": 136,
+                "AttachmentMasterId": 539794614,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UH-R_rbKCpA0EV9Qv-JLvM0dv5IWyUzf-dK0C4wV1BE/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 2266732,
+            "PersonKey": "sberzp5",
+            "Name": "Eric Tse",
+            "Title": "Senior Vice President",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(949) 557-5018",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(949) 293-2713",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              }
+            ],
+            "EmailAddress": "Eric.Tse@Kidder.com",
+            "SortOrder": 2,
+            "Thumbnail": {
+              "Width": 280,
+              "Height": 305,
+              "AttachmentMasterId": 242156843,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/sD1D-2yhG1G6qO6vls8h1KQTVCkiOoTJb3lVjFxeHCo/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 601,
+          "Height": 136,
+          "AttachmentMasterId": 539794614,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/UH-R_rbKCpA0EV9Qv-JLvM0dv5IWyUzf-dK0C4wV1BE/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "Tenant": [
+      {
+        "CompanyId": 258585961,
+        "CompanyKey": "5ze1n3n",
+        "Name": "Mina Design School",
+        "DisplayAddress": {
+          "Lines": [
+            "17661-17671 Cowan",
+            "Irvine, CA 92614-6031"
+          ],
+          "Location": {
+            "Latitude": 33.6941068,
+            "Longitude": -117.8558093
+          },
+          "City": "Irvine",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "17661",
+          "StreetNumberEndRange": "17671",
+          "StreetDirection": null,
+          "StreetName": "Cowan",
+          "StreetType": null,
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92614",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "17661-17671 Cowan",
+          "Suite": null
+        },
+        "PhoneNumbers": [],
+        "Website": null,
+        "Contacts": [],
+        "SortOrder": 0,
+        "LogoImage": null,
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": 12,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "TenantRep": [
+      {
+        "CompanyId": 34347,
+        "CompanyKey": "sw4wvq6",
+        "Name": "Voit Real Estate Services",
+        "DisplayAddress": {
+          "Lines": [
+            "2400 E Katella Ave, Suite 750",
+            "Anaheim, CA 92806"
+          ],
+          "Location": {
+            "Latitude": 33.8044949,
+            "Longitude": -117.8822566
+          },
+          "City": "Anaheim",
+          "Subdivision": "CA",
+          "SubdivisionName": "California",
+          "CountryCode": "US",
+          "StreetNumber": "2400",
+          "StreetNumberEndRange": null,
+          "StreetDirection": "E",
+          "StreetName": "Katella",
+          "StreetType": "Ave",
+          "StreetSuffix": null,
+          "BuildingNumber": null,
+          "BuildingName": null,
+          "CrossStreetDescription": null,
+          "State": "CA",
+          "PostalCode": "92806",
+          "County": "Orange",
+          "Country": "United States",
+          "PoBox": null,
+          "DeliveryAddress": "2400 E Katella Ave",
+          "Suite": "750"
+        },
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 978-7880",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          },
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 3,
+            "Number": "(714) 978-9431",
+            "NumberRaw": null,
+            "Desc": "(f)"
+          }
+        ],
+        "Website": {
+          "Uri": "http://www.voitco.com",
+          "HostName": "www.voitco.com"
+        },
+        "Contacts": [
+          {
+            "Company": {
+              "CompanyId": 34347,
+              "CompanyKey": "sw4wvq6",
+              "Name": "Voit Real Estate Services",
+              "DisplayAddress": {
+                "Lines": [
+                  "2400 E Katella Ave, Suite 750",
+                  "Anaheim, CA 92806"
+                ],
+                "Location": {
+                  "Latitude": 33.8044949,
+                  "Longitude": -117.8822566
+                },
+                "City": "Anaheim",
+                "Subdivision": "CA",
+                "SubdivisionName": "California",
+                "CountryCode": "US",
+                "StreetNumber": "2400",
+                "StreetNumberEndRange": null,
+                "StreetDirection": "E",
+                "StreetName": "Katella",
+                "StreetType": "Ave",
+                "StreetSuffix": null,
+                "BuildingNumber": null,
+                "BuildingName": null,
+                "CrossStreetDescription": null,
+                "State": "CA",
+                "PostalCode": "92806",
+                "County": "Orange",
+                "Country": "United States",
+                "PoBox": null,
+                "DeliveryAddress": "2400 E Katella Ave",
+                "Suite": "750"
+              },
+              "PhoneNumbers": [
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 1,
+                  "Number": "(714) 978-7880",
+                  "NumberRaw": null,
+                  "Desc": "(p)"
+                },
+                {
+                  "CountryCode": null,
+                  "Extension": null,
+                  "NumberType": 3,
+                  "Number": "(714) 978-9431",
+                  "NumberRaw": null,
+                  "Desc": "(f)"
+                }
+              ],
+              "Website": {
+                "Uri": "http://www.voitco.com",
+                "HostName": "www.voitco.com"
+              },
+              "Contacts": null,
+              "ContactsList": null,
+              "SortOrder": 0,
+              "DateAssumedRole": null,
+              "LogoImage": {
+                "Width": 300,
+                "Height": 168,
+                "AttachmentMasterId": 216970301,
+                "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Zb_0et7WE85KmkygbMQR5INGVchP5rAk0fRdTScMQJ4/114/image.jpg",
+                "ContentType": "image/jpeg",
+                "AttachmentType": 15,
+                "AttachmentTypeDescription": "Logo",
+                "Description": "Logo",
+                "FileExtension": "JPG",
+                "EncryptedUri": true
+              },
+              "SICId": null,
+              "NAICId": null,
+              "IndustryTypeId": null,
+              "TickerSymbol": null,
+              "CorporateProfile": null,
+              "AvailableInProfessionalDirectory": true,
+              "ExistsInEnterprise": false
+            },
+            "PersonId": 131642901,
+            "PersonKey": "75tnjry",
+            "Name": "Dylan Shershenovich",
+            "Title": "Associate",
+            "PhoneNumbers": [
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 1,
+                "Number": "(714) 935-2312",
+                "NumberRaw": null,
+                "Desc": "(p)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 2,
+                "Number": "(818) 309-0826",
+                "NumberRaw": null,
+                "Desc": "(m)"
+              },
+              {
+                "CountryCode": null,
+                "Extension": null,
+                "NumberType": 3,
+                "Number": "(714) 978-9431",
+                "NumberRaw": null,
+                "Desc": "(f)"
+              }
+            ],
+            "EmailAddress": "dshershenovich@voitco.com",
+            "SortOrder": 1,
+            "Thumbnail": {
+              "Width": 180,
+              "Height": 240,
+              "AttachmentMasterId": 391921284,
+              "Uri": "https://ahprd1cdn.csgpimgs.com/i2/V8ulYzCE3dWzMAbuFbUOenO7oTE5t2U8OJqeqqzRPMI/114/image.jpg",
+              "ContentType": "image/jpeg",
+              "AttachmentType": 14,
+              "AttachmentTypeDescription": "Primary Contact Photo",
+              "Description": "Primary Contact Photo",
+              "FileExtension": "JPG",
+              "EncryptedUri": true
+            },
+            "ContactMethods": null,
+            "AvailableInProfessionalDirectory": true
+          }
+        ],
+        "SortOrder": 0,
+        "LogoImage": {
+          "Width": 300,
+          "Height": 168,
+          "AttachmentMasterId": 216970301,
+          "Uri": "https://ahprd1cdn.csgpimgs.com/i2/Zb_0et7WE85KmkygbMQR5INGVchP5rAk0fRdTScMQJ4/114/image.jpg",
+          "ContentType": "image/jpeg",
+          "AttachmentType": 15,
+          "AttachmentTypeDescription": "Logo",
+          "Description": "Logo",
+          "FileExtension": "JPG",
+          "EncryptedUri": true
+        },
+        "SICId": null,
+        "NAICId": null,
+        "IndustryTypeId": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "lease_deal_id": 257697771,
+    "property_id": 30549,
+    "extraction_timestamp": "2025-09-01T11:55:13.749029"
+  }
+]

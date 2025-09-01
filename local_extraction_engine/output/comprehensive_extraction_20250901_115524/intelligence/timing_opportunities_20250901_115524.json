@@ -1,0 +1,113 @@
+{
+  "immediate_opportunities": [
+    {
+      "lease_deal_id": 267350751,
+      "property_id": 30533,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 8,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482781"
+    },
+    {
+      "lease_deal_id": 259508871,
+      "property_id": 30540,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 8,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482803"
+    },
+    {
+      "lease_deal_id": 261805221,
+      "property_id": 30540,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 8,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482806"
+    },
+    {
+      "lease_deal_id": 256149321,
+      "property_id": 30547,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 8,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482814"
+    },
+    {
+      "lease_deal_id": 257697771,
+      "property_id": 30549,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 8,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482817"
+    }
+  ],
+  "short_term_opportunities": [
+    {
+      "lease_deal_id": 259928401,
+      "property_id": 30533,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 6,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482761"
+    },
+    {
+      "lease_deal_id": 270106111,
+      "property_id": 30535,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 6,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482795"
+    },
+    {
+      "lease_deal_id": 269392081,
+      "property_id": 30540,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 6,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482811"
+    }
+  ],
+  "medium_term_opportunities": [
+    {
+      "lease_deal_id": 266315291,
+      "property_id": 30535,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 4,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482791"
+    },
+    {
+      "lease_deal_id": 270106121,
+      "property_id": 30535,
+      "tenant_name": null,
+      "opportunity_type": "lease_renewal",
+      "urgency_score": 4,
+      "contact_availability": false,
+      "space_size": 0,
+      "analysis_timestamp": "2025-09-01T11:55:24.482799"
+    }
+  ],
+  "timing_score_distribution": {
+    "6": 3,
+    "8": 5,
+    "4": 2
+  }
+}

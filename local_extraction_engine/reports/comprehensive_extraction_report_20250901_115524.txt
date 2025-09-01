@@ -1,0 +1,19 @@
+=== COMPREHENSIVE COSTAR EXTRACTION REPORT ===
+Execution Date: 2025-09-01 11:55:24
+Duration: Unknown
+
+EXTRACTION RESULTS:
+  Lease Deals Found: 747
+  Properties Processed: 5
+  Companies Deduplicated: 0
+  Contacts Classified: 0
+  API Calls Made: 35
+
+MARKET INTELLIGENCE RESULTS:
+  Companies Analyzed: 0
+  Contacts Classified: 2
+  Opportunities Identified: 0
+  Portfolios Analyzed: 0
+
+OVERALL STATUS: FAILED
+Errors Encountered: 0

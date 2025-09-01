@@ -1,0 +1,132 @@
+[
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 259928401,
+    "property_id": 30533,
+    "created_timestamp": "2025-09-01T11:55:23.919807"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 267350751,
+    "property_id": 30533,
+    "created_timestamp": "2025-09-01T11:55:23.919810"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 266315291,
+    "property_id": 30535,
+    "created_timestamp": "2025-09-01T11:55:23.919812"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 270106111,
+    "property_id": 30535,
+    "created_timestamp": "2025-09-01T11:55:23.919813"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 270106121,
+    "property_id": 30535,
+    "created_timestamp": "2025-09-01T11:55:23.919814"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 259508871,
+    "property_id": 30540,
+    "created_timestamp": "2025-09-01T11:55:23.919816"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 261805221,
+    "property_id": 30540,
+    "created_timestamp": "2025-09-01T11:55:23.919817"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 269392081,
+    "property_id": 30540,
+    "created_timestamp": "2025-09-01T11:55:23.919818"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 256149321,
+    "property_id": 30547,
+    "created_timestamp": "2025-09-01T11:55:23.919819"
+  },
+  {
+    "relationship_type": "lease_deal_property",
+    "lease_deal_id": 257697771,
+    "property_id": 30549,
+    "created_timestamp": "2025-09-01T11:55:23.919821"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 30391573,
+    "lease_deal_id": 259928401,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919823"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 30391573,
+    "lease_deal_id": 267350751,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919825"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 122529,
+    "lease_deal_id": 266315291,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919827"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 122529,
+    "lease_deal_id": 270106111,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919828"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 122529,
+    "lease_deal_id": 270106121,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919829"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 24368668,
+    "lease_deal_id": 259508871,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919831"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 24368668,
+    "lease_deal_id": 261805221,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919832"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 24368668,
+    "lease_deal_id": 269392081,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919833"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 271243,
+    "lease_deal_id": 256149321,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919834"
+  },
+  {
+    "relationship_type": "company_lease_deal",
+    "company_id": 187853821,
+    "lease_deal_id": 257697771,
+    "role": "landlord",
+    "created_timestamp": "2025-09-01T11:55:23.919835"
+  }
+]

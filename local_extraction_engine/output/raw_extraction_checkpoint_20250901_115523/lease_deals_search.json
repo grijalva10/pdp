@@ -1,0 +1,5168 @@
+{
+  "LeaseDealCount": 2759,
+  "PropertyCount": 1765,
+  "ResultGuid": "ef3f1ab2-9f33-40c9-b123-8c48aaccf581",
+  "SubmarketIds": null,
+  "CriteriaErrors": {
+    "Items": []
+  },
+  "Items": [
+    {
+      "LeaseDealIds": [
+        259928401,
+        267350751
+      ],
+      "PropertyId": 30533,
+      "Location": {
+        "Latitude": 33.6598988,
+        "Longitude": -117.8662697
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        266315291,
+        270106111,
+        270106121
+      ],
+      "PropertyId": 30535,
+      "Location": {
+        "Latitude": 33.784432,
+        "Longitude": -117.993509
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259508871,
+        261805221,
+        269392081
+      ],
+      "PropertyId": 30540,
+      "Location": {
+        "Latitude": 33.8112742,
+        "Longitude": -117.8898727
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256149321
+      ],
+      "PropertyId": 30547,
+      "Location": {
+        "Latitude": 33.747946,
+        "Longitude": -117.829726
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        257697771
+      ],
+      "PropertyId": 30549,
+      "Location": {
+        "Latitude": 33.6941068,
+        "Longitude": -117.8558093
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        126427591
+      ],
+      "PropertyId": 30554,
+      "Location": {
+        "Latitude": 33.759384,
+        "Longitude": -117.840073
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        253628191,
+        255360941,
+        256100241,
+        270865081,
+        271547251,
+        274180491,
+        274920161,
+        278129221,
+        279814541,
+        280077631,
+        281481081
+      ],
+      "PropertyId": 30557,
+      "Location": {
+        "Latitude": 33.787612,
+        "Longitude": -117.874974
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        272773511,
+        272773531,
+        272773541
+      ],
+      "PropertyId": 30570,
+      "Location": {
+        "Latitude": 33.848009,
+        "Longitude": -117.977667
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209278941,
+        264318071
+      ],
+      "PropertyId": 30613,
+      "Location": {
+        "Latitude": 33.8665566,
+        "Longitude": -117.7447137
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        279821621,
+        280027541
+      ],
+      "PropertyId": 30623,
+      "Location": {
+        "Latitude": 33.760255,
+        "Longitude": -117.848186
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        189898921,
+        205310481
+      ],
+      "PropertyId": 30634,
+      "Location": {
+        "Latitude": 33.78915,
+        "Longitude": -117.835989
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259157751
+      ],
+      "PropertyId": 30668,
+      "Location": {
+        "Latitude": 33.417608,
+        "Longitude": -117.602536
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257767621,
+        258149291
+      ],
+      "PropertyId": 30676,
+      "Location": {
+        "Latitude": 33.7772307,
+        "Longitude": -117.8643494
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        272123481
+      ],
+      "PropertyId": 30685,
+      "Location": {
+        "Latitude": 33.76129,
+        "Longitude": -117.92492
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        255844481
+      ],
+      "PropertyId": 30710,
+      "Location": {
+        "Latitude": 33.7665601,
+        "Longitude": -117.9425118
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        278449521
+      ],
+      "PropertyId": 30717,
+      "Location": {
+        "Latitude": 33.76645,
+        "Longitude": -117.949823
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        242133661
+      ],
+      "PropertyId": 30774,
+      "Location": {
+        "Latitude": 33.927848,
+        "Longitude": -117.940599
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        187939461,
+        280988781
+      ],
+      "PropertyId": 30779,
+      "Location": {
+        "Latitude": 33.6009048,
+        "Longitude": -117.7005076
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        257006661
+      ],
+      "PropertyId": 30796,
+      "Location": {
+        "Latitude": 33.635457,
+        "Longitude": -117.601811
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        175753041,
+        181287221
+      ],
+      "PropertyId": 30870,
+      "Location": {
+        "Latitude": 33.800805,
+        "Longitude": -117.888415
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        192890651
+      ],
+      "PropertyId": 30874,
+      "Location": {
+        "Latitude": 33.631662,
+        "Longitude": -117.741483
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        122374911
+      ],
+      "PropertyId": 30896,
+      "Location": {
+        "Latitude": 33.717462,
+        "Longitude": -117.848187
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        112491898
+      ],
+      "PropertyId": 30965,
+      "Location": {
+        "Latitude": 33.722939,
+        "Longitude": -117.842611
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        280783831
+      ],
+      "PropertyId": 30976,
+      "Location": {
+        "Latitude": 33.7482124,
+        "Longitude": -117.8678218
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        266599821
+      ],
+      "PropertyId": 31035,
+      "Location": {
+        "Latitude": 33.832657,
+        "Longitude": -118.040888
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        202921531
+      ],
+      "PropertyId": 31068,
+      "Location": {
+        "Latitude": 33.698331,
+        "Longitude": -117.856945
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        189064941
+      ],
+      "PropertyId": 31074,
+      "Location": {
+        "Latitude": 33.6549647,
+        "Longitude": -117.7341743
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        208760941
+      ],
+      "PropertyId": 31143,
+      "Location": {
+        "Latitude": 33.846797,
+        "Longitude": -117.932085
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274268661
+      ],
+      "PropertyId": 31239,
+      "Location": {
+        "Latitude": 33.6571603,
+        "Longitude": -117.8796592
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        273698451
+      ],
+      "PropertyId": 31247,
+      "Location": {
+        "Latitude": 33.4574292,
+        "Longitude": -117.5913536
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        265391171
+      ],
+      "PropertyId": 31253,
+      "Location": {
+        "Latitude": 33.7755,
+        "Longitude": -117.948531
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206418571
+      ],
+      "PropertyId": 31255,
+      "Location": {
+        "Latitude": 33.6651906,
+        "Longitude": -117.7043468
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259793061
+      ],
+      "PropertyId": 31276,
+      "Location": {
+        "Latitude": 33.734161,
+        "Longitude": -117.994115
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        204043031
+      ],
+      "PropertyId": 31341,
+      "Location": {
+        "Latitude": 33.6706267,
+        "Longitude": -117.6541795
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        255575621
+      ],
+      "PropertyId": 31351,
+      "Location": {
+        "Latitude": 33.822012,
+        "Longitude": -117.958062
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257777511
+      ],
+      "PropertyId": 31401,
+      "Location": {
+        "Latitude": 33.830276,
+        "Longitude": -117.931623
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        174805571,
+        261951481
+      ],
+      "PropertyId": 42422,
+      "Location": {
+        "Latitude": 33.6708872,
+        "Longitude": -117.8648774
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        273863401,
+        275830141,
+        275830431,
+        276296251,
+        280364011
+      ],
+      "PropertyId": 42423,
+      "Location": {
+        "Latitude": 33.624318,
+        "Longitude": -117.905601
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        236649651
+      ],
+      "PropertyId": 42425,
+      "Location": {
+        "Latitude": 33.557057,
+        "Longitude": -117.673897
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        199321331,
+        202727431
+      ],
+      "PropertyId": 42436,
+      "Location": {
+        "Latitude": 33.860645,
+        "Longitude": -118.036217
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        167023171
+      ],
+      "PropertyId": 42437,
+      "Location": {
+        "Latitude": 33.5818089,
+        "Longitude": -117.7262266
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        193862121
+      ],
+      "PropertyId": 42444,
+      "Location": {
+        "Latitude": 33.922065,
+        "Longitude": -117.904147
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        181497101
+      ],
+      "PropertyId": 42450,
+      "Location": {
+        "Latitude": 33.798761,
+        "Longitude": -118.031889
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        264936091
+      ],
+      "PropertyId": 46099,
+      "Location": {
+        "Latitude": 33.928557,
+        "Longitude": -117.910154
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        258685611
+      ],
+      "PropertyId": 51702,
+      "Location": {
+        "Latitude": 33.747783,
+        "Longitude": -117.847188
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        262655351
+      ],
+      "PropertyId": 52017,
+      "Location": {
+        "Latitude": 33.780435,
+        "Longitude": -117.852854
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184138641
+      ],
+      "PropertyId": 54233,
+      "Location": {
+        "Latitude": 33.635851,
+        "Longitude": -117.720342
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        263572611
+      ],
+      "PropertyId": 55167,
+      "Location": {
+        "Latitude": 33.689081,
+        "Longitude": -117.993831
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        209313441
+      ],
+      "PropertyId": 55482,
+      "Location": {
+        "Latitude": 33.766371,
+        "Longitude": -117.969889
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        188641171
+      ],
+      "PropertyId": 55503,
+      "Location": {
+        "Latitude": 33.8876659,
+        "Longitude": -117.8107497
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274005131
+      ],
+      "PropertyId": 55597,
+      "Location": {
+        "Latitude": 33.675432,
+        "Longitude": -117.7673935
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        185898411,
+        197241201
+      ],
+      "PropertyId": 55612,
+      "Location": {
+        "Latitude": 33.817996,
+        "Longitude": -117.991469
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        175445011,
+        257388871
+      ],
+      "PropertyId": 83659,
+      "Location": {
+        "Latitude": 33.669868,
+        "Longitude": -117.67383
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        130091271,
+        257287091
+      ],
+      "PropertyId": 84956,
+      "Location": {
+        "Latitude": 33.6234044,
+        "Longitude": -117.7335063
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        242254021
+      ],
+      "PropertyId": 86303,
+      "Location": {
+        "Latitude": 33.649543,
+        "Longitude": -117.714837
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        267110821,
+        268456951,
+        269352271,
+        271390751
+      ],
+      "PropertyId": 87089,
+      "Location": {
+        "Latitude": 33.8582302,
+        "Longitude": -117.9074611
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        186757591
+      ],
+      "PropertyId": 87470,
+      "Location": {
+        "Latitude": 33.7829579,
+        "Longitude": -118.0050665
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274448901
+      ],
+      "PropertyId": 88222,
+      "Location": {
+        "Latitude": 33.85589,
+        "Longitude": -117.845892
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        203214271
+      ],
+      "PropertyId": 88364,
+      "Location": {
+        "Latitude": 33.678199,
+        "Longitude": -117.873694
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        237275291
+      ],
+      "PropertyId": 88399,
+      "Location": {
+        "Latitude": 33.857469,
+        "Longitude": -117.901527
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        191214871
+      ],
+      "PropertyId": 88437,
+      "Location": {
+        "Latitude": 33.8603071,
+        "Longitude": -117.8141457
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        181944941,
+        273780371
+      ],
+      "PropertyId": 88540,
+      "Location": {
+        "Latitude": 33.883272,
+        "Longitude": -117.738627
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        281200661
+      ],
+      "PropertyId": 89994,
+      "Location": {
+        "Latitude": 33.704122,
+        "Longitude": -117.852511
+      },
+      "Attributes": 7
+    },
+    {
+      "LeaseDealIds": [
+        257123681
+      ],
+      "PropertyId": 91008,
+      "Location": {
+        "Latitude": 33.855903,
+        "Longitude": -117.866166
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274189811
+      ],
+      "PropertyId": 91868,
+      "Location": {
+        "Latitude": 33.4485196,
+        "Longitude": -117.6087839
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        201342361,
+        244017251,
+        261473561,
+        263823351,
+        269958551
+      ],
+      "PropertyId": 92833,
+      "Location": {
+        "Latitude": 33.8026399,
+        "Longitude": -118.0433502
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        113519438
+      ],
+      "PropertyId": 93387,
+      "Location": {
+        "Latitude": 33.8753262,
+        "Longitude": -117.9716316
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257851371,
+        257851391
+      ],
+      "PropertyId": 93974,
+      "Location": {
+        "Latitude": 33.459449,
+        "Longitude": -117.651216
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        164272041
+      ],
+      "PropertyId": 94667,
+      "Location": {
+        "Latitude": 33.858763,
+        "Longitude": -117.890953
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        270351291
+      ],
+      "PropertyId": 96839,
+      "Location": {
+        "Latitude": 33.6299946,
+        "Longitude": -117.9303175
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        195941511
+      ],
+      "PropertyId": 99684,
+      "Location": {
+        "Latitude": 33.848147,
+        "Longitude": -117.860814
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        162344891
+      ],
+      "PropertyId": 100100,
+      "Location": {
+        "Latitude": 33.6499155,
+        "Longitude": -117.9195765
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268925191,
+        272116231
+      ],
+      "PropertyId": 100777,
+      "Location": {
+        "Latitude": 33.918348,
+        "Longitude": -117.943395
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268343201
+      ],
+      "PropertyId": 101556,
+      "Location": {
+        "Latitude": 33.663552,
+        "Longitude": -117.68891
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        244366111
+      ],
+      "PropertyId": 102567,
+      "Location": {
+        "Latitude": 33.760116,
+        "Longitude": -117.825308
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        274880801,
+        277242091
+      ],
+      "PropertyId": 108389,
+      "Location": {
+        "Latitude": 33.747326,
+        "Longitude": -117.81803
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        263267451
+      ],
+      "PropertyId": 110731,
+      "Location": {
+        "Latitude": 33.825127,
+        "Longitude": -117.859775
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        164573121
+      ],
+      "PropertyId": 113215,
+      "Location": {
+        "Latitude": 33.9179,
+        "Longitude": -117.849031
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        186551101,
+        268091751
+      ],
+      "PropertyId": 113249,
+      "Location": {
+        "Latitude": 33.626149,
+        "Longitude": -117.720228
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        190717671
+      ],
+      "PropertyId": 113503,
+      "Location": {
+        "Latitude": 33.865997,
+        "Longitude": -117.817833
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        273645521
+      ],
+      "PropertyId": 116836,
+      "Location": {
+        "Latitude": 33.812233,
+        "Longitude": -118.072587
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        281800061
+      ],
+      "PropertyId": 119878,
+      "Location": {
+        "Latitude": 33.6457024,
+        "Longitude": -117.9315306
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206314291
+      ],
+      "PropertyId": 120049,
+      "Location": {
+        "Latitude": 33.774553,
+        "Longitude": -117.937407
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        206362061,
+        209116111,
+        236757231,
+        242303781,
+        257501351,
+        258184211
+      ],
+      "PropertyId": 121533,
+      "Location": {
+        "Latitude": 33.8176319,
+        "Longitude": -118.0263298
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        255713361
+      ],
+      "PropertyId": 121705,
+      "Location": {
+        "Latitude": 33.835312,
+        "Longitude": -117.913288
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        275589271
+      ],
+      "PropertyId": 123523,
+      "Location": {
+        "Latitude": 33.4584321,
+        "Longitude": -117.5931176
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        184420551
+      ],
+      "PropertyId": 279336,
+      "Location": {
+        "Latitude": 33.860238,
+        "Longitude": -118.030315
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        261273651
+      ],
+      "PropertyId": 279341,
+      "Location": {
+        "Latitude": 33.65521,
+        "Longitude": -117.767292
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257258441
+      ],
+      "PropertyId": 279342,
+      "Location": {
+        "Latitude": 33.6796704,
+        "Longitude": -117.8397561
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        260459641
+      ],
+      "PropertyId": 279345,
+      "Location": {
+        "Latitude": 33.6601893,
+        "Longitude": -117.752076
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        236890411,
+        260706641,
+        272755371,
+        274535211,
+        280466641
+      ],
+      "PropertyId": 279348,
+      "Location": {
+        "Latitude": 33.655893,
+        "Longitude": -117.868052
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        276187491,
+        276187501,
+        280844751
+      ],
+      "PropertyId": 279361,
+      "Location": {
+        "Latitude": 33.8704518,
+        "Longitude": -117.8634797
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        277967991
+      ],
+      "PropertyId": 279366,
+      "Location": {
+        "Latitude": 33.809536,
+        "Longitude": -117.863075
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        274725281
+      ],
+      "PropertyId": 279376,
+      "Location": {
+        "Latitude": 33.87215,
+        "Longitude": -117.92395
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        178189921,
+        259921301
+      ],
+      "PropertyId": 279386,
+      "Location": {
+        "Latitude": 33.6104473,
+        "Longitude": -117.8893746
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        127355191
+      ],
+      "PropertyId": 279404,
+      "Location": {
+        "Latitude": 33.755234,
+        "Longitude": -117.867891
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        182844731
+      ],
+      "PropertyId": 279416,
+      "Location": {
+        "Latitude": 33.7833661,
+        "Longitude": -117.8978362
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        258265591
+      ],
+      "PropertyId": 279447,
+      "Location": {
+        "Latitude": 33.7807872,
+        "Longitude": -118.0733281
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263420161
+      ],
+      "PropertyId": 279456,
+      "Location": {
+        "Latitude": 33.776337,
+        "Longitude": -118.034906
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        276747751
+      ],
+      "PropertyId": 279457,
+      "Location": {
+        "Latitude": 33.773744,
+        "Longitude": -117.9081879
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        208350111,
+        268244671,
+        269462731,
+        280881621
+      ],
+      "PropertyId": 279458,
+      "Location": {
+        "Latitude": 33.7752262,
+        "Longitude": -118.0084762
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        226358531,
+        257756721
+      ],
+      "PropertyId": 279475,
+      "Location": {
+        "Latitude": 33.9204991,
+        "Longitude": -117.8838307
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        196310651
+      ],
+      "PropertyId": 279489,
+      "Location": {
+        "Latitude": 33.884387,
+        "Longitude": -117.9249169
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        280364451
+      ],
+      "PropertyId": 279504,
+      "Location": {
+        "Latitude": 33.719111,
+        "Longitude": -117.808434
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        256080281
+      ],
+      "PropertyId": 279525,
+      "Location": {
+        "Latitude": 33.6718425,
+        "Longitude": -117.881067
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        178996631,
+        266499691,
+        277603771
+      ],
+      "PropertyId": 279535,
+      "Location": {
+        "Latitude": 33.6696957,
+        "Longitude": -117.9209996
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        210134341
+      ],
+      "PropertyId": 279568,
+      "Location": {
+        "Latitude": 33.6111572,
+        "Longitude": -117.8756406
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        129031651,
+        202095441
+      ],
+      "PropertyId": 279575,
+      "Location": {
+        "Latitude": 33.728865,
+        "Longitude": -117.987728
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        190134011
+      ],
+      "PropertyId": 279587,
+      "Location": {
+        "Latitude": 33.658254,
+        "Longitude": -117.769954
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206442181,
+        209513131,
+        257679521
+      ],
+      "PropertyId": 279594,
+      "Location": {
+        "Latitude": 33.722575,
+        "Longitude": -118.000663
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        204560631,
+        204560651
+      ],
+      "PropertyId": 279610,
+      "Location": {
+        "Latitude": 33.716601,
+        "Longitude": -118.040398
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        266319331
+      ],
+      "PropertyId": 279624,
+      "Location": {
+        "Latitude": 33.7142775,
+        "Longitude": -117.928938
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264250531,
+        273051201,
+        273051261
+      ],
+      "PropertyId": 279640,
+      "Location": {
+        "Latitude": 33.7075128,
+        "Longitude": -117.867595
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        236384841
+      ],
+      "PropertyId": 279650,
+      "Location": {
+        "Latitude": 33.795589,
+        "Longitude": -117.871604
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        270498001
+      ],
+      "PropertyId": 279667,
+      "Location": {
+        "Latitude": 33.7593953,
+        "Longitude": -117.8218714
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        170821971
+      ],
+      "PropertyId": 279671,
+      "Location": {
+        "Latitude": 33.6833417,
+        "Longitude": -117.843931
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        173110111,
+        184736751
+      ],
+      "PropertyId": 279710,
+      "Location": {
+        "Latitude": 33.74416,
+        "Longitude": -117.840734
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        267355091
+      ],
+      "PropertyId": 279716,
+      "Location": {
+        "Latitude": 33.677037,
+        "Longitude": -117.850924
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        266867251
+      ],
+      "PropertyId": 279721,
+      "Location": {
+        "Latitude": 33.695216,
+        "Longitude": -117.9895809
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        113373955,
+        131778831,
+        257409851,
+        274600971
+      ],
+      "PropertyId": 279740,
+      "Location": {
+        "Latitude": 33.6712544,
+        "Longitude": -117.8582586
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        253676431
+      ],
+      "PropertyId": 279766,
+      "Location": {
+        "Latitude": 33.857934,
+        "Longitude": -117.835283
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        164938491,
+        184575251,
+        256538811,
+        256538831,
+        256538841,
+        257446411,
+        261285791
+      ],
+      "PropertyId": 279778,
+      "Location": {
+        "Latitude": 33.6771675,
+        "Longitude": -117.9891521
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        210109751,
+        257885981,
+        262763071,
+        271519811
+      ],
+      "PropertyId": 279788,
+      "Location": {
+        "Latitude": 33.656355,
+        "Longitude": -117.861716
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256539011,
+        264732891,
+        264733091
+      ],
+      "PropertyId": 279789,
+      "Location": {
+        "Latitude": 33.6558751,
+        "Longitude": -117.861207
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        270780161
+      ],
+      "PropertyId": 279801,
+      "Location": {
+        "Latitude": 33.689842,
+        "Longitude": -117.830287
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        160328611,
+        236350091
+      ],
+      "PropertyId": 279803,
+      "Location": {
+        "Latitude": 33.697248,
+        "Longitude": -117.866473
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        181665901,
+        192757831,
+        199967031,
+        238385571,
+        255732081,
+        261214671
+      ],
+      "PropertyId": 279804,
+      "Location": {
+        "Latitude": 33.612318,
+        "Longitude": -117.8743582
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        279242041
+      ],
+      "PropertyId": 279825,
+      "Location": {
+        "Latitude": 33.7632716,
+        "Longitude": -117.8699687
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        236656161,
+        256993091,
+        259426861,
+        264950741,
+        267115981
+      ],
+      "PropertyId": 279863,
+      "Location": {
+        "Latitude": 33.665863,
+        "Longitude": -117.988068
+      },
+      "Attributes": 7
+    },
+    {
+      "LeaseDealIds": [
+        257972081,
+        264237091
+      ],
+      "PropertyId": 279864,
+      "Location": {
+        "Latitude": 33.6274728,
+        "Longitude": -117.9081826
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        242232961,
+        257886031,
+        262762751
+      ],
+      "PropertyId": 279870,
+      "Location": {
+        "Latitude": 33.678395,
+        "Longitude": -117.856618
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        274336551
+      ],
+      "PropertyId": 279874,
+      "Location": {
+        "Latitude": 33.667572,
+        "Longitude": -117.748416
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        253803671,
+        256962911,
+        256963001,
+        256963081
+      ],
+      "PropertyId": 279906,
+      "Location": {
+        "Latitude": 33.6808744,
+        "Longitude": -118.0009524
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        210332871,
+        253975331
+      ],
+      "PropertyId": 279940,
+      "Location": {
+        "Latitude": 33.896418,
+        "Longitude": -117.890944
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        265242681
+      ],
+      "PropertyId": 279944,
+      "Location": {
+        "Latitude": 33.922454,
+        "Longitude": -117.918566
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        260006601
+      ],
+      "PropertyId": 279948,
+      "Location": {
+        "Latitude": 33.6313117,
+        "Longitude": -117.7166677
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        282330311
+      ],
+      "PropertyId": 280002,
+      "Location": {
+        "Latitude": 33.83288,
+        "Longitude": -117.964296
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        270417871,
+        281484541
+      ],
+      "PropertyId": 280015,
+      "Location": {
+        "Latitude": 33.623884,
+        "Longitude": -117.697053
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268087531,
+        268548431,
+        268939541,
+        268940121,
+        270147361,
+        270147371,
+        270147381,
+        272530011,
+        272530021,
+        272530031,
+        272530041,
+        274633151,
+        274879071,
+        276223311,
+        276223321,
+        276520211,
+        276721011,
+        277410511,
+        277410561
+      ],
+      "PropertyId": 280016,
+      "Location": {
+        "Latitude": 33.623834,
+        "Longitude": -117.679263
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        259160621,
+        267375591,
+        270853931,
+        273584071,
+        273584111,
+        273584151,
+        276096161,
+        276274831,
+        276274841,
+        277335041,
+        281190861,
+        282096061
+      ],
+      "PropertyId": 280029,
+      "Location": {
+        "Latitude": 33.6218381,
+        "Longitude": -117.6998207
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        181880941,
+        254057531
+      ],
+      "PropertyId": 280038,
+      "Location": {
+        "Latitude": 33.8044949,
+        "Longitude": -117.8822566
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268790581
+      ],
+      "PropertyId": 280054,
+      "Location": {
+        "Latitude": 33.607828,
+        "Longitude": -117.69917
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256937731,
+        271849241
+      ],
+      "PropertyId": 280071,
+      "Location": {
+        "Latitude": 33.70842,
+        "Longitude": -117.841172
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        276099501
+      ],
+      "PropertyId": 280086,
+      "Location": {
+        "Latitude": 33.595797,
+        "Longitude": -117.676748
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268962821,
+        271090401
+      ],
+      "PropertyId": 280100,
+      "Location": {
+        "Latitude": 33.914882,
+        "Longitude": -117.890101
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        256787881
+      ],
+      "PropertyId": 280132,
+      "Location": {
+        "Latitude": 33.5634606,
+        "Longitude": -117.6694709
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        114957991,
+        194611221
+      ],
+      "PropertyId": 280145,
+      "Location": {
+        "Latitude": 33.772393,
+        "Longitude": -117.8668604
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        276383641
+      ],
+      "PropertyId": 280158,
+      "Location": {
+        "Latitude": 33.5684,
+        "Longitude": -117.7239104
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        203359891
+      ],
+      "PropertyId": 280165,
+      "Location": {
+        "Latitude": 33.564124,
+        "Longitude": -117.666098
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256144381
+      ],
+      "PropertyId": 280206,
+      "Location": {
+        "Latitude": 33.657265,
+        "Longitude": -118.001047
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        268428301
+      ],
+      "PropertyId": 280209,
+      "Location": {
+        "Latitude": 33.9174938,
+        "Longitude": -117.8575743
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209546041,
+        263400671,
+        272840811
+      ],
+      "PropertyId": 280210,
+      "Location": {
+        "Latitude": 33.6998546,
+        "Longitude": -117.9110316
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268151911,
+        268151931,
+        269196671,
+        270693031,
+        276087061,
+        276087081,
+        277598261,
+        282410401
+      ],
+      "PropertyId": 280211,
+      "Location": {
+        "Latitude": 33.5274909,
+        "Longitude": -117.7155828
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        261242331,
+        281345871
+      ],
+      "PropertyId": 280226,
+      "Location": {
+        "Latitude": 33.6841858,
+        "Longitude": -117.8845414
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        190902891
+      ],
+      "PropertyId": 280238,
+      "Location": {
+        "Latitude": 33.8419,
+        "Longitude": -117.832357
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        208585751,
+        253695141
+      ],
+      "PropertyId": 280245,
+      "Location": {
+        "Latitude": 33.503045,
+        "Longitude": -117.652713
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        260353351
+      ],
+      "PropertyId": 280251,
+      "Location": {
+        "Latitude": 33.6895805,
+        "Longitude": -117.8847221
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        113798960
+      ],
+      "PropertyId": 280258,
+      "Location": {
+        "Latitude": 33.7870649,
+        "Longitude": -117.8936373
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        162282831,
+        162282841,
+        236628041
+      ],
+      "PropertyId": 280262,
+      "Location": {
+        "Latitude": 33.672547,
+        "Longitude": -117.843719
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        162626691
+      ],
+      "PropertyId": 280303,
+      "Location": {
+        "Latitude": 33.697053,
+        "Longitude": -117.914037
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        258531141
+      ],
+      "PropertyId": 280332,
+      "Location": {
+        "Latitude": 33.621868,
+        "Longitude": -117.72546
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        208760971
+      ],
+      "PropertyId": 280339,
+      "Location": {
+        "Latitude": 33.8345837,
+        "Longitude": -117.9192131
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264718571
+      ],
+      "PropertyId": 280341,
+      "Location": {
+        "Latitude": 33.852403,
+        "Longitude": -117.842523
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        260709721
+      ],
+      "PropertyId": 280344,
+      "Location": {
+        "Latitude": 33.682425,
+        "Longitude": -117.807069
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        251852571
+      ],
+      "PropertyId": 280347,
+      "Location": {
+        "Latitude": 33.802691,
+        "Longitude": -118.061679
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271358791
+      ],
+      "PropertyId": 280352,
+      "Location": {
+        "Latitude": 33.803586,
+        "Longitude": -117.865521
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        266846061
+      ],
+      "PropertyId": 280361,
+      "Location": {
+        "Latitude": 33.650909,
+        "Longitude": -117.838333
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        282478141
+      ],
+      "PropertyId": 280380,
+      "Location": {
+        "Latitude": 33.6149709,
+        "Longitude": -117.8719469
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        128682141
+      ],
+      "PropertyId": 280442,
+      "Location": {
+        "Latitude": 33.874953,
+        "Longitude": -117.975572
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        199298361
+      ],
+      "PropertyId": 280448,
+      "Location": {
+        "Latitude": 33.7401619,
+        "Longitude": -118.0381775
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        195497591
+      ],
+      "PropertyId": 280457,
+      "Location": {
+        "Latitude": 33.711253,
+        "Longitude": -117.917771
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        180755731
+      ],
+      "PropertyId": 280468,
+      "Location": {
+        "Latitude": 33.867274,
+        "Longitude": -117.898627
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257621251,
+        259234261,
+        259793751,
+        260248111,
+        261826891,
+        266198191,
+        266198201,
+        266198211
+      ],
+      "PropertyId": 280506,
+      "Location": {
+        "Latitude": 33.714394,
+        "Longitude": -118.042314
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        261403111
+      ],
+      "PropertyId": 280517,
+      "Location": {
+        "Latitude": 33.7453777,
+        "Longitude": -118.1060657
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        131649661,
+        276093351
+      ],
+      "PropertyId": 280518,
+      "Location": {
+        "Latitude": 33.910204,
+        "Longitude": -117.863138
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        259836461,
+        261328441
+      ],
+      "PropertyId": 280532,
+      "Location": {
+        "Latitude": 33.859979,
+        "Longitude": -117.806116
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        176985011,
+        176985031
+      ],
+      "PropertyId": 280559,
+      "Location": {
+        "Latitude": 33.8070289,
+        "Longitude": -118.0306508
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        226281571
+      ],
+      "PropertyId": 280566,
+      "Location": {
+        "Latitude": 33.743813,
+        "Longitude": -118.028257
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        269879581,
+        270102621,
+        272692911
+      ],
+      "PropertyId": 280624,
+      "Location": {
+        "Latitude": 33.7757816,
+        "Longitude": -117.8896482
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272386311
+      ],
+      "PropertyId": 280637,
+      "Location": {
+        "Latitude": 33.8251664,
+        "Longitude": -117.9161892
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        261395161,
+        272988631,
+        273082721
+      ],
+      "PropertyId": 280638,
+      "Location": {
+        "Latitude": 33.6539521,
+        "Longitude": -117.7472193
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        131775311,
+        161758451
+      ],
+      "PropertyId": 280642,
+      "Location": {
+        "Latitude": 33.752056,
+        "Longitude": -117.876015
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        254120061
+      ],
+      "PropertyId": 280650,
+      "Location": {
+        "Latitude": 33.6183152,
+        "Longitude": -117.8794005
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206243591,
+        263780801
+      ],
+      "PropertyId": 280653,
+      "Location": {
+        "Latitude": 33.715385,
+        "Longitude": -117.97456
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        273598491,
+        274044571
+      ],
+      "PropertyId": 280674,
+      "Location": {
+        "Latitude": 33.690205,
+        "Longitude": -117.895401
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271313221,
+        272941101,
+        278535451,
+        279119361,
+        280824331
+      ],
+      "PropertyId": 280676,
+      "Location": {
+        "Latitude": 33.6892701,
+        "Longitude": -117.8966
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        278452671
+      ],
+      "PropertyId": 280705,
+      "Location": {
+        "Latitude": 33.549038,
+        "Longitude": -117.802685
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        236376091
+      ],
+      "PropertyId": 280749,
+      "Location": {
+        "Latitude": 33.9394637,
+        "Longitude": -117.946802
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        241614491,
+        261351311
+      ],
+      "PropertyId": 280790,
+      "Location": {
+        "Latitude": 33.735118,
+        "Longitude": -117.825509
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257177661,
+        257310691,
+        258042871,
+        259191271,
+        261621131,
+        262803321,
+        263729581,
+        265838151
+      ],
+      "PropertyId": 280793,
+      "Location": {
+        "Latitude": 33.726151,
+        "Longitude": -117.851412
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        268507091,
+        269825931
+      ],
+      "PropertyId": 280802,
+      "Location": {
+        "Latitude": 33.8649378,
+        "Longitude": -117.892626
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        273050401,
+        273050491,
+        273050601,
+        273051461
+      ],
+      "PropertyId": 280826,
+      "Location": {
+        "Latitude": 33.885515,
+        "Longitude": -117.926511
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257262851,
+        257263041
+      ],
+      "PropertyId": 280874,
+      "Location": {
+        "Latitude": 33.786658,
+        "Longitude": -117.880778
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184738071
+      ],
+      "PropertyId": 280936,
+      "Location": {
+        "Latitude": 33.815493,
+        "Longitude": -117.820259
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        124799811
+      ],
+      "PropertyId": 280959,
+      "Location": {
+        "Latitude": 33.6880026,
+        "Longitude": -117.8475174
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274262461
+      ],
+      "PropertyId": 280960,
+      "Location": {
+        "Latitude": 33.80344,
+        "Longitude": -117.946264
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        264947591
+      ],
+      "PropertyId": 281006,
+      "Location": {
+        "Latitude": 33.808651,
+        "Longitude": -117.904911
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        259265931
+      ],
+      "PropertyId": 281041,
+      "Location": {
+        "Latitude": 33.636465,
+        "Longitude": -117.712122
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        262634481,
+        281058091
+      ],
+      "PropertyId": 281075,
+      "Location": {
+        "Latitude": 33.4661966,
+        "Longitude": -117.6988088
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        280985701
+      ],
+      "PropertyId": 281083,
+      "Location": {
+        "Latitude": 33.717808,
+        "Longitude": -117.808052
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        188539891,
+        270866611
+      ],
+      "PropertyId": 281090,
+      "Location": {
+        "Latitude": 33.591107,
+        "Longitude": -117.660289
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259550271
+      ],
+      "PropertyId": 281118,
+      "Location": {
+        "Latitude": 33.598099,
+        "Longitude": -117.658159
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        180559781
+      ],
+      "PropertyId": 281120,
+      "Location": {
+        "Latitude": 33.6014515,
+        "Longitude": -117.8730304
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264278161
+      ],
+      "PropertyId": 281121,
+      "Location": {
+        "Latitude": 33.611983,
+        "Longitude": -117.929698
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        278457031
+      ],
+      "PropertyId": 281156,
+      "Location": {
+        "Latitude": 33.425978,
+        "Longitude": -117.611477
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        271520041,
+        273780201,
+        273870851,
+        276295741,
+        279656191
+      ],
+      "PropertyId": 281193,
+      "Location": {
+        "Latitude": 33.493684,
+        "Longitude": -117.662161
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        190332211,
+        255444101
+      ],
+      "PropertyId": 281207,
+      "Location": {
+        "Latitude": 33.4696571,
+        "Longitude": -117.7148558
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        266529201
+      ],
+      "PropertyId": 281213,
+      "Location": {
+        "Latitude": 33.6187715,
+        "Longitude": -117.9287517
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271991021,
+        274910991,
+        276451221
+      ],
+      "PropertyId": 281243,
+      "Location": {
+        "Latitude": 33.859713,
+        "Longitude": -117.828632
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        269744661
+      ],
+      "PropertyId": 281328,
+      "Location": {
+        "Latitude": 33.546997,
+        "Longitude": -117.782488
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        172908571
+      ],
+      "PropertyId": 281340,
+      "Location": {
+        "Latitude": 33.8431859,
+        "Longitude": -117.7749512
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268943301
+      ],
+      "PropertyId": 281407,
+      "Location": {
+        "Latitude": 33.889618,
+        "Longitude": -117.848618
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        253365651,
+        260952751,
+        262710221
+      ],
+      "PropertyId": 281423,
+      "Location": {
+        "Latitude": 33.773318,
+        "Longitude": -117.963881
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        281715251
+      ],
+      "PropertyId": 281428,
+      "Location": {
+        "Latitude": 33.800895,
+        "Longitude": -118.071582
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        192466641,
+        203543881
+      ],
+      "PropertyId": 281443,
+      "Location": {
+        "Latitude": 33.7985592,
+        "Longitude": -117.8960134
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        185400041
+      ],
+      "PropertyId": 281464,
+      "Location": {
+        "Latitude": 33.873913,
+        "Longitude": -117.98609
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268181821
+      ],
+      "PropertyId": 281474,
+      "Location": {
+        "Latitude": 33.699849,
+        "Longitude": -117.937799
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        276973821
+      ],
+      "PropertyId": 281500,
+      "Location": {
+        "Latitude": 33.939435,
+        "Longitude": -117.957467
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        261009431
+      ],
+      "PropertyId": 281521,
+      "Location": {
+        "Latitude": 33.919865,
+        "Longitude": -117.909141
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184962761
+      ],
+      "PropertyId": 281539,
+      "Location": {
+        "Latitude": 33.881591,
+        "Longitude": -117.999209
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        189787001
+      ],
+      "PropertyId": 281583,
+      "Location": {
+        "Latitude": 33.7147221,
+        "Longitude": -117.9093268
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209196551
+      ],
+      "PropertyId": 281631,
+      "Location": {
+        "Latitude": 33.679187,
+        "Longitude": -117.911164
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209146161
+      ],
+      "PropertyId": 281706,
+      "Location": {
+        "Latitude": 33.709058,
+        "Longitude": -117.996298
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263995441
+      ],
+      "PropertyId": 281756,
+      "Location": {
+        "Latitude": 33.763634,
+        "Longitude": -117.836032
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        270752681,
+        272298351
+      ],
+      "PropertyId": 281766,
+      "Location": {
+        "Latitude": 33.69752,
+        "Longitude": -117.94466
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        236605671
+      ],
+      "PropertyId": 281855,
+      "Location": {
+        "Latitude": 33.762112,
+        "Longitude": -117.994436
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272618271
+      ],
+      "PropertyId": 281899,
+      "Location": {
+        "Latitude": 33.522951,
+        "Longitude": -117.66467
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        272468691
+      ],
+      "PropertyId": 281979,
+      "Location": {
+        "Latitude": 33.4999926,
+        "Longitude": -117.6559371
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        236762091
+      ],
+      "PropertyId": 282048,
+      "Location": {
+        "Latitude": 33.692485,
+        "Longitude": -117.920645
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256021101
+      ],
+      "PropertyId": 282052,
+      "Location": {
+        "Latitude": 33.858038,
+        "Longitude": -117.793346
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        260677871
+      ],
+      "PropertyId": 282054,
+      "Location": {
+        "Latitude": 33.6348387,
+        "Longitude": -117.6038468
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        276632941
+      ],
+      "PropertyId": 282101,
+      "Location": {
+        "Latitude": 33.804856,
+        "Longitude": -118.014518
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        266808981
+      ],
+      "PropertyId": 282196,
+      "Location": {
+        "Latitude": 33.796541,
+        "Longitude": -117.861036
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259094911
+      ],
+      "PropertyId": 282225,
+      "Location": {
+        "Latitude": 33.8193763,
+        "Longitude": -117.8625787
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        158060871,
+        253407641
+      ],
+      "PropertyId": 282274,
+      "Location": {
+        "Latitude": 33.917419,
+        "Longitude": -117.886673
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        281256441
+      ],
+      "PropertyId": 282319,
+      "Location": {
+        "Latitude": 33.803528,
+        "Longitude": -117.985808
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        175753371
+      ],
+      "PropertyId": 282408,
+      "Location": {
+        "Latitude": 33.861289,
+        "Longitude": -117.917237
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        277669621,
+        278780521,
+        280226311
+      ],
+      "PropertyId": 282450,
+      "Location": {
+        "Latitude": 33.883189,
+        "Longitude": -117.740364
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257580801
+      ],
+      "PropertyId": 282485,
+      "Location": {
+        "Latitude": 33.733322,
+        "Longitude": -117.837191
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        276782501
+      ],
+      "PropertyId": 282492,
+      "Location": {
+        "Latitude": 33.75375,
+        "Longitude": -117.938259
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257465441,
+        258288071
+      ],
+      "PropertyId": 282506,
+      "Location": {
+        "Latitude": 33.81601,
+        "Longitude": -117.885697
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        226363071
+      ],
+      "PropertyId": 282521,
+      "Location": {
+        "Latitude": 33.5934934,
+        "Longitude": -117.7250222
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257610621
+      ],
+      "PropertyId": 282532,
+      "Location": {
+        "Latitude": 33.651114,
+        "Longitude": -117.722425
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        187568901
+      ],
+      "PropertyId": 282553,
+      "Location": {
+        "Latitude": 33.7422392,
+        "Longitude": -118.0008441
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        188429031
+      ],
+      "PropertyId": 282593,
+      "Location": {
+        "Latitude": 33.859917,
+        "Longitude": -117.861073
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        193099401
+      ],
+      "PropertyId": 282650,
+      "Location": {
+        "Latitude": 33.928352,
+        "Longitude": -117.906127
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268765201
+      ],
+      "PropertyId": 282823,
+      "Location": {
+        "Latitude": 33.776456,
+        "Longitude": -117.997535
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257825851
+      ],
+      "PropertyId": 282877,
+      "Location": {
+        "Latitude": 33.753732,
+        "Longitude": -118.041946
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        273956051
+      ],
+      "PropertyId": 282883,
+      "Location": {
+        "Latitude": 33.637188,
+        "Longitude": -117.93758
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        181916621,
+        186051271
+      ],
+      "PropertyId": 282889,
+      "Location": {
+        "Latitude": 33.793394,
+        "Longitude": -117.884266
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        236832821,
+        243989861,
+        261999291,
+        261999301,
+        261999311
+      ],
+      "PropertyId": 282911,
+      "Location": {
+        "Latitude": 33.904585,
+        "Longitude": -117.836265
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        180945471,
+        236587371,
+        241625401,
+        256069661,
+        263441501
+      ],
+      "PropertyId": 282925,
+      "Location": {
+        "Latitude": 33.453178,
+        "Longitude": -117.594626
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        255751301
+      ],
+      "PropertyId": 283031,
+      "Location": {
+        "Latitude": 33.8515317,
+        "Longitude": -117.853637
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184581361
+      ],
+      "PropertyId": 283072,
+      "Location": {
+        "Latitude": 33.816578,
+        "Longitude": -117.898873
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274094081
+      ],
+      "PropertyId": 283228,
+      "Location": {
+        "Latitude": 33.736142,
+        "Longitude": -118.028341
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257424561
+      ],
+      "PropertyId": 283309,
+      "Location": {
+        "Latitude": 33.703169,
+        "Longitude": -117.916742
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184474701
+      ],
+      "PropertyId": 283316,
+      "Location": {
+        "Latitude": 33.865122,
+        "Longitude": -118.014327
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        273505611
+      ],
+      "PropertyId": 283510,
+      "Location": {
+        "Latitude": 33.860099,
+        "Longitude": -118.009231
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        202982511,
+        254011191
+      ],
+      "PropertyId": 283543,
+      "Location": {
+        "Latitude": 33.743706,
+        "Longitude": -117.999633
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271390721
+      ],
+      "PropertyId": 283722,
+      "Location": {
+        "Latitude": 33.918818,
+        "Longitude": -117.92936
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271753301,
+        276755261
+      ],
+      "PropertyId": 283730,
+      "Location": {
+        "Latitude": 33.866174,
+        "Longitude": -117.880353
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206337251,
+        269235581
+      ],
+      "PropertyId": 283875,
+      "Location": {
+        "Latitude": 33.70023,
+        "Longitude": -117.929818
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        171895491
+      ],
+      "PropertyId": 283924,
+      "Location": {
+        "Latitude": 33.6724365,
+        "Longitude": -117.6594187
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        262169101
+      ],
+      "PropertyId": 283985,
+      "Location": {
+        "Latitude": 33.7349993,
+        "Longitude": -117.9204965
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        254238941
+      ],
+      "PropertyId": 284086,
+      "Location": {
+        "Latitude": 33.482035,
+        "Longitude": -117.6706637
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        272468641
+      ],
+      "PropertyId": 284091,
+      "Location": {
+        "Latitude": 33.5010055,
+        "Longitude": -117.6572732
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        276681511
+      ],
+      "PropertyId": 284108,
+      "Location": {
+        "Latitude": 33.661667,
+        "Longitude": -117.672778
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264399691
+      ],
+      "PropertyId": 284124,
+      "Location": {
+        "Latitude": 33.827522,
+        "Longitude": -117.854008
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        179123961
+      ],
+      "PropertyId": 284173,
+      "Location": {
+        "Latitude": 33.865058,
+        "Longitude": -118.033386
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        282363411
+      ],
+      "PropertyId": 284215,
+      "Location": {
+        "Latitude": 33.6583866,
+        "Longitude": -117.9540398
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209740221
+      ],
+      "PropertyId": 284371,
+      "Location": {
+        "Latitude": 33.798716,
+        "Longitude": -118.002116
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        237111061
+      ],
+      "PropertyId": 284444,
+      "Location": {
+        "Latitude": 33.850377,
+        "Longitude": -117.866673
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        192842001,
+        199934031,
+        210285781,
+        257539111,
+        259012061,
+        259545731,
+        264167261
+      ],
+      "PropertyId": 284491,
+      "Location": {
+        "Latitude": 33.859327,
+        "Longitude": -118.020506
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        269161021,
+        276783111,
+        282389481,
+        282389491
+      ],
+      "PropertyId": 284507,
+      "Location": {
+        "Latitude": 33.753525,
+        "Longitude": -117.997245
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        201530391
+      ],
+      "PropertyId": 284508,
+      "Location": {
+        "Latitude": 33.840441,
+        "Longitude": -117.954763
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        259198401
+      ],
+      "PropertyId": 284565,
+      "Location": {
+        "Latitude": 33.86444,
+        "Longitude": -117.7443631
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        274093701,
+        278549591,
+        279340101
+      ],
+      "PropertyId": 284571,
+      "Location": {
+        "Latitude": 33.72454,
+        "Longitude": -117.9996515
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        180981231
+      ],
+      "PropertyId": 284799,
+      "Location": {
+        "Latitude": 33.8484968,
+        "Longitude": -117.9674389
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        276745261,
+        278324361
+      ],
+      "PropertyId": 284825,
+      "Location": {
+        "Latitude": 33.8146705,
+        "Longitude": -117.8533194
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        265256531
+      ],
+      "PropertyId": 284878,
+      "Location": {
+        "Latitude": 33.731333,
+        "Longitude": -117.844686
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        280920631
+      ],
+      "PropertyId": 284959,
+      "Location": {
+        "Latitude": 33.764141,
+        "Longitude": -117.928686
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        261799961
+      ],
+      "PropertyId": 285004,
+      "Location": {
+        "Latitude": 33.870526,
+        "Longitude": -117.755102
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209537041,
+        241955921,
+        253547961,
+        253830121,
+        253998541,
+        256945071,
+        256945191,
+        257091611,
+        257489611,
+        258181481,
+        258812921,
+        262725191,
+        262843591,
+        264140931,
+        265379481,
+        266722761
+      ],
+      "PropertyId": 285191,
+      "Location": {
+        "Latitude": 33.662143,
+        "Longitude": -117.742601
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        244330441,
+        262865461,
+        267041021
+      ],
+      "PropertyId": 285244,
+      "Location": {
+        "Latitude": 33.7205338,
+        "Longitude": -117.916615
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        282293571
+      ],
+      "PropertyId": 285331,
+      "Location": {
+        "Latitude": 33.913454,
+        "Longitude": -117.932638
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        279555971
+      ],
+      "PropertyId": 285454,
+      "Location": {
+        "Latitude": 33.865399,
+        "Longitude": -117.8357642
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        192720341
+      ],
+      "PropertyId": 285536,
+      "Location": {
+        "Latitude": 33.740884,
+        "Longitude": -118.096404
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        273982901
+      ],
+      "PropertyId": 285589,
+      "Location": {
+        "Latitude": 33.6369475,
+        "Longitude": -117.6047183
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        266680321
+      ],
+      "PropertyId": 285604,
+      "Location": {
+        "Latitude": 33.707618,
+        "Longitude": -117.804638
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        262582421
+      ],
+      "PropertyId": 285656,
+      "Location": {
+        "Latitude": 33.7201623,
+        "Longitude": -117.8257314
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        255818521
+      ],
+      "PropertyId": 285845,
+      "Location": {
+        "Latitude": 33.75148,
+        "Longitude": -118.01771
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        262197311
+      ],
+      "PropertyId": 285846,
+      "Location": {
+        "Latitude": 33.837086,
+        "Longitude": -117.822597
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        163271491,
+        272307371,
+        277518811,
+        277598891
+      ],
+      "PropertyId": 285882,
+      "Location": {
+        "Latitude": 33.6131258,
+        "Longitude": -117.711717
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        260432981
+      ],
+      "PropertyId": 285900,
+      "Location": {
+        "Latitude": 33.787671,
+        "Longitude": -117.860201
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263604111
+      ],
+      "PropertyId": 286024,
+      "Location": {
+        "Latitude": 33.693134,
+        "Longitude": -117.835977
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        161291741
+      ],
+      "PropertyId": 286062,
+      "Location": {
+        "Latitude": 33.7095604,
+        "Longitude": -117.8845017
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        203082651
+      ],
+      "PropertyId": 286077,
+      "Location": {
+        "Latitude": 33.6797606,
+        "Longitude": -117.800509
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        171829931
+      ],
+      "PropertyId": 286109,
+      "Location": {
+        "Latitude": 33.8017414,
+        "Longitude": -118.0181367
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        190625221
+      ],
+      "PropertyId": 286126,
+      "Location": {
+        "Latitude": 33.714811,
+        "Longitude": -117.873623
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        266910221
+      ],
+      "PropertyId": 286174,
+      "Location": {
+        "Latitude": 33.708341,
+        "Longitude": -117.8627665
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        264309411
+      ],
+      "PropertyId": 286206,
+      "Location": {
+        "Latitude": 33.736506,
+        "Longitude": -118.035463
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        203260381,
+        209139441
+      ],
+      "PropertyId": 286318,
+      "Location": {
+        "Latitude": 33.555403,
+        "Longitude": -117.684428
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274755521
+      ],
+      "PropertyId": 286354,
+      "Location": {
+        "Latitude": 33.625273,
+        "Longitude": -117.679057
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        181030991
+      ],
+      "PropertyId": 286498,
+      "Location": {
+        "Latitude": 33.8650302,
+        "Longitude": -117.8101705
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        192329551,
+        257986831
+      ],
+      "PropertyId": 286539,
+      "Location": {
+        "Latitude": 33.642868,
+        "Longitude": -117.739588
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        278706681,
+        280877161
+      ],
+      "PropertyId": 286563,
+      "Location": {
+        "Latitude": 33.787423,
+        "Longitude": -117.853376
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        269225841,
+        272857471,
+        280730751
+      ],
+      "PropertyId": 286584,
+      "Location": {
+        "Latitude": 33.6205477,
+        "Longitude": -117.925396
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        262915451
+      ],
+      "PropertyId": 286724,
+      "Location": {
+        "Latitude": 33.562961,
+        "Longitude": -117.708738
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        201008871
+      ],
+      "PropertyId": 286728,
+      "Location": {
+        "Latitude": 33.570854,
+        "Longitude": -117.700685
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        168577901
+      ],
+      "PropertyId": 286778,
+      "Location": {
+        "Latitude": 33.779017,
+        "Longitude": -117.897006
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        253305011,
+        262786551
+      ],
+      "PropertyId": 286905,
+      "Location": {
+        "Latitude": 33.675973,
+        "Longitude": -117.885553
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        261533781
+      ],
+      "PropertyId": 286970,
+      "Location": {
+        "Latitude": 33.8708826,
+        "Longitude": -117.9654567
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264791321
+      ],
+      "PropertyId": 286999,
+      "Location": {
+        "Latitude": 33.647471,
+        "Longitude": -117.93291
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        206149311,
+        269879951,
+        270344181,
+        274684791,
+        278801771
+      ],
+      "PropertyId": 287019,
+      "Location": {
+        "Latitude": 33.706561,
+        "Longitude": -117.998144
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        253810311
+      ],
+      "PropertyId": 287164,
+      "Location": {
+        "Latitude": 33.702282,
+        "Longitude": -117.953207
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        208774321,
+        226289991
+      ],
+      "PropertyId": 287184,
+      "Location": {
+        "Latitude": 33.8170444,
+        "Longitude": -118.0068229
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        202360801,
+        265217701
+      ],
+      "PropertyId": 287347,
+      "Location": {
+        "Latitude": 33.75659,
+        "Longitude": -117.804258
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        269392011
+      ],
+      "PropertyId": 287381,
+      "Location": {
+        "Latitude": 33.82561,
+        "Longitude": -117.993846
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        208745971
+      ],
+      "PropertyId": 287473,
+      "Location": {
+        "Latitude": 33.718473,
+        "Longitude": -117.832245
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        167723851
+      ],
+      "PropertyId": 287474,
+      "Location": {
+        "Latitude": 33.80725,
+        "Longitude": -118.032589
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        155730151,
+        158694481
+      ],
+      "PropertyId": 287527,
+      "Location": {
+        "Latitude": 33.824464,
+        "Longitude": -117.901601
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        260459591
+      ],
+      "PropertyId": 287561,
+      "Location": {
+        "Latitude": 33.856898,
+        "Longitude": -117.988319
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        201188671
+      ],
+      "PropertyId": 287643,
+      "Location": {
+        "Latitude": 33.82137,
+        "Longitude": -117.86704
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        276587761
+      ],
+      "PropertyId": 287678,
+      "Location": {
+        "Latitude": 33.656026,
+        "Longitude": -117.905882
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        203183601
+      ],
+      "PropertyId": 287812,
+      "Location": {
+        "Latitude": 33.7419705,
+        "Longitude": -117.8554363
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257796291,
+        260902971
+      ],
+      "PropertyId": 287926,
+      "Location": {
+        "Latitude": 33.8956109,
+        "Longitude": -117.929946
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        261723081
+      ],
+      "PropertyId": 287938,
+      "Location": {
+        "Latitude": 33.7374498,
+        "Longitude": -117.95614
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        169806671
+      ],
+      "PropertyId": 287962,
+      "Location": {
+        "Latitude": 33.556207,
+        "Longitude": -117.716394
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        267036691
+      ],
+      "PropertyId": 288149,
+      "Location": {
+        "Latitude": 33.701956,
+        "Longitude": -117.840316
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        208771771
+      ],
+      "PropertyId": 288266,
+      "Location": {
+        "Latitude": 33.705646,
+        "Longitude": -117.988356
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        271170441
+      ],
+      "PropertyId": 288297,
+      "Location": {
+        "Latitude": 33.6195897,
+        "Longitude": -117.9082379
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268458811
+      ],
+      "PropertyId": 288343,
+      "Location": {
+        "Latitude": 33.660778,
+        "Longitude": -117.712078
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        261533961
+      ],
+      "PropertyId": 288373,
+      "Location": {
+        "Latitude": 33.8155769,
+        "Longitude": -117.8851685
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        273546061,
+        273546121,
+        279820151,
+        279825371
+      ],
+      "PropertyId": 288567,
+      "Location": {
+        "Latitude": 33.694495,
+        "Longitude": -117.929472
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        131130211
+      ],
+      "PropertyId": 288606,
+      "Location": {
+        "Latitude": 33.675295,
+        "Longitude": -117.794841
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        267311511
+      ],
+      "PropertyId": 288628,
+      "Location": {
+        "Latitude": 33.896204,
+        "Longitude": -117.930168
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        179297731,
+        241705081
+      ],
+      "PropertyId": 288680,
+      "Location": {
+        "Latitude": 33.680731,
+        "Longitude": -117.921097
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        189195101
+      ],
+      "PropertyId": 288822,
+      "Location": {
+        "Latitude": 33.8516305,
+        "Longitude": -117.9430104
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        273908701,
+        276221091,
+        277850781
+      ],
+      "PropertyId": 288958,
+      "Location": {
+        "Latitude": 33.819795,
+        "Longitude": -117.8373193
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        191893751,
+        208272471,
+        281443171
+      ],
+      "PropertyId": 289061,
+      "Location": {
+        "Latitude": 33.6777509,
+        "Longitude": -117.6520529
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        202686701,
+        268866171,
+        281193751
+      ],
+      "PropertyId": 289127,
+      "Location": {
+        "Latitude": 33.662809,
+        "Longitude": -117.678321
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        277153401
+      ],
+      "PropertyId": 289267,
+      "Location": {
+        "Latitude": 33.686396,
+        "Longitude": -117.970582
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        261532681
+      ],
+      "PropertyId": 289709,
+      "Location": {
+        "Latitude": 33.8816806,
+        "Longitude": -118.0002034
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        193999721
+      ],
+      "PropertyId": 289746,
+      "Location": {
+        "Latitude": 33.889926,
+        "Longitude": -117.78832
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        182737611
+      ],
+      "PropertyId": 289819,
+      "Location": {
+        "Latitude": 33.865165,
+        "Longitude": -118.024078
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        114274413
+      ],
+      "PropertyId": 289866,
+      "Location": {
+        "Latitude": 33.6537981,
+        "Longitude": -117.5984362
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        187647901
+      ],
+      "PropertyId": 289903,
+      "Location": {
+        "Latitude": 33.491223,
+        "Longitude": -117.669559
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        266308431
+      ],
+      "PropertyId": 290192,
+      "Location": {
+        "Latitude": 33.6236579,
+        "Longitude": -117.7185921
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        260246811
+      ],
+      "PropertyId": 290203,
+      "Location": {
+        "Latitude": 33.857728,
+        "Longitude": -118.045665
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        260474541,
+        260511281,
+        264078381,
+        265524281,
+        267353651
+      ],
+      "PropertyId": 290315,
+      "Location": {
+        "Latitude": 33.802241,
+        "Longitude": -117.989585
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        277518801
+      ],
+      "PropertyId": 290340,
+      "Location": {
+        "Latitude": 33.688204,
+        "Longitude": -117.772015
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        184577881
+      ],
+      "PropertyId": 290629,
+      "Location": {
+        "Latitude": 33.8677556,
+        "Longitude": -117.8692682
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        187360361
+      ],
+      "PropertyId": 290897,
+      "Location": {
+        "Latitude": 33.865977,
+        "Longitude": -117.825446
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        182599491
+      ],
+      "PropertyId": 291095,
+      "Location": {
+        "Latitude": 33.833593,
+        "Longitude": -117.945687
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        179348151
+      ],
+      "PropertyId": 291215,
+      "Location": {
+        "Latitude": 33.6269851,
+        "Longitude": -117.6066382
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        256059571
+      ],
+      "PropertyId": 291583,
+      "Location": {
+        "Latitude": 33.835299,
+        "Longitude": -117.837551
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        226247281
+      ],
+      "PropertyId": 291629,
+      "Location": {
+        "Latitude": 33.671038,
+        "Longitude": -117.987068
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263663121
+      ],
+      "PropertyId": 291637,
+      "Location": {
+        "Latitude": 33.679117,
+        "Longitude": -117.88829
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        256209691,
+        258139891,
+        261308821,
+        270095991
+      ],
+      "PropertyId": 292087,
+      "Location": {
+        "Latitude": 33.6560567,
+        "Longitude": -117.7009527
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        266355701,
+        273645531
+      ],
+      "PropertyId": 292181,
+      "Location": {
+        "Latitude": 33.6142577,
+        "Longitude": -117.6809727
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        193983361
+      ],
+      "PropertyId": 292243,
+      "Location": {
+        "Latitude": 33.744634,
+        "Longitude": -117.931546
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        258072661
+      ],
+      "PropertyId": 292553,
+      "Location": {
+        "Latitude": 33.724986,
+        "Longitude": -118.077086
+      },
+      "Attributes": 6
+    },
+    {
+      "LeaseDealIds": [
+        262915941
+      ],
+      "PropertyId": 292593,
+      "Location": {
+        "Latitude": 33.746456,
+        "Longitude": -117.807898
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        258949491
+      ],
+      "PropertyId": 292776,
+      "Location": {
+        "Latitude": 33.714643,
+        "Longitude": -117.801431
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        188036141
+      ],
+      "PropertyId": 292799,
+      "Location": {
+        "Latitude": 33.801957,
+        "Longitude": -118.026197
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272659301
+      ],
+      "PropertyId": 390152,
+      "Location": {
+        "Latitude": 33.639649,
+        "Longitude": -117.855928
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        113200679
+      ],
+      "PropertyId": 390359,
+      "Location": {
+        "Latitude": 33.447733,
+        "Longitude": -117.5876898
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        209118131,
+        259499141
+      ],
+      "PropertyId": 392045,
+      "Location": {
+        "Latitude": 33.777403,
+        "Longitude": -117.94608
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        185110771
+      ],
+      "PropertyId": 468297,
+      "Location": {
+        "Latitude": 33.674494,
+        "Longitude": -117.757527
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        265093001
+      ],
+      "PropertyId": 501695,
+      "Location": {
+        "Latitude": 33.6780582,
+        "Longitude": -117.9020889
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        274718731
+      ],
+      "PropertyId": 505436,
+      "Location": {
+        "Latitude": 33.6096639,
+        "Longitude": -117.732096
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        179297521
+      ],
+      "PropertyId": 511767,
+      "Location": {
+        "Latitude": 33.774652,
+        "Longitude": -117.988745
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        269292901
+      ],
+      "PropertyId": 515058,
+      "Location": {
+        "Latitude": 33.932229,
+        "Longitude": -117.9761695
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        277414171
+      ],
+      "PropertyId": 516864,
+      "Location": {
+        "Latitude": 33.862069,
+        "Longitude": -117.993201
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272335771,
+        273786531
+      ],
+      "PropertyId": 522704,
+      "Location": {
+        "Latitude": 33.7144634,
+        "Longitude": -117.7828957
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268587761
+      ],
+      "PropertyId": 596127,
+      "Location": {
+        "Latitude": 33.821554,
+        "Longitude": -117.909952
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        194350271,
+        263041551
+      ],
+      "PropertyId": 606333,
+      "Location": {
+        "Latitude": 33.579056,
+        "Longitude": -117.729893
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        170547191
+      ],
+      "PropertyId": 607811,
+      "Location": {
+        "Latitude": 33.820759,
+        "Longitude": -117.922009
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        276925081
+      ],
+      "PropertyId": 622918,
+      "Location": {
+        "Latitude": 33.5598155,
+        "Longitude": -117.7288042
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        258812621
+      ],
+      "PropertyId": 627267,
+      "Location": {
+        "Latitude": 33.465497,
+        "Longitude": -117.673295
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        280950011
+      ],
+      "PropertyId": 643602,
+      "Location": {
+        "Latitude": 33.817588,
+        "Longitude": -117.942516
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        268962791
+      ],
+      "PropertyId": 647337,
+      "Location": {
+        "Latitude": 33.90846,
+        "Longitude": -117.904382
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        257125861
+      ],
+      "PropertyId": 708073,
+      "Location": {
+        "Latitude": 33.6385987,
+        "Longitude": -117.5935479
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256941001
+      ],
+      "PropertyId": 728159,
+      "Location": {
+        "Latitude": 33.929663,
+        "Longitude": -117.933684
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        210253441
+      ],
+      "PropertyId": 732663,
+      "Location": {
+        "Latitude": 33.643628,
+        "Longitude": -117.737921
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        256097161
+      ],
+      "PropertyId": 784829,
+      "Location": {
+        "Latitude": 33.6326656,
+        "Longitude": -117.7295646
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        237275421,
+        254002091
+      ],
+      "PropertyId": 814712,
+      "Location": {
+        "Latitude": 33.556349,
+        "Longitude": -117.629776
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        208464551,
+        209506441,
+        237266111,
+        261998431
+      ],
+      "PropertyId": 828349,
+      "Location": {
+        "Latitude": 33.932472,
+        "Longitude": -117.917026
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        130194681
+      ],
+      "PropertyId": 838240,
+      "Location": {
+        "Latitude": 33.5520351,
+        "Longitude": -117.6720126
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        264794221
+      ],
+      "PropertyId": 840613,
+      "Location": {
+        "Latitude": 33.858843,
+        "Longitude": -117.957609
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263020901
+      ],
+      "PropertyId": 844370,
+      "Location": {
+        "Latitude": 33.753181,
+        "Longitude": -117.856833
+      },
+      "Attributes": 2
+    },
+    {
+      "LeaseDealIds": [
+        278411691
+      ],
+      "PropertyId": 855081,
+      "Location": {
+        "Latitude": 33.746251,
+        "Longitude": -117.967075
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        186601431
+      ],
+      "PropertyId": 861621,
+      "Location": {
+        "Latitude": 33.6354761,
+        "Longitude": -117.8507039
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        262841561
+      ],
+      "PropertyId": 861646,
+      "Location": {
+        "Latitude": 33.6350215,
+        "Longitude": -117.8500295
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        200073831,
+        241814291,
+        277894261
+      ],
+      "PropertyId": 899138,
+      "Location": {
+        "Latitude": 33.7188591,
+        "Longitude": -117.7891405
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        208771851
+      ],
+      "PropertyId": 998526,
+      "Location": {
+        "Latitude": 33.8088017,
+        "Longitude": -117.8467697
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        205254331,
+        265061091
+      ],
+      "PropertyId": 1013328,
+      "Location": {
+        "Latitude": 33.5398214,
+        "Longitude": -117.6730142
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        181433611
+      ],
+      "PropertyId": 1013623,
+      "Location": {
+        "Latitude": 33.750759,
+        "Longitude": -118.033203
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        170706851
+      ],
+      "PropertyId": 1173940,
+      "Location": {
+        "Latitude": 33.701389,
+        "Longitude": -117.905799
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        205438001,
+        261202451
+      ],
+      "PropertyId": 1180652,
+      "Location": {
+        "Latitude": 33.53388,
+        "Longitude": -117.7764653
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        276487441
+      ],
+      "PropertyId": 1190786,
+      "Location": {
+        "Latitude": 33.430014,
+        "Longitude": -117.622088
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        280071231
+      ],
+      "PropertyId": 1236055,
+      "Location": {
+        "Latitude": 33.8248831,
+        "Longitude": -118.0115009
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        270096471
+      ],
+      "PropertyId": 1300818,
+      "Location": {
+        "Latitude": 33.455217,
+        "Longitude": -117.659419
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272440161
+      ],
+      "PropertyId": 1320537,
+      "Location": {
+        "Latitude": 33.7298688,
+        "Longitude": -117.9699533
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        256150201,
+        270104211,
+        270352871,
+        271882041,
+        272990421,
+        281257191
+      ],
+      "PropertyId": 1325549,
+      "Location": {
+        "Latitude": 33.737219,
+        "Longitude": -117.868044
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        128382261,
+        190719771,
+        199297771
+      ],
+      "PropertyId": 1325651,
+      "Location": {
+        "Latitude": 33.7588945,
+        "Longitude": -118.0907711
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        267168231
+      ],
+      "PropertyId": 4116508,
+      "Location": {
+        "Latitude": 33.678196,
+        "Longitude": -117.656859
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        271384401
+      ],
+      "PropertyId": 4161632,
+      "Location": {
+        "Latitude": 33.60244,
+        "Longitude": -117.901382
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        190219711
+      ],
+      "PropertyId": 4240848,
+      "Location": {
+        "Latitude": 33.6437269,
+        "Longitude": -117.915562
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        129140811
+      ],
+      "PropertyId": 4379733,
+      "Location": {
+        "Latitude": 33.541,
+        "Longitude": -117.691
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257430611
+      ],
+      "PropertyId": 4514061,
+      "Location": {
+        "Latitude": 33.860598,
+        "Longitude": -117.883345
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        273673181,
+        273673321,
+        278199051
+      ],
+      "PropertyId": 5000849,
+      "Location": {
+        "Latitude": 33.852069,
+        "Longitude": -117.792399
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        241952361
+      ],
+      "PropertyId": 5012716,
+      "Location": {
+        "Latitude": 33.429424,
+        "Longitude": -117.614096
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        263485051
+      ],
+      "PropertyId": 5022865,
+      "Location": {
+        "Latitude": 33.7196523,
+        "Longitude": -117.7980844
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        119527131
+      ],
+      "PropertyId": 5052659,
+      "Location": {
+        "Latitude": 33.6333085,
+        "Longitude": -117.9170166
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        183917791
+      ],
+      "PropertyId": 5596190,
+      "Location": {
+        "Latitude": 33.8903858,
+        "Longitude": -117.8158668
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        269295211,
+        274878351
+      ],
+      "PropertyId": 5622906,
+      "Location": {
+        "Latitude": 33.6935444,
+        "Longitude": -117.7655021
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257153391,
+        268148501
+      ],
+      "PropertyId": 5660758,
+      "Location": {
+        "Latitude": 33.729587,
+        "Longitude": -117.8196753
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        274256871
+      ],
+      "PropertyId": 5766943,
+      "Location": {
+        "Latitude": 33.7046744,
+        "Longitude": -117.8897498
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272602841
+      ],
+      "PropertyId": 5771053,
+      "Location": {
+        "Latitude": 33.7226105,
+        "Longitude": -117.8681231
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        279808381
+      ],
+      "PropertyId": 6077449,
+      "Location": {
+        "Latitude": 33.443645,
+        "Longitude": -117.6441965
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        195071131
+      ],
+      "PropertyId": 6196000,
+      "Location": {
+        "Latitude": 33.8385892,
+        "Longitude": -117.9942337
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        264627381,
+        264809581
+      ],
+      "PropertyId": 6550994,
+      "Location": {
+        "Latitude": 33.925382,
+        "Longitude": -117.950745
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        186780801,
+        270342211
+      ],
+      "PropertyId": 6915832,
+      "Location": {
+        "Latitude": 33.6125434,
+        "Longitude": -117.9264138
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        241908301,
+        268858081
+      ],
+      "PropertyId": 6917564,
+      "Location": {
+        "Latitude": 33.4581201,
+        "Longitude": -117.6715349
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        262725501,
+        263438911
+      ],
+      "PropertyId": 7264821,
+      "Location": {
+        "Latitude": 33.8500825,
+        "Longitude": -117.7902528
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        162138781
+      ],
+      "PropertyId": 7535498,
+      "Location": {
+        "Latitude": 33.7601941,
+        "Longitude": -117.9145872
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        282479781
+      ],
+      "PropertyId": 7748762,
+      "Location": {
+        "Latitude": 33.7597475,
+        "Longitude": -117.9823307
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        257722111
+      ],
+      "PropertyId": 7954813,
+      "Location": {
+        "Latitude": 33.7591282,
+        "Longitude": -117.9769355
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        264632171
+      ],
+      "PropertyId": 8068382,
+      "Location": {
+        "Latitude": 33.467491,
+        "Longitude": -117.697529
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        199736271,
+        255488131
+      ],
+      "PropertyId": 8162518,
+      "Location": {
+        "Latitude": 33.7595341,
+        "Longitude": -117.9173307
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        262918531
+      ],
+      "PropertyId": 8295160,
+      "Location": {
+        "Latitude": 33.775494,
+        "Longitude": -117.834969
+      },
+      "Attributes": 5
+    },
+    {
+      "LeaseDealIds": [
+        236900741
+      ],
+      "PropertyId": 8380683,
+      "Location": {
+        "Latitude": 33.54802,
+        "Longitude": -117.799842
+      },
+      "Attributes": 1
+    },
+    {
+      "LeaseDealIds": [
+        208867791
+      ],
+      "PropertyId": 9183742,
+      "Location": {
+        "Latitude": 33.7486186,
+        "Longitude": -117.8859596
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        179380401
+      ],
+      "PropertyId": 9514436,
+      "Location": {
+        "Latitude": 33.6548936,
+        "Longitude": -117.9876956
+      },
+      "Attributes": 4
+    },
+    {
+      "LeaseDealIds": [
+        268759061
+      ],
+      "PropertyId": 9978867,
+      "Location": {
+        "Latitude": 33.7449635,
+        "Longitude": -117.9829194
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        202418141
+      ],
+      "PropertyId": 10706737,
+      "Location": {
+        "Latitude": 33.6840187,
+        "Longitude": -117.9545093
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        180887271
+      ],
+      "PropertyId": 11197759,
+      "Location": {
+        "Latitude": 33.5516929,
+        "Longitude": -117.597017
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        180887321,
+        180887331,
+        279003151,
+        279003241
+      ],
+      "PropertyId": 11197766,
+      "Location": {
+        "Latitude": 33.552608,
+        "Longitude": -117.5964207
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        276187241,
+        276187311,
+        279593811
+      ],
+      "PropertyId": 12790200,
+      "Location": {
+        "Latitude": 33.6589281,
+        "Longitude": -117.9991893
+      },
+      "Attributes": 0
+    },
+    {
+      "LeaseDealIds": [
+        272442621
+      ],
+      "PropertyId": 18899204,
+      "Location": {
+        "Latitude": 33.848185,
+        "Longitude": -117.997264
+      },
+      "Attributes": 0
+    }
+  ]
+}

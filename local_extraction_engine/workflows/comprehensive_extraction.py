@@ -27,7 +27,7 @@ Output Files:
 import asyncio
 import logging
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Dict, List, Any, Optional
 import hashlib
@@ -89,9 +89,25 @@ class ComprehensiveExtractionWorkflow:
         }
     
     def _get_default_config(self) -> Dict:
-        """Get default configuration"""
+        """Get default configuration with dynamic lease expiration (from today onwards)"""
+        # Calculate lease expiration dates - minimum today, maximum 2 years from today
+        today = datetime.now()
+        min_expiration = today  # Today's date
+        max_expiration = today + timedelta(days=730)  # 2 years from today
+        
         return {
-            "search_criteria": {},  # Must be provided by user
+            "search_criteria": {
+                "Lease": {
+                    "LeaseDeal": {
+                        "ExcludeSuppressedLeaseComp": True,
+                        "LeaseExpirationDate": {
+                            "Minimum": min_expiration.strftime("%Y/%m/%d"),
+                            "Maximum": max_expiration.strftime("%Y/%m/%d")
+                        }
+                        # SpaceUses and BoundingBox should be set by user via helper methods
+                    }
+                }
+            },
             "processing": {
                 "max_properties": None,
                 "rate_limit_delay": 1.0
@@ -588,6 +604,217 @@ class ComprehensiveExtractionWorkflow:
             json.dump(checkpoint_stats, f, indent=2, ensure_ascii=False, default=str)
         
         self.logger.info(f"Raw data checkpoint saved successfully: {len(self.raw_data.get('properties', []))} properties, {len(self.raw_data.get('lease_deals', []))} lease deals")
+    
+    @staticmethod
+    def get_available_space_uses() -> Dict[int, str]:
+        """
+        Get available space use options for search criteria
+        
+        Returns:
+            Dictionary mapping space use IDs to names
+        """
+        try:
+            lookup_file = Path(__file__).parent.parent / "core" / "filters" / "lookup_values.json"
+            with open(lookup_file, 'r') as f:
+                data = json.load(f)
+            
+            # Access SpaceUses from Items structure
+            space_uses_data = data["Items"]["SpaceUses"]
+            
+            # Convert string keys to integers
+            space_uses = {}
+            for key, value in space_uses_data.items():
+                space_uses[int(key)] = value
+            return space_uses
+            
+        except Exception as e:
+            logging.getLogger(__name__).error(f"Failed to load space uses data: {str(e)}")
+            # Fallback to hardcoded values (actual CoStar SpaceUses)
+            return {
+                1: "Office",
+                2: "Office/Medical",
+                3: "Office/Retail", 
+                4: "Medical",
+                5: "Retail",
+                6: "Flex",
+                7: "Industrial"
+            }
+    
+    @staticmethod
+    def get_available_markets() -> List[Dict[str, Any]]:
+        """
+        Get available market options with bounding boxes
+        
+        Returns:
+            List of market dictionaries with MarketId, Name, and BoundingBox
+        """
+        try:
+            markets_file = Path(__file__).parent.parent / "core" / "filters" / "markets.json"
+            with open(markets_file, 'r') as f:
+                data = json.load(f)
+            return data["Items"]
+        except Exception as e:
+            logging.getLogger(__name__).error(f"Failed to load markets data: {str(e)}")
+            return []
+    
+    @staticmethod
+    def create_search_criteria(market_name: str, space_uses: List[int], 
+                             min_years_out: int = 0, max_years_out: int = 2) -> Dict:
+        """
+        Create search criteria with user-selected market and space uses
+        
+        Args:
+            market_name: Name of the market (e.g., "Orange County (California)")
+            space_uses: List of space use IDs (e.g., [1, 7] for Office and Industrial)
+            min_years_out: Minimum years from today for lease expiration (default: 0 = today)
+            max_years_out: Maximum years from today for lease expiration (default: 2)
+            
+        Returns:
+            Complete search criteria dictionary
+        """
+        # Find market by name
+        markets = ComprehensiveExtractionWorkflow.get_available_markets()
+        selected_market = None
+        for market in markets:
+            if market["Name"] == market_name:
+                selected_market = market
+                break
+        
+        if not selected_market:
+            raise ValueError(f"Market '{market_name}' not found. Available markets: {[m['Name'] for m in markets[:5]]}...")
+        
+        # Calculate dynamic lease expiration dates
+        today = datetime.now()
+        min_expiration = today + timedelta(days=365 * min_years_out)  # 0 years = today
+        max_expiration = today + timedelta(days=365 * max_years_out)
+        
+        return {
+            "Lease": {
+                "LeaseDeal": {
+                    "ExcludeSuppressedLeaseComp": True,
+                    "SpaceUses": space_uses,
+                    "LeaseExpirationDate": {
+                        "Minimum": min_expiration.strftime("%Y/%m/%d"),
+                        "Maximum": max_expiration.strftime("%Y/%m/%d")
+                    }
+                }
+            },
+            "BoundingBox": selected_market["BoundingBox"]
+        }
+    
+    @staticmethod
+    def print_available_options():
+        """
+        Print available space uses and markets for user reference
+        """
+        print("\n" + "="*60)
+        print("AVAILABLE SEARCH OPTIONS")
+        print("="*60)
+        
+        # Print space uses
+        print("\n📋 SPACE USES:")
+        space_uses = ComprehensiveExtractionWorkflow.get_available_space_uses()
+        for space_id, name in space_uses.items():
+            print(f"   {space_id}: {name}")
+        
+        # Print sample markets
+        print("\n🌎 MARKETS (sample - use get_available_markets() for full list):")
+        markets = ComprehensiveExtractionWorkflow.get_available_markets()
+        sample_markets = markets[:10]  # Show first 10 as examples
+        for market in sample_markets:
+            print(f"   {market['MarketId']}: {market['Name']}")
+        
+        print(f"\n   ... and {len(markets) - 10} more markets")
+        print("\n💡 USAGE EXAMPLE:")
+        print("   criteria = ComprehensiveExtractionWorkflow.create_search_criteria(")
+        print("       market_name='Orange County (California)',")
+        print("       space_uses=[1, 7],  # Office and Industrial")
+        print("       min_years_out=0,    # Leases expiring from today onwards (default)")
+        print("       max_years_out=2     # Leases expiring up to 2 years from today (default)")
+        print("   )")
+        print("="*60)
+    
+    @staticmethod
+    def get_lookup_values() -> Dict[str, Any]:
+        """
+        Get all lookup values from the filters folder
+        
+        Returns:
+            Dictionary containing all lookup/enum values from Items
+        """
+        try:
+            lookup_file = Path(__file__).parent.parent / "core" / "filters" / "lookup_values.json"
+            with open(lookup_file, 'r') as f:
+                data = json.load(f)
+                return data.get("Items", {})
+        except Exception as e:
+            logging.getLogger(__name__).error(f"Failed to load lookup values: {str(e)}")
+            return {}
+    
+    @staticmethod
+    def get_available_lease_types() -> Dict[int, str]:
+        """Get available lease types (if available in lookup_values)"""
+        lookup_data = ComprehensiveExtractionWorkflow.get_lookup_values()
+        lease_types = {}
+        # Check if LeaseTypes exists in the actual lookup_values structure
+        if "LeaseTypes" in lookup_data:
+            for key, value in lookup_data["LeaseTypes"].items():
+                lease_types[int(key)] = value
+        return lease_types
+    
+    @staticmethod
+    def get_available_lookup_categories() -> List[str]:
+        """Get all available lookup categories from lookup_values"""
+        lookup_data = ComprehensiveExtractionWorkflow.get_lookup_values()
+        return list(lookup_data.keys())
+    
+    @staticmethod
+    def print_all_lookup_options():
+        """
+        Print comprehensive list of all available lookup options
+        """
+        print("\n" + "="*70)
+        print("COMPREHENSIVE LOOKUP OPTIONS")
+        print("="*70)
+        
+        lookup_data = ComprehensiveExtractionWorkflow.get_lookup_values()
+        
+        # Space Uses (always show this as it's most important)
+        print("\n📋 SPACE USES:")
+        space_uses = ComprehensiveExtractionWorkflow.get_available_space_uses()
+        for key, value in space_uses.items():
+            print(f"   {key}: {value}")
+        
+        # Show sample of other available categories
+        categories_shown = 0
+        for category, values in lookup_data.items():
+            if category == "SpaceUses":  # Already shown above
+                continue
+            if categories_shown >= 3:  # Limit to avoid overwhelming output
+                break
+            if isinstance(values, dict) and len(values) > 0:
+                print(f"\n📂 {category.upper()}:")
+                # Show first 5 items from each category
+                for i, (key, value) in enumerate(values.items()):
+                    if i >= 5:
+                        print(f"   ... and {len(values) - 5} more")
+                        break
+                    print(f"   {key}: {value}")
+                categories_shown += 1
+        
+        # Show sample markets
+        print("\n🌎 MARKETS (sample):")
+        markets = ComprehensiveExtractionWorkflow.get_available_markets()
+        for market in markets[:5]:
+            print(f"   {market['MarketId']}: {market['Name']}")
+        print(f"   ... and {len(markets) - 5} more markets")
+        
+        # Show all available categories
+        all_categories = ComprehensiveExtractionWorkflow.get_available_lookup_categories()
+        print(f"\n💡 AVAILABLE LOOKUP CATEGORIES ({len(all_categories)} total):")
+        print(f"   {', '.join(all_categories[:10])}...")
+        
+        print("="*70)
     
     async def save_extraction_results(self, output_dir: str):
         """Save extraction results to JSON files for database import"""

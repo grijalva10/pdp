@@ -1,0 +1,70 @@
+[
+  {
+    "BuildingType": "Office ",
+    "Name": "Mina Design School",
+    "PhoneNumber": null,
+    "PhoneNumberRaw": null,
+    "IsTelephonePreferenceService": null,
+    "TelephonePreferenceService": "No",
+    "ContactName": null,
+    "ContactPhoneNumber": null,
+    "ContactPhoneNumberRaw": null,
+    "AreaPerEmployee": null,
+    "LocationType": "Single Location",
+    "OfficeType": 5,
+    "YearEstablished": null,
+    "EmployeeCount": {
+      "Display": "0",
+      "Raw": 0
+    },
+    "SIC": {
+      "Summary": null,
+      "Code": null,
+      "CodeVersion": null,
+      "Text": null,
+      "Id": null
+    },
+    "NAICS": {
+      "Summary": null,
+      "Code": null,
+      "CodeVersion": null,
+      "Text": null,
+      "Id": null
+    },
+    "Company": {
+      "Industry": "Professional, Scientific, and Technical Services",
+      "IndustryType": 12,
+      "CompanyType": "Private",
+      "CompanyTypeId": 1,
+      "Stock": null,
+      "Territory": null,
+      "AreaType": 0,
+      "Structure": null,
+      "OrganizationType": 0,
+      "Headquartered": "Irvine, CA",
+      "YearEstablished": null,
+      "LocationCount": {
+        "Display": "1",
+        "Raw": 1
+      },
+      "EmployeeCount": null,
+      "TotalAreaOccupied": {
+        "AlternateDisplay": "1,388",
+        "Display": "1,388 SF",
+        "Value": "1,388",
+        "Code": "[sft_i]",
+        "Raw": 1388
+      },
+      "AverageAreaOccupied": {
+        "AlternateDisplay": "1,388",
+        "Display": "1,388 SF",
+        "Value": "1,388",
+        "Code": "[sft_i]",
+        "Raw": 1388
+      }
+    },
+    "lease_deal_id": 257697771,
+    "property_id": 30549,
+    "extraction_timestamp": "2025-09-01T11:55:00.577420"
+  }
+]
