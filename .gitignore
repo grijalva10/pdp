@@ -127,3 +127,8 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Local Extraction Engine - Generated Data
+local_extraction_engine/output/
+local_extraction_engine/reports/
+local_extraction_engine/logs/

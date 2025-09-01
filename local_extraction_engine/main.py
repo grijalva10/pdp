@@ -43,7 +43,6 @@ from core.session_manager import CoStarSessionManager
 from core.costar_client import CoStarAPIClient
 from workflows.comprehensive_extraction import ComprehensiveExtractionWorkflow
 from data_processors.normalizer import DataNormalizer
-from data_processors.market_intelligence import MarketIntelligenceProcessor
 from supabase_sync.uploader import SupabaseUploader
 from config.settings_manager import SettingsManager, create_settings_from_args
 
@@ -146,10 +145,6 @@ class DailyOrchestrator:
             },
             "processing": {
                 "max_properties": None,
-                "include_financial_data": True,
-                "include_market_conditions": True,
-                "deduplicate_companies": True,
-                "calculate_intelligence_metrics": True,
                 "rate_limit_delay": 1.0
             },
             "output": {
@@ -207,28 +202,22 @@ class DailyOrchestrator:
     
     async def run_comprehensive_extraction(self):
         """
-        Comprehensive CoStar data extraction for marketing intelligence:
+        Comprehensive CoStar data extraction (raw data focus):
         
         1. Authenticate with CoStar
         2. Execute comprehensive extraction workflow:
-           - Search lease deals in target geography (2,500+ deals in Orange County)
-           - Extract complete property, tenant, contact, and financial data
-           - Enhance with GraphQL intelligence (buyer/seller, income/expenses, market conditions)
-        3. Process marketing intelligence:
-           - Deduplicate companies and contacts
-           - Analyze landlord and tenant profiles
-           - Identify investment funds and portfolios
-           - Calculate opportunity scores and targeting priorities
-        4. Export database-ready JSON files:
+           - Search lease deals in target geography using REST endpoints
+           - Extract property, tenant, contact data via REST API calls
+           - Basic normalization and relationship mapping
+        3. Export database-ready JSON files:
            - companies.json, contacts.json, properties.json
-           - lease_deals.json, market_intelligence.json, relationships.json
-        5. Generate comprehensive market intelligence report
+           - lease_deals.json, relationships.json
+        4. Generate extraction summary report
         
         Business Value:
-        - Complete marketing database for landlord/tenant targeting
-        - Investment fund tracking and relationship mapping
-        - Financial performance analysis and benchmarking
-        - Market timing and opportunity identification
+        - Clean, structured data for downstream processing
+        - Database-ready format for import/analysis
+        - Separation of concerns: extraction now, processing later
         """
         return await self._run_workflow("comprehensive_extraction")
     
@@ -240,8 +229,6 @@ class DailyOrchestrator:
             
             # Initialize components based on workflow type
             if workflow_type == "comprehensive_extraction":
-                self.intelligence_processor = MarketIntelligenceProcessor()
-                
                 if self.simulation:
                     workflow_results = await self._execute_comprehensive_simulation()
                 else:
@@ -250,23 +237,14 @@ class DailyOrchestrator:
                         lambda tab: self._execute_comprehensive_workflow(tab)
                     )
                 
-                # Process marketing intelligence
-                if workflow_results:
-                    intelligence_results = self.intelligence_processor.process_comprehensive_data(workflow_results)
-                    self.execution_stats["intelligence_results"] = intelligence_results
+                # Save comprehensive extraction results
+                if workflow_results and self.save_local:
+                    output_dir = f"output/comprehensive_extraction_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
                     
-                    # Save comprehensive extraction results
-                    if self.save_local:
-                        output_dir = f"output/comprehensive_extraction_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
-                        
-                        # Save extraction data
-                        workflow_output_dir = await self._save_comprehensive_data(workflow_results, output_dir)
-                        
-                        # Save intelligence data  
-                        intelligence_output_dir = self.intelligence_processor.save_intelligence_data(output_dir + "/intelligence")
-                        
-                        self.logger.info(f"Comprehensive extraction saved to {workflow_output_dir}")
-                        self.logger.info(f"Market intelligence saved to {intelligence_output_dir}")
+                    # Save extraction data
+                    workflow_output_dir = await self._save_comprehensive_data(workflow_results, output_dir)
+                    
+                    self.logger.info(f"Comprehensive extraction saved to {workflow_output_dir}")
                 
             else:  # Default to lease_expiration workflow
                 self.normalizer = DataNormalizer()
@@ -298,11 +276,12 @@ class DailyOrchestrator:
             
             self.execution_stats["workflow_results"] = workflow_results
             
-            # Generate summary report
-            self._generate_workflow_report(workflow_type)
-            
+            # Mark as successful before generating report
             self.execution_stats["success"] = True
             self.execution_stats["end_time"] = datetime.now()
+            
+            # Generate summary report
+            self._generate_workflow_report(workflow_type)
             
             self.logger.info(f"=== {workflow_name} Workflow Completed Successfully ===")
             
@@ -539,17 +518,7 @@ class DailyOrchestrator:
                 ""
             ])
         
-        # Intelligence processing statistics
-        if self.execution_stats.get("intelligence_results"):
-            intel_stats = self.execution_stats["intelligence_results"].get("processing_stats", {})
-            report_lines.extend([
-                "MARKET INTELLIGENCE RESULTS:",
-                f"  Companies Analyzed: {intel_stats.get('companies_analyzed', 0)}",
-                f"  Contacts Classified: {intel_stats.get('contacts_classified', 0)}",
-                f"  Opportunities Identified: {intel_stats.get('opportunities_identified', 0)}",
-                f"  Portfolios Analyzed: {intel_stats.get('portfolios_analyzed', 0)}",
-                ""
-            ])
+        # Raw data extraction only - no additional intelligence processing
         
         # Overall status
         status = "SUCCESS" if self.execution_stats["success"] else "FAILED"
@@ -738,7 +707,6 @@ async def main():
     comp_ext_parser.add_argument('--geography', type=str, default='orange_county', help='Geographic area (default: orange_county)')
     comp_ext_parser.add_argument('--property-types', type=str, default='office,industrial', help='Property types to extract (default: office,industrial)')
     comp_ext_parser.add_argument('--max-properties', type=int, help='Limit properties for testing (default: no limit)')
-    comp_ext_parser.add_argument('--include-financials', action='store_true', default=True, help='Include financial/market intelligence (default: true)')
     comp_ext_parser.add_argument('--simulation', action='store_true', help='Run in simulation mode for testing')
     comp_ext_parser.add_argument('--save-local', action='store_true', default=True, help='Save results locally (default: true)')
     
@@ -802,10 +770,6 @@ async def main():
                 },
                 "processing": {
                     "max_properties": args.max_properties,
-                    "include_financial_data": args.include_financials,
-                    "include_market_conditions": True,
-                    "deduplicate_companies": True,
-                    "calculate_intelligence_metrics": True,
                     "rate_limit_delay": 1.0
                 },
                 "output": {
