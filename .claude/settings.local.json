@@ -26,7 +26,8 @@
       "Bash(.venvScriptspython.exe -c \"from costar_intelligence import CoStarIntelligenceCollector; print(''Import successful!'')\")",
       "Bash(cat:*)",
       "Bash(./venv/Scripts/python.exe -c \"from local_extraction_engine.core.costar_client import CoStarAPIClient; print(''CoStar client imports successfully!'')\")",
-      "WebSearch"
+      "WebSearch",
+      "Bash(./venv/Scripts/python.exe -c \"from pydoll.protocol.network.types import Cookie, CookieParam; import inspect; print(''=== Cookie type ===''); print(Cookie.__doc__); print(''\\n=== CookieParam type ===''); print(CookieParam.__doc__); print(''\\n=== Cookie fields ===''); if hasattr(Cookie, ''__annotations__''): [print(f''{name}: {type_}'') for name, type_ in Cookie.__annotations__.items()]\")"
     ],
     "deny": [],
     "ask": []

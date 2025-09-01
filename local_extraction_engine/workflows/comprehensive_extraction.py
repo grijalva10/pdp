@@ -31,6 +31,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Dict, List, Any, Optional
 import hashlib
+import threading
 
 class ComprehensiveExtractionWorkflow:
     """
@@ -87,6 +88,9 @@ class ComprehensiveExtractionWorkflow:
             "api_calls_made": 0,
             "errors": []
         }
+        
+        # Thread-safe statistics updates
+        self._stats_lock = threading.Lock()
     
     def _get_default_config(self) -> Dict:
         """Get default configuration with dynamic lease expiration (from today onwards)"""
@@ -110,7 +114,8 @@ class ComprehensiveExtractionWorkflow:
             },
             "processing": {
                 "max_properties": None,
-                "rate_limit_delay": 1.0
+                "rate_limit_delay": 1.0,
+                "max_concurrent_requests": 10
             },
             "output": {
                 "save_raw_data": True,
@@ -269,6 +274,41 @@ class ComprehensiveExtractionWorkflow:
             else:
                 print("Please enter 'y' for yes or 'n' for no.")
     
+    async def _extract_single_lease_deal(self, semaphore, lease_deal_id, property_id, index, total):
+        """
+        Extract single lease deal with semaphore control
+        
+        Args:
+            semaphore: Asyncio semaphore for concurrency control
+            lease_deal_id: CoStar lease deal ID
+            property_id: Associated property ID
+            index: Current item index (for logging)
+            total: Total number of items (for logging)
+        """
+        async with semaphore:
+            try:
+                self.logger.info(f"Processing lease deal {index}/{total}: {lease_deal_id}")
+                
+                lease_deal_data = await self.api_client.get_lease_deal_info(lease_deal_id)
+                if lease_deal_data:
+                    lease_deal_data["lease_deal_id"] = lease_deal_id
+                    lease_deal_data["property_id"] = property_id
+                    lease_deal_data["extraction_timestamp"] = datetime.now().isoformat()
+                    self.raw_data["lease_deals"].append(lease_deal_data)
+                
+                # Rate limiting
+                await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
+                with self._stats_lock:
+                    self.stats["api_calls_made"] += 1
+                
+            except Exception as e:
+                self.logger.error(f"Failed to extract lease deal {lease_deal_id}: {str(e)}")
+                self.stats["errors"].append({
+                    "error": str(e),
+                    "lease_deal_id": lease_deal_id,
+                    "phase": "phase_2_lease_deals"
+                })
+
     async def _phase_2_extract_lease_deals(self):
         """Phase 2: Extract lease deal details"""
         self.logger.info("Phase 2: Extracting lease deal details...")
@@ -287,38 +327,28 @@ class ComprehensiveExtractionWorkflow:
             for lease_deal_id in lease_deal_ids:
                 all_lease_deal_ids.append((lease_deal_id, item["PropertyId"]))
         
-        # Extract lease deal details
-        for i, (lease_deal_id, property_id) in enumerate(all_lease_deal_ids, 1):
-            try:
-                self.logger.info(f"Processing lease deal {i}/{len(all_lease_deal_ids)}: {lease_deal_id}")
-                
-                lease_deal_data = await self.api_client.get_lease_deal_info(lease_deal_id)
-                if lease_deal_data:
-                    lease_deal_data["lease_deal_id"] = lease_deal_id
-                    lease_deal_data["property_id"] = property_id
-                    lease_deal_data["extraction_timestamp"] = datetime.now().isoformat()
-                    self.raw_data["lease_deals"].append(lease_deal_data)
-                
-                # Rate limiting
-                await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
-                self.stats["api_calls_made"] += 1
-                
-            except Exception as e:
-                self.logger.error(f"Failed to extract lease deal {lease_deal_id}: {str(e)}")
-                self.stats["errors"].append({
-                    "error": str(e),
-                    "lease_deal_id": lease_deal_id,
-                    "phase": "phase_2_lease_deals"
-                })
+        # Extract lease deal details concurrently
+        semaphore = asyncio.Semaphore(self.config["processing"]["max_concurrent_requests"])
+        tasks = [
+            self._extract_single_lease_deal(semaphore, lease_deal_id, property_id, i, len(all_lease_deal_ids))
+            for i, (lease_deal_id, property_id) in enumerate(all_lease_deal_ids, 1)
+        ]
+        await asyncio.gather(*tasks, return_exceptions=True)
     
-    async def _phase_3_extract_tenants(self):
-        """Phase 3: Extract tenant information for each lease deal"""
-        self.logger.info("Phase 3: Extracting tenant information...")
+    async def _extract_single_tenant(self, semaphore, lease_deal, index, total):
+        """
+        Extract single tenant information with semaphore control
         
-        for i, lease_deal in enumerate(self.raw_data["lease_deals"], 1):
+        Args:
+            semaphore: Asyncio semaphore for concurrency control
+            lease_deal: Lease deal data dictionary
+            index: Current item index (for logging)
+            total: Total number of items (for logging)
+        """
+        async with semaphore:
             try:
                 lease_deal_id = lease_deal.get("lease_deal_id")
-                self.logger.info(f"Processing tenant data {i}/{len(self.raw_data['lease_deals'])}: {lease_deal_id}")
+                self.logger.info(f"Processing tenant data {index}/{total}: {lease_deal_id}")
                 
                 tenant_info = await self.api_client.get_lease_deal_tenant(lease_deal_id)
                 if tenant_info:
@@ -329,24 +359,44 @@ class ComprehensiveExtractionWorkflow:
                 
                 # Rate limiting
                 await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
-                self.stats["api_calls_made"] += 1
+                with self._stats_lock:
+                    self.stats["api_calls_made"] += 1
                 
             except Exception as e:
+                lease_deal_id = lease_deal.get("lease_deal_id")
                 self.logger.error(f"Failed to extract tenant data for lease deal {lease_deal_id}: {str(e)}")
                 self.stats["errors"].append({
                     "error": str(e),
                     "lease_deal_id": lease_deal_id,
                     "phase": "phase_3_tenants"
                 })
-    
-    async def _phase_4_extract_contacts(self):
-        """Phase 4: Extract contact information for each lease deal"""
-        self.logger.info("Phase 4: Extracting contact information...")
+
+    async def _phase_3_extract_tenants(self):
+        """Phase 3: Extract tenant information for each lease deal"""
+        self.logger.info("Phase 3: Extracting tenant information...")
         
-        for i, lease_deal in enumerate(self.raw_data["lease_deals"], 1):
+        # Extract tenant information concurrently
+        semaphore = asyncio.Semaphore(self.config["processing"]["max_concurrent_requests"])
+        tasks = [
+            self._extract_single_tenant(semaphore, lease_deal, i, len(self.raw_data["lease_deals"]))
+            for i, lease_deal in enumerate(self.raw_data["lease_deals"], 1)
+        ]
+        await asyncio.gather(*tasks, return_exceptions=True)
+    
+    async def _extract_single_contact(self, semaphore, lease_deal, index, total):
+        """
+        Extract single contact information with semaphore control
+        
+        Args:
+            semaphore: Asyncio semaphore for concurrency control
+            lease_deal: Lease deal data dictionary
+            index: Current item index (for logging)
+            total: Total number of items (for logging)
+        """
+        async with semaphore:
             try:
                 lease_deal_id = lease_deal.get("lease_deal_id")
-                self.logger.info(f"Processing contact data {i}/{len(self.raw_data['lease_deals'])}: {lease_deal_id}")
+                self.logger.info(f"Processing contact data {index}/{total}: {lease_deal_id}")
                 
                 contact_info = await self.api_client.get_lease_deal_contacts(lease_deal_id)
                 if contact_info:
@@ -357,16 +407,64 @@ class ComprehensiveExtractionWorkflow:
                 
                 # Rate limiting
                 await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
-                self.stats["api_calls_made"] += 1
+                with self._stats_lock:
+                    self.stats["api_calls_made"] += 1
                 
             except Exception as e:
+                lease_deal_id = lease_deal.get("lease_deal_id")
                 self.logger.error(f"Failed to extract contact data for lease deal {lease_deal_id}: {str(e)}")
                 self.stats["errors"].append({
                     "error": str(e),
                     "lease_deal_id": lease_deal_id,
                     "phase": "phase_4_contacts"
                 })
+
+    async def _phase_4_extract_contacts(self):
+        """Phase 4: Extract contact information for each lease deal"""
+        self.logger.info("Phase 4: Extracting contact information...")
+        
+        # Extract contact information concurrently
+        semaphore = asyncio.Semaphore(self.config["processing"]["max_concurrent_requests"])
+        tasks = [
+            self._extract_single_contact(semaphore, lease_deal, i, len(self.raw_data["lease_deals"]))
+            for i, lease_deal in enumerate(self.raw_data["lease_deals"], 1)
+        ]
+        await asyncio.gather(*tasks, return_exceptions=True)
     
+    async def _extract_single_property(self, semaphore, property_id, index, total):
+        """
+        Extract single property details with semaphore control
+        
+        Args:
+            semaphore: Asyncio semaphore for concurrency control
+            property_id: CoStar property ID
+            index: Current item index (for logging)
+            total: Total number of items (for logging)
+        """
+        async with semaphore:
+            try:
+                self.logger.info(f"Processing property {index}/{total}: {property_id}")
+                
+                property_data = await self.api_client.get_property_details(property_id)
+                if property_data:
+                    property_data["property_id"] = property_id
+                    property_data["extraction_timestamp"] = datetime.now().isoformat()
+                    self.raw_data["properties"].append(property_data)
+                
+                # Rate limiting
+                await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
+                with self._stats_lock:
+                    self.stats["api_calls_made"] += 1
+                    self.stats["properties_processed"] += 1
+                
+            except Exception as e:
+                self.logger.error(f"Failed to extract property {property_id}: {str(e)}")
+                self.stats["errors"].append({
+                    "error": str(e),
+                    "property_id": property_id,
+                    "phase": "phase_5_properties"
+                })
+
     async def _phase_5_extract_properties(self):
         """Phase 5: Extract property details"""
         self.logger.info("Phase 5: Extracting property details...")
@@ -378,28 +476,13 @@ class ComprehensiveExtractionWorkflow:
             if property_id:
                 property_ids.add(property_id)
         
-        for i, property_id in enumerate(property_ids, 1):
-            try:
-                self.logger.info(f"Processing property {i}/{len(property_ids)}: {property_id}")
-                
-                property_data = await self.api_client.get_property_details(property_id)
-                if property_data:
-                    property_data["property_id"] = property_id
-                    property_data["extraction_timestamp"] = datetime.now().isoformat()
-                    self.raw_data["properties"].append(property_data)
-                
-                # Rate limiting
-                await asyncio.sleep(self.config["processing"]["rate_limit_delay"])
-                self.stats["api_calls_made"] += 1
-                self.stats["properties_processed"] += 1
-                
-            except Exception as e:
-                self.logger.error(f"Failed to extract property {property_id}: {str(e)}")
-                self.stats["errors"].append({
-                    "error": str(e),
-                    "property_id": property_id,
-                    "phase": "phase_5_properties"
-                })
+        # Extract property details concurrently
+        semaphore = asyncio.Semaphore(self.config["processing"]["max_concurrent_requests"])
+        tasks = [
+            self._extract_single_property(semaphore, property_id, i, len(property_ids))
+            for i, property_id in enumerate(property_ids, 1)
+        ]
+        await asyncio.gather(*tasks, return_exceptions=True)
     
     async def _phase_6_process_data(self):
         """Phase 6: Normalize data and create basic relationships"""
