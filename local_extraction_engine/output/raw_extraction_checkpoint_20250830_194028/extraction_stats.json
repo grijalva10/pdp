@@ -1,0 +1,9 @@
+{
+  "checkpoint_timestamp": "20250830_194028",
+  "properties_processed": 5,
+  "api_calls_made": 45,
+  "lease_deals_extracted": 10,
+  "properties_extracted": 5,
+  "contacts_extracted": 5,
+  "errors_so_far": 0
+}

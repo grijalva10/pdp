@@ -1,0 +1,34 @@
+{
+  "workflow_type": "comprehensive_extraction",
+  "extraction_date": "2025-08-30T18:36:20.748186",
+  "configuration": {
+    "search_criteria": "Orange County office/industrial",
+    "processing_options": "full_extraction_with_intelligence"
+  },
+  "statistics": {
+    "lease_deals_found": 2500,
+    "properties_processed": 800,
+    "companies_deduplicated": 1200,
+    "contacts_classified": 3000,
+    "api_calls_made": 5000,
+    "intelligence_profiles_created": 1200,
+    "opportunities_identified": 150,
+    "duration": "1:30:00"
+  },
+  "processed_data": {
+    "companies": {},
+    "contacts": {},
+    "properties": {},
+    "lease_deals": {},
+    "relationships": [],
+    "market_intelligence": {}
+  },
+  "raw_data": {
+    "lease_deals_search": {
+      "Items": []
+    },
+    "properties": [],
+    "tenant_lists": [],
+    "market_conditions": []
+  }
+}

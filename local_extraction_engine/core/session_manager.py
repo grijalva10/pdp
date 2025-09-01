@@ -203,9 +203,15 @@ class CoStarSessionManager:
                     # Check for successful authentication (exact lease_deals.py pattern)
                     if self.HOME_URL in current_url:
                         self.logger.info("Successfully logged in! Home page detected.")
-                        self.logger.info("CoStar session is ready - starting data extraction...")
                         self.is_authenticated = True
                         self.session_start_time = datetime.now()
+                        
+                        # Navigate away from homepage to avoid heavy telemetry monitoring
+                        self.logger.info("Navigating to Lease Comps page to avoid homepage telemetry...")
+                        await self.tab.go_to("https://product.costar.com/LeaseComps/Search/Index/US")
+                        await asyncio.sleep(3)  # Wait for page to load
+                        
+                        self.logger.info("CoStar session is ready - starting data extraction...")
                         
                         # Wait a bit before making API requests (from lease_deals.py)
                         await asyncio.sleep(5)

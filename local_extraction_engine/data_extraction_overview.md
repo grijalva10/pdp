@@ -4,6 +4,12 @@
 ### Service Purpose
 The Data Extraction Engine is the foundation of the FlowAI ecosystem - a PyDoll-based Python service that extracts strategic commercial real estate data from CoStar using authenticated QR scan access, then processes and loads it into Supabase for AI analysis.
 
+### Execution Control
+The engine implements a single execution gate to prevent accidental network calls during development:
+- **Environment Variable**: `ENABLE_EXECUTION` must be set to `"true"` for any network operations
+- **Default Behavior**: All workflows print "Execution disabled" and exit gracefully if gate is not enabled
+- **Safety**: Prevents unintended CoStar API calls during development and testing
+
 ### Core Constraints & Opportunities
 - **QR Authentication Required**: Only Jeff can extract data via phone QR scan
 - **PyDoll Browser Automation**: Uses authenticated browser sessions for data access
@@ -659,5 +665,151 @@ def validate_workflow_data_completeness(normalized_data):
 - **Session Persistence**: Extraction completion rate (>95%)
 - **Error Recovery**: Automatic retry success (>90%)
 - **Data Integrity**: Zero data corruption incidents
+
+---
+
+## v0 Lease Expiration Workflow
+
+### Strict POST Order Implementation
+The v0 lease expiration workflow follows a precise sequence of GraphQL operations for each property:
+
+1. **Tenants_Info** → Scan for lease expirations within target window
+2. **Filter Decision** → Only proceed if expirations found within timeframe
+3. **getPropertyInfo** → Core property profile + owner companies  
+4. **Lease_Info** → Available spaces data
+5. **CompaniesSearchWithData** → Enrich owner company details using IDs from step 3
+6. **CompanyContactsListResults** → Contact details (if contact keys available)
+
+### JSONL Output Schema
+The v0 workflow outputs data to local JSONL files with the following structure:
+
+#### properties.jsonl
+```json
+{
+  "property_id": 12345,
+  "property_type": "Office",
+  "property_subtype": "Office Building",
+  "building_area_total": 150000,
+  "year_built": 1995,
+  "percent_leased": 85.5,
+  "city": "Irvine",
+  "state": "CA",
+  "postal_code": "92618",
+  "country_code": "US",
+  "latitude": 33.6846,
+  "longitude": -117.8265,
+  "primary_photo_url": "https://...",
+  "for_lease": {...},
+  "for_sale": {...},
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### tenants.jsonl
+```json
+{
+  "tenant_id": 789,
+  "tenant_name": "Tech Corporation",
+  "industry": "Technology",
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### leases.jsonl
+```json
+{
+  "lease_id": "abc123def456",
+  "property_id": 12345,
+  "tenant_id": 789,
+  "space_id": null,
+  "expiration_date": "2025-12-31",
+  "area_occupied_raw": 15000,
+  "is_anchor": true,
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### spaces.jsonl
+```json
+{
+  "space_id": 456,
+  "property_id": 12345,
+  "suite": "200",
+  "floor": "2nd Floor",
+  "space_use": "Office",
+  "space_type": "Direct",
+  "available_area": 5000,
+  "contiguous_floor_area": 5000,
+  "building_contiguous": false,
+  "rent_range": "$28.00 - $32.00",
+  "lease_term": "5-10 Years",
+  "status": "Available",
+  "has_photo": true,
+  "has_floor_plan": true,
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### companies.jsonl
+```json
+{
+  "company_id": 101,
+  "company_key": "ABC-DEF-123",
+  "name": "Property Investment LLC",
+  "number_of_properties": 25,
+  "primary_property_type": "Office",
+  "territory": "Orange County",
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### contacts.jsonl
+```json
+{
+  "contact_id": "xyz789abc123",
+  "company_id": 101,
+  "full_name": "John Smith",
+  "title": "Property Manager",
+  "role": "Manager",
+  "email": "john.smith@example.com",
+  "phone_office": "(949) 555-0123",
+  "phone_mobile": "(949) 555-0124",
+  "address": "123 Main St",
+  "city": "Irvine",
+  "state": "CA",
+  "country": "US",
+  "website": "https://example.com",
+  "linkedin": "https://linkedin.com/in/johnsmith",
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+#### property_company_relationships.jsonl
+```json
+{
+  "property_id": 12345,
+  "company_id": 101,
+  "relationship_type": "trueOwner",
+  "source": "property_info",
+  "as_of": "2023-08-29T10:00:00"
+}
+```
+
+### processed_ids.txt
+Plain text file with one property_id per line after successful processing.
+
+### Usage Example
+```bash
+# Set execution gate
+export ENABLE_EXECUTION=true
+
+# Run v0 workflow
+python -m local_extraction_engine.main lease-expiration \
+  --seed-file ./data/seeds/property_ids.csv \
+  --months 24 \
+  --outdir ./data/output/2023-08-29/lease_expiration/
+```
+
+---
 
 This Data Extraction Engine creates the exclusive foundation that powers FlowAI's competitive advantage, ensuring Jeff's team has access to strategic market intelligence that drives the 22 revenue-generating workflows while maintaining the highest data quality and system reliability.

@@ -1,0 +1,2609 @@
+{
+    "SubmarketPropertyTypeReference": [
+        {
+            "PropertyTypeId": 1,
+            "Name": "Hospitality"
+        },
+        {
+            "PropertyTypeId": 2,
+            "Name": "Industrial"
+        },
+        {
+            "PropertyTypeId": 5,
+            "Name": "Office"
+        },
+        {
+            "PropertyTypeId": 6,
+            "Name": "Retail"
+        },
+        {
+            "PropertyTypeId": 11,
+            "Name": "Multifamily"
+        }
+    ],
+    "Items": [
+        {
+            "MarketId": 67,
+            "Name": "Albany/Schenectady/Troy",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.120365,
+                    "Longitude": -75.416932
+                },
+                "LowerRight": {
+                    "Latitude": 41.977978,
+                    "Longitude": -73.241391
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 68,
+            "Name": "Albuquerque",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.219799,
+                    "Longitude": -107.626511
+                },
+                "LowerRight": {
+                    "Latitude": 34.259672,
+                    "Longitude": -105.290121
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 69,
+            "Name": "Anchorage",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 63.485272,
+                    "Longitude": -153.006546
+                },
+                "LowerRight": {
+                    "Latitude": 60.733792,
+                    "Longitude": -146.42251
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 70,
+            "Name": "Asheville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.065903,
+                    "Longitude": -83.257552
+                },
+                "LowerRight": {
+                    "Latitude": 35.144452,
+                    "Longitude": -82.169063
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 1,
+            "Name": "Atlanta",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.617918,
+                    "Longitude": -85.386582
+                },
+                "LowerRight": {
+                    "Latitude": 32.45215,
+                    "Longitude": -83.226579
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 71,
+            "Name": "Augusta/Richmond County",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.976619,
+                    "Longitude": -82.649465
+                },
+                "LowerRight": {
+                    "Latitude": 32.803759,
+                    "Longitude": -81.186202
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 2,
+            "Name": "Austin",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.906179,
+                    "Longitude": -98.297578
+                },
+                "LowerRight": {
+                    "Latitude": 29.630709,
+                    "Longitude": -97.024462
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 72,
+            "Name": "Bakersfield",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.798402,
+                    "Longitude": -120.194153
+                },
+                "LowerRight": {
+                    "Latitude": 34.790365,
+                    "Longitude": -117.616196
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 3,
+            "Name": "Baltimore",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 39.722086,
+                    "Longitude": -77.311562
+                },
+                "LowerRight": {
+                    "Latitude": 38.712786,
+                    "Longitude": -75.747668
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 73,
+            "Name": "Baton Rouge",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 31.020012,
+                    "Longitude": -91.823072
+                },
+                "LowerRight": {
+                    "Latitude": 30.025336,
+                    "Longitude": -90.401247
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 74,
+            "Name": "Beaumont/Port Arthur",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.527053,
+                    "Longitude": -94.732465
+                },
+                "LowerRight": {
+                    "Latitude": 29.5604,
+                    "Longitude": -93.688212
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 62,
+            "Name": "Birmingham",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.260201,
+                    "Longitude": -88.207498
+                },
+                "LowerRight": {
+                    "Latitude": 32.480681,
+                    "Longitude": -85.737138
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 76,
+            "Name": "Boise City/Nampa",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.504453,
+                    "Longitude": -117.032565
+                },
+                "LowerRight": {
+                    "Latitude": 41.996012,
+                    "Longitude": -114.967225
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 4,
+            "Name": "Boston",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 43.572699,
+                    "Longitude": -72.30643
+                },
+                "LowerRight": {
+                    "Latitude": 41.481358,
+                    "Longitude": -70.525503
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 77,
+            "Name": "Bremerton/Silverdale",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 47.941508,
+                    "Longitude": -123.023385
+                },
+                "LowerRight": {
+                    "Latitude": 47.402957,
+                    "Longitude": -122.47023
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 78,
+            "Name": "Brownsville/Harlingen",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 26.411539,
+                    "Longitude": -97.862094
+                },
+                "LowerRight": {
+                    "Latitude": 25.837544,
+                    "Longitude": -97.144771
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 79,
+            "Name": "Buffalo/Niagara Falls",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 43.374839,
+                    "Longitude": -79.139858
+                },
+                "LowerRight": {
+                    "Latitude": 42.437916,
+                    "Longitude": -78.460361
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 80,
+            "Name": "Charleston WV",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.684134,
+                    "Longitude": -82.30603
+                },
+                "LowerRight": {
+                    "Latitude": 37.763311,
+                    "Longitude": -80.817424
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 81,
+            "Name": "Charleston/N Charleston",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.507172,
+                    "Longitude": -80.791967
+                },
+                "LowerRight": {
+                    "Latitude": 32.492668,
+                    "Longitude": -79.269172
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 5,
+            "Name": "Charlotte",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.122491,
+                    "Longitude": -81.987035
+                },
+                "LowerRight": {
+                    "Latitude": 34.457791,
+                    "Longitude": -79.848546
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 82,
+            "Name": "Chattanooga",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.567411,
+                    "Longitude": -85.873047
+                },
+                "LowerRight": {
+                    "Latitude": 34.581916,
+                    "Longitude": -84.942355
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 6,
+            "Name": "Chicago",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.669771,
+                    "Longitude": -89.86237
+                },
+                "LowerRight": {
+                    "Latitude": 40.736464,
+                    "Longitude": -86.929258
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 7,
+            "Name": "Cincinnati/Dayton",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 40.200082,
+                    "Longitude": -85.2987
+                },
+                "LowerRight": {
+                    "Latitude": 38.47302,
+                    "Longitude": -83.508098
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 8,
+            "Name": "Cleveland",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.977233,
+                    "Longitude": -82.903234
+                },
+                "LowerRight": {
+                    "Latitude": 40.424693,
+                    "Longitude": -80.519148
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 428,
+            "Name": "Coeur D'Alene",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 48.847428,
+                    "Longitude": -117.480141
+                },
+                "LowerRight": {
+                    "Latitude": 45.855206,
+                    "Longitude": -116.048739
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 66,
+            "Name": "Colorado Springs",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 39.129917,
+                    "Longitude": -105.330644
+                },
+                "LowerRight": {
+                    "Latitude": 38.519409,
+                    "Longitude": -104.0516
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 83,
+            "Name": "Columbia",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.614778,
+                    "Longitude": -82.010175
+                },
+                "LowerRight": {
+                    "Latitude": 33.466014,
+                    "Longitude": -80.284088
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 9,
+            "Name": "Columbus",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 40.712647,
+                    "Longitude": -83.653144
+                },
+                "LowerRight": {
+                    "Latitude": 39.468064,
+                    "Longitude": -82.182825
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 84,
+            "Name": "Columbus GA",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.224693,
+                    "Longitude": -85.696955
+                },
+                "LowerRight": {
+                    "Latitude": 32.061709,
+                    "Longitude": -84.286516
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 85,
+            "Name": "Corpus Christi",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 28.319235,
+                    "Longitude": -97.942689
+                },
+                "LowerRight": {
+                    "Latitude": 27.558353,
+                    "Longitude": -96.790199
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 10,
+            "Name": "Dallas/Ft Worth",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.495439,
+                    "Longitude": -98.068545
+                },
+                "LowerRight": {
+                    "Latitude": 32.00588,
+                    "Longitude": -95.306548
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 86,
+            "Name": "Davenport/Moline/Rock Island",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.782965,
+                    "Longitude": -91.114186
+                },
+                "LowerRight": {
+                    "Latitude": 41.063593,
+                    "Longitude": -89.856596
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 87,
+            "Name": "Deltona/Daytona Beach",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 29.427147,
+                    "Longitude": -81.680877
+                },
+                "LowerRight": {
+                    "Latitude": 28.613007,
+                    "Longitude": -80.732819
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 12,
+            "Name": "Denver",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.002055,
+                    "Longitude": -106.210173
+                },
+                "LowerRight": {
+                    "Latitude": 38.693089,
+                    "Longitude": -103.573307
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 88,
+            "Name": "Des Moines",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.863729,
+                    "Longitude": -94.744822
+                },
+                "LowerRight": {
+                    "Latitude": 41.156343,
+                    "Longitude": -93.327786
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 13,
+            "Name": "Detroit",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 43.326952,
+                    "Longitude": -84.288021
+                },
+                "LowerRight": {
+                    "Latitude": 41.723551,
+                    "Longitude": -82.418504
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 89,
+            "Name": "Duluth",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 48.631493,
+                    "Longitude": -93.097666
+                },
+                "LowerRight": {
+                    "Latitude": 46.157046,
+                    "Longitude": -91.55079
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 51,
+            "Name": "East Bay/Oakland",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.864245,
+                    "Longitude": -122.646422
+                },
+                "LowerRight": {
+                    "Latitude": 37.454387,
+                    "Longitude": -121.468633
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 90,
+            "Name": "El Paso",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 32.00234,
+                    "Longitude": -106.645547
+                },
+                "LowerRight": {
+                    "Latitude": 31.387152,
+                    "Longitude": -105.954329
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 91,
+            "Name": "Erie",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.269337,
+                    "Longitude": -80.519438
+                },
+                "LowerRight": {
+                    "Latitude": 41.849404,
+                    "Longitude": -79.610073
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 92,
+            "Name": "Evansville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.53352,
+                    "Longitude": -88.097892
+                },
+                "LowerRight": {
+                    "Latitude": 37.350613,
+                    "Longitude": -87.017424
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 93,
+            "Name": "Fayetteville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.266937,
+                    "Longitude": -79.458916
+                },
+                "LowerRight": {
+                    "Latitude": 34.83338,
+                    "Longitude": -78.494651
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 94,
+            "Name": "Fayetteville/Springdale/Rogers",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.76656,
+                    "Longitude": -94.618465
+                },
+                "LowerRight": {
+                    "Latitude": 35.750426,
+                    "Longitude": -93.44562
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 95,
+            "Name": "Fort Smith",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.774246,
+                    "Longitude": -95.132565
+                },
+                "LowerRight": {
+                    "Latitude": 34.506449,
+                    "Longitude": -93.695981
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 96,
+            "Name": "Fort Wayne",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.295364,
+                    "Longitude": -85.686603
+                },
+                "LowerRight": {
+                    "Latitude": 40.566806,
+                    "Longitude": -84.802912
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 65,
+            "Name": "Fresno",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.777987,
+                    "Longitude": -121.248647
+                },
+                "LowerRight": {
+                    "Latitude": 35.788678,
+                    "Longitude": -118.360587
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 97,
+            "Name": "Green Bay",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 45.378683,
+                    "Longitude": -88.739788
+                },
+                "LowerRight": {
+                    "Latitude": 43.891498,
+                    "Longitude": -87.375092
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 60,
+            "Name": "Greensboro/Winston-Salem",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.550631,
+                    "Longitude": -80.88218
+                },
+                "LowerRight": {
+                    "Latitude": 35.504327,
+                    "Longitude": -79.236747
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 53,
+            "Name": "Greenville/Spartanburg",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.21554,
+                    "Longitude": -82.980889
+                },
+                "LowerRight": {
+                    "Latitude": 34.20764,
+                    "Longitude": -81.366691
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 49,
+            "Name": "Hampton Roads",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.603174,
+                    "Longitude": -77.156072
+                },
+                "LowerRight": {
+                    "Latitude": 36.07142,
+                    "Longitude": -75.77266
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 24,
+            "Name": "Hartford",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.741133,
+                    "Longitude": -73.518065
+                },
+                "LowerRight": {
+                    "Latitude": 41.254797,
+                    "Longitude": -71.786994
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 98,
+            "Name": "Hawaii",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 22.232557,
+                    "Longitude": -159.787984
+                },
+                "LowerRight": {
+                    "Latitude": 18.910787,
+                    "Longitude": -154.806172
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 14,
+            "Name": "Houston",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.89098,
+                    "Longitude": -96.621727
+                },
+                "LowerRight": {
+                    "Latitude": 28.82436,
+                    "Longitude": -94.314906
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 99,
+            "Name": "Huntington/Ashland",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.849076,
+                    "Longitude": -83.167625
+                },
+                "LowerRight": {
+                    "Latitude": 37.842423,
+                    "Longitude": -82.047111
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 100,
+            "Name": "Huntsville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.999024,
+                    "Longitude": -87.277489
+                },
+                "LowerRight": {
+                    "Latitude": 34.475633,
+                    "Longitude": -86.255771
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 15,
+            "Name": "Indianapolis",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 40.379828,
+                    "Longitude": -87.014906
+                },
+                "LowerRight": {
+                    "Latitude": 39.048355,
+                    "Longitude": -85.200308
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 16,
+            "Name": "Inland Empire (California)",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.809097,
+                    "Longitude": -117.802874
+                },
+                "LowerRight": {
+                    "Latitude": 33.425889,
+                    "Longitude": -114.131212
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 142,
+            "Name": "Jackson",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 32.885554,
+                    "Longitude": -90.736825
+                },
+                "LowerRight": {
+                    "Latitude": 31.685139,
+                    "Longitude": -89.653052
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 17,
+            "Name": "Jacksonville (Florida)",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.82993,
+                    "Longitude": -82.459544
+                },
+                "LowerRight": {
+                    "Latitude": 29.622428,
+                    "Longitude": -81.213215
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 18,
+            "Name": "Kansas City",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 40.130318,
+                    "Longitude": -96.501724
+                },
+                "LowerRight": {
+                    "Latitude": 38.026143,
+                    "Longitude": -93.260407
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 101,
+            "Name": "Killeen/Temple/Fort Hood",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 31.71102,
+                    "Longitude": -98.569588
+                },
+                "LowerRight": {
+                    "Latitude": 30.752424,
+                    "Longitude": -97.070189
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 102,
+            "Name": "Kingsport/Bristol/Bristol",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.929013,
+                    "Longitude": -83.288896
+                },
+                "LowerRight": {
+                    "Latitude": 36.242008,
+                    "Longitude": -81.605323
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 103,
+            "Name": "Knoxville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.435879,
+                    "Longitude": -84.584473
+                },
+                "LowerRight": {
+                    "Latitude": 35.460636,
+                    "Longitude": -83.650882
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 104,
+            "Name": "Lafayette",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.497739,
+                    "Longitude": -92.284698
+                },
+                "LowerRight": {
+                    "Latitude": 30.033035,
+                    "Longitude": -91.368752
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 44,
+            "Name": "Las Vegas",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.853717,
+                    "Longitude": -115.898334
+                },
+                "LowerRight": {
+                    "Latitude": 35.002086,
+                    "Longitude": -114.045766
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 105,
+            "Name": "Lexington/Fayette",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.493015,
+                    "Longitude": -84.865898
+                },
+                "LowerRight": {
+                    "Latitude": 37.728597,
+                    "Longitude": -83.96656
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 106,
+            "Name": "Lincoln",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.047359,
+                    "Longitude": -97.368511
+                },
+                "LowerRight": {
+                    "Latitude": 40.522942,
+                    "Longitude": -96.463631
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 107,
+            "Name": "Little Rock/N Little Rock",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.368395,
+                    "Longitude": -93.305885
+                },
+                "LowerRight": {
+                    "Latitude": 34.059638,
+                    "Longitude": -91.632991
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 19,
+            "Name": "Long Island (New York)",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.292358,
+                    "Longitude": -74.255586
+                },
+                "LowerRight": {
+                    "Latitude": 40.495865,
+                    "Longitude": -71.856109
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 20,
+            "Name": "Los Angeles",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.901274,
+                    "Longitude": -119.478474
+                },
+                "LowerRight": {
+                    "Latitude": 32.799458,
+                    "Longitude": -117.645748
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 108,
+            "Name": "Louisville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.783463,
+                    "Longitude": -86.490854
+                },
+                "LowerRight": {
+                    "Latitude": 37.523001,
+                    "Longitude": -84.866947
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 109,
+            "Name": "Lubbock",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.833625,
+                    "Longitude": -102.085744
+                },
+                "LowerRight": {
+                    "Latitude": 33.389586,
+                    "Longitude": -101.038772
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 110,
+            "Name": "McAllen/Edinburg/Pharr",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 26.783081,
+                    "Longitude": -98.586737
+                },
+                "LowerRight": {
+                    "Latitude": 26.036355,
+                    "Longitude": -97.861661
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 42,
+            "Name": "Memphis",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.65241,
+                    "Longitude": -90.588536
+                },
+                "LowerRight": {
+                    "Latitude": 34.423808,
+                    "Longitude": -89.183945
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 64,
+            "Name": "Milwaukee/Madison",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.590654,
+                    "Longitude": -90.430043
+                },
+                "LowerRight": {
+                    "Latitude": 42.491889,
+                    "Longitude": -87.695598
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 55,
+            "Name": "Minneapolis/St Paul",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 45.824449,
+                    "Longitude": -95.139877
+                },
+                "LowerRight": {
+                    "Latitude": 44.471046,
+                    "Longitude": -92.134812
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 111,
+            "Name": "Mobile",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 31.318811,
+                    "Longitude": -88.432008
+                },
+                "LowerRight": {
+                    "Latitude": 30.223313,
+                    "Longitude": -87.386906
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 112,
+            "Name": "Montgomery",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 32.769228,
+                    "Longitude": -86.920865
+                },
+                "LowerRight": {
+                    "Latitude": 31.961601,
+                    "Longitude": -85.85264
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 113,
+            "Name": "Myrtle Beach/Conway",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.300018,
+                    "Longitude": -79.33911
+                },
+                "LowerRight": {
+                    "Latitude": 33.571726,
+                    "Longitude": -78.549197
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 43,
+            "Name": "Nashville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.159048,
+                    "Longitude": -88.157336
+                },
+                "LowerRight": {
+                    "Latitude": 35.408176,
+                    "Longitude": -85.778681
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 114,
+            "Name": "New Orleans/Metairie/Kenner",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.711995,
+                    "Longitude": -90.68885
+                },
+                "LowerRight": {
+                    "Latitude": 29.026379,
+                    "Longitude": -88.816516
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 22,
+            "Name": "New York City",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 40.882,
+                    "Longitude": -74.04725
+                },
+                "LowerRight": {
+                    "Latitude": 40.683936,
+                    "Longitude": -73.906769
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 47,
+            "Name": "North Bay/Santa Rosa",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.864245,
+                    "Longitude": -123.5335471
+                },
+                "LowerRight": {
+                    "Latitude": 37.815128,
+                    "Longitude": -121.5932731
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 25,
+            "Name": "Northern New Jersey",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.632763,
+                    "Longitude": -75.386323
+                },
+                "LowerRight": {
+                    "Latitude": 39.49718,
+                    "Longitude": -73.887182
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 115,
+            "Name": "Ocala",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 29.521679,
+                    "Longitude": -82.536167
+                },
+                "LowerRight": {
+                    "Latitude": 28.959778,
+                    "Longitude": -81.638697
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 63,
+            "Name": "Oklahoma City",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.164777,
+                    "Longitude": -98.314419
+                },
+                "LowerRight": {
+                    "Latitude": 34.681149,
+                    "Longitude": -96.619096
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 116,
+            "Name": "Olympia",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 47.186844,
+                    "Longitude": -123.202067
+                },
+                "LowerRight": {
+                    "Latitude": 46.76203,
+                    "Longitude": -122.202721
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 117,
+            "Name": "Omaha/Council Bluffs",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.866178,
+                    "Longitude": -96.908864
+                },
+                "LowerRight": {
+                    "Latitude": 40.783475,
+                    "Longitude": -95.154585
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 26,
+            "Name": "Orange County (California)",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.947725,
+                    "Longitude": -118.115776
+                },
+                "LowerRight": {
+                    "Latitude": 33.387486,
+                    "Longitude": -117.412658
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 27,
+            "Name": "Orlando",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 29.276992,
+                    "Longitude": -81.957647
+                },
+                "LowerRight": {
+                    "Latitude": 27.641991,
+                    "Longitude": -80.447075
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 118,
+            "Name": "Pensacola",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.999864,
+                    "Longitude": -87.634643
+                },
+                "LowerRight": {
+                    "Latitude": 30.279908,
+                    "Longitude": -86.785918
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 119,
+            "Name": "Peoria",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.234446,
+                    "Longitude": -89.989017
+                },
+                "LowerRight": {
+                    "Latitude": 40.31922,
+                    "Longitude": -88.929335
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 28,
+            "Name": "Philadelphia",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.652176,
+                    "Longitude": -78.099126
+                },
+                "LowerRight": {
+                    "Latitude": 38.451038,
+                    "Longitude": -74.30217
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 29,
+            "Name": "Phoenix",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.04814,
+                    "Longitude": -113.334677
+                },
+                "LowerRight": {
+                    "Latitude": 32.501466,
+                    "Longitude": -110.448355
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 30,
+            "Name": "Pittsburgh",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.173147,
+                    "Longitude": -80.51928
+                },
+                "LowerRight": {
+                    "Latitude": 39.720151,
+                    "Longitude": -78.97441
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 120,
+            "Name": "Port St Lucie/Fort Pierce",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 27.558693,
+                    "Longitude": -80.88564
+                },
+                "LowerRight": {
+                    "Latitude": 26.956508,
+                    "Longitude": -80.080419
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 31,
+            "Name": "Portland",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 46.388881,
+                    "Longitude": -124.15874
+                },
+                "LowerRight": {
+                    "Latitude": 43.437142,
+                    "Longitude": -119.896366
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 121,
+            "Name": "Portland/South Portland",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.171127,
+                    "Longitude": -70.989068
+                },
+                "LowerRight": {
+                    "Latitude": 43.064592,
+                    "Longitude": -69.700233
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 59,
+            "Name": "Providence",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.018808,
+                    "Longitude": -71.886536
+                },
+                "LowerRight": {
+                    "Latitude": 41.146493,
+                    "Longitude": -71.120555
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 32,
+            "Name": "Raleigh/Durham",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.542139,
+                    "Longitude": -79.555902
+                },
+                "LowerRight": {
+                    "Latitude": 35.256379,
+                    "Longitude": -78.006546
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 122,
+            "Name": "Reno/Sparks",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.997642,
+                    "Longitude": -120.00574
+                },
+                "LowerRight": {
+                    "Latitude": 38.414042,
+                    "Longitude": -118.753736
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 48,
+            "Name": "Richmond VA",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.152283,
+                    "Longitude": -78.465081
+                },
+                "LowerRight": {
+                    "Latitude": 36.707657,
+                    "Longitude": -76.645388
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 123,
+            "Name": "Roanoke",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.800989,
+                    "Longitude": -80.475602
+                },
+                "LowerRight": {
+                    "Latitude": 36.780753,
+                    "Longitude": -79.498554
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 124,
+            "Name": "Rochester",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 43.376304,
+                    "Longitude": -78.466429
+                },
+                "LowerRight": {
+                    "Latitude": 42.471103,
+                    "Longitude": -76.702306
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 33,
+            "Name": "Sacramento",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 39.639579,
+                    "Longitude": -122.422049
+                },
+                "LowerRight": {
+                    "Latitude": 38.018422,
+                    "Longitude": -119.87783
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 125,
+            "Name": "Salinas",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.9162,
+                    "Longitude": -121.978711
+                },
+                "LowerRight": {
+                    "Latitude": 35.788971,
+                    "Longitude": -120.21398
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 58,
+            "Name": "Salt Lake City",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.430654,
+                    "Longitude": -114.047784
+                },
+                "LowerRight": {
+                    "Latitude": 39.314455,
+                    "Longitude": -110.000703
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 50,
+            "Name": "San Antonio",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.138955,
+                    "Longitude": -99.603323
+                },
+                "LowerRight": {
+                    "Latitude": 28.612659,
+                    "Longitude": -97.630974
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 34,
+            "Name": "San Diego",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.505026,
+                    "Longitude": -117.595669
+                },
+                "LowerRight": {
+                    "Latitude": 32.434157,
+                    "Longitude": -116.08094
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 35,
+            "Name": "San Francisco",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.811577,
+                    "Longitude": -122.521171
+                },
+                "LowerRight": {
+                    "Latitude": 37.107116,
+                    "Longitude": -122.115303
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 126,
+            "Name": "San Luis Obispo/Paso Robles",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.795192,
+                    "Longitude": -121.348031
+                },
+                "LowerRight": {
+                    "Latitude": 34.897475,
+                    "Longitude": -119.472515
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 127,
+            "Name": "Santa Barbara/Sta Maria/Goleta",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 35.114524,
+                    "Longitude": -120.672089
+                },
+                "LowerRight": {
+                    "Latitude": 33.893733,
+                    "Longitude": -119.440315
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 128,
+            "Name": "Santa Cruz/Watsonville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.286853,
+                    "Longitude": -122.317684
+                },
+                "LowerRight": {
+                    "Latitude": 36.850532,
+                    "Longitude": -121.58116
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 129,
+            "Name": "Savannah",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 32.595436,
+                    "Longitude": -81.981621
+                },
+                "LowerRight": {
+                    "Latitude": 31.538667,
+                    "Longitude": -80.840227
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 36,
+            "Name": "Seattle/Puget Sound",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 48.299233,
+                    "Longitude": -122.841396
+                },
+                "LowerRight": {
+                    "Latitude": 46.728371,
+                    "Longitude": -120.906212
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 130,
+            "Name": "Shreveport/Bossier City",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.019544,
+                    "Longitude": -94.043628
+                },
+                "LowerRight": {
+                    "Latitude": 31.844238,
+                    "Longitude": -93.352763
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 52,
+            "Name": "South Bay/San Jose",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.5428,
+                    "Longitude": -122.202453
+                },
+                "LowerRight": {
+                    "Latitude": 36.196939,
+                    "Longitude": -120.596544
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 131,
+            "Name": "South Bend/Mishawaka",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.072425,
+                    "Longitude": -86.526607
+                },
+                "LowerRight": {
+                    "Latitude": 41.43285,
+                    "Longitude": -85.653435
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 37,
+            "Name": "South Florida",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 26.970899,
+                    "Longitude": -80.886232
+                },
+                "LowerRight": {
+                    "Latitude": 25.137546,
+                    "Longitude": -80.031358
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 61,
+            "Name": "Southwest Florida",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 27.035266,
+                    "Longitude": -82.374723
+                },
+                "LowerRight": {
+                    "Latitude": 25.784337,
+                    "Longitude": -80.87268
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 132,
+            "Name": "Spokane",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 48.047865,
+                    "Longitude": -117.823696
+                },
+                "LowerRight": {
+                    "Latitude": 47.259297,
+                    "Longitude": -117.039521
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 133,
+            "Name": "Springfield",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 37.904332,
+                    "Longitude": -93.632443
+                },
+                "LowerRight": {
+                    "Latitude": 36.809269,
+                    "Longitude": -92.67897
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 38,
+            "Name": "St. Louis",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 39.523366,
+                    "Longitude": -91.535336
+                },
+                "LowerRight": {
+                    "Latitude": 37.697198,
+                    "Longitude": -89.138305
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 46,
+            "Name": "Stockton/Modesto",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.297915,
+                    "Longitude": -121.586818
+                },
+                "LowerRight": {
+                    "Latitude": 37.134775,
+                    "Longitude": -120.386769
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 134,
+            "Name": "Syracuse",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.398279,
+                    "Longitude": -76.616941
+                },
+                "LowerRight": {
+                    "Latitude": 41.99779,
+                    "Longitude": -75.239541
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 135,
+            "Name": "Tallahassee",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 30.711543,
+                    "Longitude": -84.932519
+                },
+                "LowerRight": {
+                    "Latitude": 29.968961,
+                    "Longitude": -83.604121
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 39,
+            "Name": "Tampa/St Petersburg",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 28.694988,
+                    "Longitude": -82.85262
+                },
+                "LowerRight": {
+                    "Latitude": 26.945239,
+                    "Longitude": -81.130921
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 57,
+            "Name": "Toledo",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.082439,
+                    "Longitude": -84.39943
+                },
+                "LowerRight": {
+                    "Latitude": 40.818135,
+                    "Longitude": -82.711397
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 45,
+            "Name": "Tucson",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 33.466116,
+                    "Longitude": -113.334106
+                },
+                "LowerRight": {
+                    "Latitude": 31.426075,
+                    "Longitude": -110.447323
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 56,
+            "Name": "Tulsa",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.999399,
+                    "Longitude": -97.064681
+                },
+                "LowerRight": {
+                    "Latitude": 35.261636,
+                    "Longitude": -95.049933
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                6,
+                11
+            ]
+        },
+        {
+            "MarketId": 136,
+            "Name": "Utica/Rome",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 44.096959,
+                    "Longitude": -75.88679
+                },
+                "LowerRight": {
+                    "Latitude": 42.824944,
+                    "Longitude": -74.696003
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 137,
+            "Name": "Visalia/Porterville",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 36.74482,
+                    "Longitude": -119.573063
+                },
+                "LowerRight": {
+                    "Latitude": 35.789162,
+                    "Longitude": -117.980762
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 40,
+            "Name": "Washington, DC",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 39.722964,
+                    "Longitude": -78.979899
+                },
+                "LowerRight": {
+                    "Latitude": 37.77647,
+                    "Longitude": -76.320137
+                }
+            },
+            "SubmarketPropertyTypes": [
+                2,
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 54,
+            "Name": "West Michigan",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 43.815661,
+                    "Longitude": -86.46178
+                },
+                "LowerRight": {
+                    "Latitude": 42.069111,
+                    "Longitude": -84.13076
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 41,
+            "Name": "Westchester/So Connecticut",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 42.080914,
+                    "Longitude": -74.000116
+                },
+                "LowerRight": {
+                    "Latitude": 40.785282,
+                    "Longitude": -72.536217
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 138,
+            "Name": "Wichita",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 38.174936,
+                    "Longitude": -97.808372
+                },
+                "LowerRight": {
+                    "Latitude": 36.998598,
+                    "Longitude": -96.522783
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 139,
+            "Name": "Wilmington",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 34.732278,
+                    "Longitude": -78.650728
+                },
+                "LowerRight": {
+                    "Latitude": 33.839811,
+                    "Longitude": -77.517949
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 140,
+            "Name": "Yakima",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 47.088925,
+                    "Longitude": -121.523938
+                },
+                "LowerRight": {
+                    "Latitude": 46.040097,
+                    "Longitude": -119.865379
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        },
+        {
+            "MarketId": 141,
+            "Name": "Youngstown/Warren/Boardman",
+            "BoundingBox": {
+                "UpperLeft": {
+                    "Latitude": 41.5017,
+                    "Longitude": -81.08687
+                },
+                "LowerRight": {
+                    "Latitude": 40.899724,
+                    "Longitude": -79.999321
+                }
+            },
+            "SubmarketPropertyTypes": [
+                5,
+                11
+            ]
+        }
+    ]
+}

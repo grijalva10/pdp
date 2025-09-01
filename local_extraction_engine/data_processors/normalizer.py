@@ -22,6 +22,7 @@ Normalization Strategy:
 
 import uuid
 import logging
+import hashlib
 from datetime import datetime
 from typing import Dict, List, Any, Optional
 import json
@@ -477,3 +478,316 @@ class DataNormalizer:
     def get_normalized_data(self) -> Dict[str, List[Dict]]:
         """Get all normalized data"""
         return self.normalized_data.copy()
+
+
+# JSONL Normalizer Functions for v0 Workflow
+# Pure functions for simple JSONL output (no IO, no network)
+
+def normalize_property(property_info: Dict, as_of: str) -> Optional[Dict]:
+    """
+    Normalize property info to properties.jsonl format
+    
+    Args:
+        property_info: Raw property data from getPropertyInfo
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized property record or None if invalid
+    """
+    if not property_info or not property_info.get('propertyId'):
+        return None
+    
+    try:
+        record = {
+            'property_id': property_info.get('propertyId'),
+            'property_type': property_info.get('propertyType'),
+            'property_subtype': property_info.get('propertySubtype'),
+            'building_area_total': property_info.get('buildingAreaTotal'),
+            'year_built': property_info.get('yearBuilt'),
+            'percent_leased': property_info.get('percentLeased'),
+            'as_of': as_of
+        }
+        
+        # Address fields
+        address = property_info.get('address', {})
+        if address:
+            record['city'] = address.get('city')
+            record['state'] = address.get('state')
+            record['postal_code'] = address.get('postalCode')
+            record['country_code'] = address.get('countryCode')
+        
+        # Location
+        record['latitude'] = property_info.get('latitude')
+        record['longitude'] = property_info.get('longitude')
+        
+        # Photo
+        primary_photo = property_info.get('primaryPhoto')
+        if primary_photo:
+            record['primary_photo_url'] = primary_photo.get('url')
+        
+        # For lease data
+        for_lease = property_info.get('forLease', {})
+        if for_lease:
+            record['for_lease'] = {
+                'space_count': for_lease.get('spaceCount'),
+                'area_total': for_lease.get('areaTotal'),
+                'contig_area': for_lease.get('contigArea'),
+                'rent_act_min': for_lease.get('rentActMin'),
+                'rent_act_max': for_lease.get('rentActMax'),
+                'rent_basis': for_lease.get('rentBasis'),
+                'tmi': for_lease.get('tmi')
+            }
+        
+        # For sale data
+        for_sale = property_info.get('forSale', {})
+        if for_sale:
+            record['for_sale'] = {
+                'sale_price': for_sale.get('salePrice'),
+                'cap_rate_min': for_sale.get('capRateMin'),
+                'cap_rate_max': for_sale.get('capRateMax'),
+                'date_on_market': for_sale.get('dateOnMarket'),
+                'status_id': for_sale.get('statusId'),
+                'listing_company_id': for_sale.get('companyId')
+            }
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_space(space: Dict, property_id: int, as_of: str) -> Optional[Dict]:
+    """
+    Normalize space data to spaces.jsonl format
+    
+    Args:
+        space: Raw space data from Lease_Info
+        property_id: Property ID
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized space record or None if invalid
+    """
+    if not space or not space.get('spaceId'):
+        return None
+    
+    try:
+        record = {
+            'space_id': space.get('spaceId'),
+            'property_id': property_id,
+            'suite': space.get('suite'),
+            'floor': space.get('floor'),
+            'space_use': space.get('spaceUse'),
+            'space_type': space.get('spaceType'),
+            'available_area': space.get('availableArea'),
+            'contiguous_floor_area': space.get('contiguousFloorArea'),
+            'building_contiguous': space.get('buildingContiguous'),
+            'rent_range': space.get('rentRange'),
+            'lease_term': space.get('leaseTerm'),
+            'status': space.get('status'),
+            'has_photo': space.get('hasPhoto'),
+            'has_floor_plan': space.get('hasFloorPlan'),
+            'as_of': as_of
+        }
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_tenant(tenant: Dict, as_of: str) -> Optional[Dict]:
+    """
+    Normalize tenant data to tenants.jsonl format
+    
+    Args:
+        tenant: Raw tenant data from Tenants_Info
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized tenant record or None if invalid
+    """
+    if not tenant or not tenant.get('tenantId'):
+        return None
+    
+    try:
+        record = {
+            'tenant_id': tenant.get('tenantId'),
+            'tenant_name': tenant.get('tenantName'),
+            'as_of': as_of
+        }
+        
+        # Add optional fields if present
+        if tenant.get('industry'):
+            record['industry'] = tenant.get('industry')
+        if tenant.get('website'):
+            record['website'] = tenant.get('website')
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_lease(tenant_record: Dict, property_id: int, space_id: Optional[int], as_of: str) -> Optional[Dict]:
+    """
+    Normalize lease data to leases.jsonl format
+    
+    Args:
+        tenant_record: Raw tenant data from Tenants_Info
+        property_id: Property ID
+        space_id: Space ID (nullable)
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized lease record or None if invalid
+    """
+    if not tenant_record or not tenant_record.get('tenantId'):
+        return None
+    
+    try:
+        # Create synthetic lease ID
+        lease_key = f"{property_id}_{tenant_record.get('tenantId')}"
+        lease_id = hashlib.md5(lease_key.encode()).hexdigest()[:16]
+        
+        record = {
+            'lease_id': lease_id,
+            'property_id': property_id,
+            'tenant_id': tenant_record.get('tenantId'),
+            'space_id': space_id,
+            'is_anchor': tenant_record.get('isAnchor', False),
+            'as_of': as_of
+        }
+        
+        # Expiration date
+        expiration_data = tenant_record.get('leaseExpirationDate', {})
+        if expiration_data and expiration_data.get('raw'):
+            record['expiration_date'] = expiration_data.get('raw')
+        
+        # Area occupied
+        area_data = tenant_record.get('areaOccupied', {})
+        if area_data and area_data.get('raw'):
+            record['area_occupied_raw'] = area_data.get('raw')
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_company(company: Dict, as_of: str) -> Optional[Dict]:
+    """
+    Normalize company data to companies.jsonl format
+    
+    Args:
+        company: Raw company data from CompaniesSearchWithData
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized company record or None if invalid
+    """
+    if not company or not company.get('id'):
+        return None
+    
+    try:
+        record = {
+            'company_id': company.get('id'),
+            'company_key': company.get('companyKey'),
+            'name': company.get('name'),
+            'number_of_properties': company.get('numberOfProperties'),
+            'primary_property_type': company.get('primaryPropertyType'),
+            'territory': company.get('territory'),
+            'as_of': as_of
+        }
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_contact(contact: Dict, company_id: Optional[int], as_of: str) -> Optional[Dict]:
+    """
+    Normalize contact data to contacts.jsonl format
+    
+    Args:
+        contact: Raw contact data from CompanyContactsListResults
+        company_id: Company ID (nullable)
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized contact record or None if invalid
+    """
+    if not contact or not contact.get('fullName'):
+        return None
+    
+    try:
+        # Create synthetic contact ID
+        contact_key = f"{contact.get('fullName')}_{contact.get('companyName', '')}"
+        contact_id = hashlib.md5(contact_key.encode()).hexdigest()[:16]
+        
+        record = {
+            'contact_id': contact_id,
+            'company_id': company_id,
+            'full_name': contact.get('fullName'),
+            'title': contact.get('title'),
+            'role': contact.get('role'),
+            'email': contact.get('email'),
+            'address': contact.get('address'),
+            'city': contact.get('city'),
+            'state': contact.get('state'),
+            'country': contact.get('country'),
+            'website': contact.get('website'),
+            'linkedin': contact.get('linkedIn'),
+            'as_of': as_of
+        }
+        
+        # Phone numbers
+        phone_numbers = contact.get('phoneNumbers', {})
+        if phone_numbers:
+            if phone_numbers.get('office'):
+                record['phone_office'] = phone_numbers.get('office')
+            if phone_numbers.get('mobile'):
+                record['phone_mobile'] = phone_numbers.get('mobile')
+        
+        # Remove None values
+        return {k: v for k, v in record.items() if v is not None}
+        
+    except Exception:
+        return None
+
+
+def normalize_property_company(property_id: int, company_id: int, relationship_type: str, as_of: str) -> Optional[Dict]:
+    """
+    Normalize property-company relationship to property_company_relationships.jsonl format
+    
+    Args:
+        property_id: Property ID
+        company_id: Company ID  
+        relationship_type: Relationship type ('trueOwner' or 'recordedOwner')
+        as_of: Timestamp string
+        
+    Returns:
+        Normalized relationship record or None if invalid
+    """
+    if not property_id or not company_id or not relationship_type:
+        return None
+    
+    try:
+        record = {
+            'property_id': property_id,
+            'company_id': company_id,
+            'relationship_type': relationship_type,
+            'source': 'property_info',
+            'as_of': as_of
+        }
+        
+        return record
+        
+    except Exception:
+        return None

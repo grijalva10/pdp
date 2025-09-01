@@ -1,0 +1,149 @@
+[
+  {
+    "propertyTypeId": 5,
+    "propertyDescription": " 2 Star  Office Condo",
+    "building": {
+      "buildingArea": "22,419 SF",
+      "buildingClass": "B",
+      "year_built": " 1973",
+      "year_renovated": "2004",
+      "stories": "2",
+      "parkingDescription": {
+        "parkingRatio": "3.88/1,000 SF",
+        "parkingType": [
+          {
+            "type": "Surface",
+            "spaces": "87"
+          }
+        ]
+      },
+      "ceilingHeight": null,
+      "elevators": "None ",
+      "construction": "Masonry"
+    },
+    "walkScore": "Somewhat Walkable (56)",
+    "transitScore": "Some Transit (37)",
+    "property_id": 30533,
+    "extraction_timestamp": "2025-08-30T20:56:04.011267"
+  },
+  {
+    "propertyTypeId": 5,
+    "propertyDescription": " 2 Star  Office",
+    "building": {
+      "buildingArea": "37,185 SF",
+      "buildingClass": "B",
+      "year_built": " 1981",
+      "year_renovated": "",
+      "stories": "2",
+      "parkingDescription": {
+        "parkingRatio": null,
+        "parkingType": [
+          {
+            "type": "Surface",
+            "spaces": "Available"
+          }
+        ]
+      },
+      "ceilingHeight": null,
+      "elevators": null,
+      "construction": "Masonry"
+    },
+    "walkScore": "Very Walkable (73)",
+    "transitScore": "Some Transit (39)",
+    "property_id": 30535,
+    "extraction_timestamp": "2025-08-30T20:56:08.803306"
+  },
+  {
+    "propertyTypeId": 5,
+    "propertyDescription": " 3 Star  Office",
+    "building": {
+      "buildingArea": "26,354 SF",
+      "buildingClass": "B",
+      "year_built": " 1981",
+      "year_renovated": "2017",
+      "stories": "2",
+      "parkingDescription": {
+        "parkingRatio": "3.90/1,000 SF",
+        "parkingType": [
+          {
+            "type": "Covered",
+            "spaces": "Available"
+          },
+          {
+            "type": "Surface",
+            "spaces": "103"
+          }
+        ]
+      },
+      "ceilingHeight": null,
+      "elevators": null,
+      "construction": "Reinforced Concrete"
+    },
+    "walkScore": "Car-Dependent (45)",
+    "transitScore": "Some Transit (40)",
+    "property_id": 30540,
+    "extraction_timestamp": "2025-08-30T20:56:13.989763"
+  },
+  {
+    "propertyTypeId": 5,
+    "propertyDescription": " 3 Star  Office",
+    "building": {
+      "buildingArea": "24,287 SF",
+      "buildingClass": "C",
+      "year_built": " 1973",
+      "year_renovated": "",
+      "stories": "2",
+      "parkingDescription": {
+        "parkingRatio": "2.06/1,000 SF",
+        "parkingType": [
+          {
+            "type": "Covered",
+            "spaces": "Available"
+          },
+          {
+            "type": "Surface",
+            "spaces": "50"
+          }
+        ]
+      },
+      "ceilingHeight": null,
+      "elevators": "1 ",
+      "construction": ""
+    },
+    "walkScore": "Very Walkable (76)",
+    "transitScore": "Some Transit (44)",
+    "property_id": 30547,
+    "extraction_timestamp": "2025-08-30T20:56:18.676243"
+  },
+  {
+    "propertyTypeId": 5,
+    "propertyDescription": " 2 Star  Office",
+    "building": {
+      "buildingArea": "76,650 SF",
+      "buildingClass": "B",
+      "year_built": " 1981",
+      "year_renovated": "2010",
+      "stories": "2",
+      "parkingDescription": {
+        "parkingRatio": "4.00/1,000 SF",
+        "parkingType": [
+          {
+            "type": "Surface",
+            "spaces": "Available"
+          },
+          {
+            "type": "Covered",
+            "spaces": "Available"
+          }
+        ]
+      },
+      "ceilingHeight": null,
+      "elevators": "1 ",
+      "construction": "Reinforced Concrete"
+    },
+    "walkScore": "Car-Dependent (43)",
+    "transitScore": "Some Transit (37)",
+    "property_id": 30549,
+    "extraction_timestamp": "2025-08-30T20:56:21.297937"
+  }
+]

@@ -1,0 +1,158 @@
+    # https://product.costar.com/pds/leasedeal/search
+
+    payload = {
+    "Lease": {
+        "LeaseDeal": {
+            "ExcludeSuppressedLeaseComp": true,
+            "SpaceUses": [
+                1,
+                7
+            ],
+            "LeaseExpirationDate": {
+                "Minimum": "2025/08/30",
+                "Maximum": "2027/08/30"
+            }
+        }
+    },
+    "BoundingBox": {
+        "UpperLeft": {
+            "Latitude": 34.04671642735135,
+            "Longitude": -118.39270773964843
+        },
+        "LowerRight": {
+            "Latitude": 33.286659919197035,
+            "Longitude": -117.13614646035155
+        }
+    },
+    "Resolution": {
+        "MapHeight": 665,
+        "MapWidth": 915
+    },
+    "Geography": {
+        "CountryCode": "US",
+        "Filter": {
+            "Ids": [
+                187
+            ],
+            "FilterType": 10,
+            "AdditionalData": [
+                {
+                    "countyId": 187,
+                    "countyName": "Orange, CA",
+                    "marketId": 11244,
+                    "subdivisionId": null,
+                    "boundingBox": {
+                        "upperLeftLatitude": 33.947512,
+                        "upperLeftLongitude": -118.1158672,
+                        "lowerRightLatitude": 33.386629,
+                        "lowerRightLongitude": -117.412987
+                    }
+                }
+            ]
+        }
+    }
+}
+# response example
+response =    { "Items": [
+
+        {
+            "LeaseDealIds": [
+                259928401,
+                267350751
+            ],
+            "PropertyId": 30533,
+            "Location": {
+                "Latitude": 33.6598988,
+                "Longitude": -117.8662697
+            },
+            "Attributes": 2
+        },
+        {
+            "LeaseDealIds": [
+                266315291,
+                270106111,
+                270106121
+            ],
+            "PropertyId": 30535,
+            "Location": {
+                "Latitude": 33.7844320,
+                "Longitude": -117.9935090
+            },
+            "Attributes": 0
+        }]
+}
+# root endpoint once logged in is https://product.costar.com/pds/
+
+# for each of the lease deal ids, we need to call the these endpoints examples
+# leaseDeals/{LeaseDealId}/info
+# leaseDeals/{LeaseDealId}/contacts
+# leaseDeals/{LeaseDealId}/tenant
+
+
+# properties/{propertyId}
+# properties/{propertyId}/contacts
+# properties/{propertyId}/tenants
+# properties/{propertyId}/spaces
+# properties/{propertyId}/forSaleList
+# properties/{propertyId}/forLeaseList
+# properties/{propertyId}/UnitMix
+# properties/{propertyId}/contactsDetails
+# properties/{propertyId}/saleComparables
+# properties/{propertyId}/parcelList
+
+# PUT
+# properties/{propertyId}/spacesForLease
+{
+    "MaxNumberOfLeaseCompsToReturn": 999999,
+    "SortOptions": {
+        "Items": [
+            {
+                "SortField": "SignDate",
+                "Order": "Ascending"
+            }
+        ]
+    }
+}
+
+# # properties/{propertyId}/tenantList
+{
+    "MaxNumberOfTenantsToReturn": 999999,
+    "SortOptions": {
+        "Items": [
+            {
+                "SortField": "AreaOccupied",
+                "Order": "Ascending"
+            }
+        ]
+    },
+    "IncludeFutureTenants": false,
+    "SnapshotDate": "2025-08-30"
+}
+
+# properties/{propertyId}/tenantList
+{
+    "MaxNumberOfTenantsToReturn": 10000000,
+    "SortOptions": {
+        "Items": [
+            {
+                "SortField": "AreaOccupied",
+                "Order": "Ascending"
+            }
+        ]
+    },
+    "IncludeFutureTenants": true,
+    "SnapshotDate": "2025-08-30"
+}
+
+# properties/{propertyId}/spacesForLease
+{
+    "MaxNumberOfLeaseCompsToReturn": 999999,
+    "SortOptions": {
+        "Items": [
+            {
+                "SortField": "SignDate",
+                "Order": "Ascending"
+            }
+        ]
+    }
+}

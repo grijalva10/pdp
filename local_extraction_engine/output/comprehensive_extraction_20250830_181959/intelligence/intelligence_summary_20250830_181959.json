@@ -1,0 +1,53 @@
+{
+  "processing_timestamp": "20250830_181959",
+  "intelligence_summary": {
+    "landlord_profiles": 0,
+    "tenant_profiles": 0,
+    "investment_funds": 0,
+    "contact_intelligence": 0,
+    "total_opportunities": 0
+  },
+  "processing_stats": {
+    "companies_analyzed": 0,
+    "contacts_classified": 0,
+    "opportunities_identified": 0,
+    "portfolios_analyzed": 0,
+    "processing_errors": []
+  },
+  "configuration": {
+    "scoring": {
+      "landlord_portfolio_weight": 0.3,
+      "financial_performance_weight": 0.2,
+      "contact_quality_weight": 0.2,
+      "market_activity_weight": 0.3
+    },
+    "thresholds": {
+      "large_portfolio_min_properties": 5,
+      "institutional_investor_min_properties": 10,
+      "high_value_tenant_min_sf": 50000,
+      "lease_expiration_window_months": 24
+    },
+    "classification": {
+      "landlord_types": [
+        "institutional",
+        "reit",
+        "private_equity",
+        "family_office",
+        "individual"
+      ],
+      "tenant_types": [
+        "anchor",
+        "credit",
+        "growing",
+        "downsizing",
+        "relocating"
+      ],
+      "contact_roles": [
+        "decision_maker",
+        "influencer",
+        "gatekeeper",
+        "user"
+      ]
+    }
+  }
+}
