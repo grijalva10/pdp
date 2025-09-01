@@ -22,10 +22,11 @@ Authentication Flow:
 
 import os
 import asyncio
+import json
 import logging
 from typing import Optional
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from pydoll.browser import Chrome
 from dotenv import load_dotenv
@@ -117,6 +118,143 @@ class CoStarSessionManager:
                 duration = datetime.now() - self.session_start_time
                 self.logger.info(f"Session duration: {duration}")
     
+    def _get_cookie_file_path(self) -> Path:
+        """Get path to cookie storage file following existing patterns"""
+        session_dir = Path("session")
+        session_dir.mkdir(exist_ok=True)
+        return session_dir / "costar_cookies.json"
+    
+    async def _load_session_cookies(self) -> list:
+        """Load cookies from file and return as CookieParam list"""
+        try:
+            cookie_file = self._get_cookie_file_path()
+            if not cookie_file.exists():
+                return []
+            
+            with open(cookie_file, 'r') as f:
+                cookie_data = json.load(f)
+            
+            # Verify username match
+            if cookie_data.get('username') != self.username:
+                self.logger.info("Cookie file is for different username, ignoring")
+                return []
+            
+            # Check age (7 day expiry)
+            saved_at = datetime.fromisoformat(cookie_data['saved_at'])
+            if datetime.now() - saved_at > timedelta(days=7):
+                self.logger.info("Cookies are too old, ignoring")
+                return []
+            
+            # Convert to CookieParam format
+            from pydoll.protocol.network.types import CookieParam
+            cookies = []
+            for cookie_dict in cookie_data['cookies']:
+                # Only include required fields, handle missing ones gracefully
+                cookie_param = CookieParam(
+                    name=cookie_dict['name'],
+                    value=cookie_dict['value'],
+                    domain=cookie_dict.get('domain'),
+                    path=cookie_dict.get('path', '/'),
+                    secure=cookie_dict.get('secure', False),
+                    httpOnly=cookie_dict.get('httpOnly', False)
+                )
+                cookies.append(cookie_param)
+            
+            self.logger.info(f"Loaded {len(cookies)} cookies from file")
+            return cookies
+        except Exception as e:
+            self.logger.warning(f"Failed to load cookies: {str(e)}")
+            return []
+    
+    async def _save_session_cookies(self) -> None:
+        """Save current browser cookies to file"""
+        try:
+            cookies = await self.browser.get_cookies()
+            
+            # Convert Cookie objects to serializable format
+            cookie_list = []
+            for cookie in cookies:
+                cookie_dict = {
+                    'name': cookie.name,
+                    'value': cookie.value,
+                    'domain': cookie.domain,
+                    'path': cookie.path,
+                    'secure': getattr(cookie, 'secure', False),
+                    'httpOnly': getattr(cookie, 'httpOnly', False),
+                    'expires': getattr(cookie, 'expires', None)
+                }
+                cookie_list.append(cookie_dict)
+            
+            cookie_data = {
+                'cookies': cookie_list,
+                'saved_at': datetime.now().isoformat(),
+                'username': self.username
+            }
+            
+            cookie_file = self._get_cookie_file_path()
+            with open(cookie_file, 'w') as f:
+                json.dump(cookie_data, f, indent=2, default=str)
+            
+            self.logger.info(f"Saved {len(cookie_list)} cookies to {cookie_file}")
+        except Exception as e:
+            self.logger.warning(f"Failed to save cookies: {str(e)}")
+    
+    async def _try_restore_session(self) -> bool:
+        """Try to restore session using saved cookies"""
+        try:
+            self.logger.info("Attempting to restore session from saved cookies...")
+            
+            # Load cookies from file
+            cookies = await self._load_session_cookies()
+            if not cookies:
+                self.logger.info("No valid cookies found, proceeding with login")
+                return False
+            
+            # Set cookies in browser
+            await self.browser.set_cookies(cookies)
+            
+            # Validate by checking protected page
+            await self.tab.go_to(self.HOME_URL)
+            await asyncio.sleep(3)  # Wait for potential redirect
+            
+            # Check if we're still authenticated (using same logic as existing auth)
+            result = await self.tab.execute_script("return window.location.href;")
+            
+            # Handle CDP response structure (copied from existing code)
+            if isinstance(result, dict):
+                if 'result' in result and 'result' in result['result']:
+                    current_url = result['result']['result']['value']
+                elif 'result' in result:
+                    current_url = str(result['result'])
+                else:
+                    current_url = str(result)
+            else:
+                current_url = str(result)
+            
+            if self.HOME_URL in current_url:
+                self.logger.info("Session successfully restored from cookies!")
+                self.is_authenticated = True
+                self.session_start_time = datetime.now()
+                
+                # Navigate away from homepage to avoid telemetry (copied from existing code)
+                self.logger.info("Navigating to Lease Comps page to avoid homepage telemetry...")
+                await self.tab.go_to("https://product.costar.com/LeaseComps/Search/Index/US")
+                await asyncio.sleep(3)  # Wait for page to load
+                
+                self.logger.info("CoStar session is ready via cookie restoration...")
+                
+                # Wait a bit before making API requests (from existing code)
+                await asyncio.sleep(5)
+                
+                return True
+            else:
+                self.logger.info("Cookie validation failed, proceeding with login")
+                return False
+                
+        except Exception as e:
+            self.logger.warning(f"Cookie restoration failed: {str(e)}")
+            return False
+    
     async def _authenticate(self):
         """
         Complete CoStar login process within the browser context
@@ -127,7 +265,11 @@ class CoStarSessionManager:
         try:
             self.logger.info("Starting CoStar authentication...")
             
-            # Navigate to login page
+            # NEW: Try restoring session from saved cookies first
+            if await self._try_restore_session():
+                return True
+            
+            # EXISTING: Navigate to login page
             self.logger.info("Navigating to CoStar login page...")
             await self.tab.go_to(self.LOGIN_URL)
             
@@ -215,6 +357,9 @@ class CoStarSessionManager:
                         
                         # Wait a bit before making API requests (from lease_deals.py)
                         await asyncio.sleep(5)
+                        
+                        # NEW: Save cookies for next time
+                        await self._save_session_cookies()
                         
                         return True
                     

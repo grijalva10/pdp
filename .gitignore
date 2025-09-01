@@ -132,3 +132,4 @@ dmypy.json
 local_extraction_engine/output/
 local_extraction_engine/reports/
 local_extraction_engine/logs/
+session/
