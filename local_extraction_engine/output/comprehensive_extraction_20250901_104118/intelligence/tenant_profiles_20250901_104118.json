@@ -1,0 +1,28 @@
+{
+  "tenant_b5f62cdd": {
+    "company_id": "tenant_b5f62cdd",
+    "company_name": "Unknown",
+    "industry": null,
+    "company_size": "micro_business",
+    "lease_deals": [],
+    "lease_expiration_analysis": {
+      "upcoming_expirations": [],
+      "expiration_timeline": {},
+      "total_expiring_sf": 0,
+      "average_lease_term": 0
+    },
+    "expansion_indicators": {
+      "expansion_signal": "stable",
+      "growth_indicators": [],
+      "space_trend": "neutral"
+    },
+    "financial_indicators": {
+      "credit_quality": "unknown",
+      "financial_strength": "moderate",
+      "public_company": false
+    },
+    "opportunity_type": "standard_tenant",
+    "targeting_score": 5.0,
+    "analysis_timestamp": "2025-09-01T10:41:18.082061"
+  }
+}

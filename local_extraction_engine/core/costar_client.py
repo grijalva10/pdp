@@ -412,57 +412,37 @@ class CoStarAPIClient:
         else:
             return None
     
-    async def get_property_details(self, property_id: int, detail_context: Dict) -> Optional[Dict]:
+    async def get_property_details(self, property_id: int) -> Optional[Dict]:
         """
-        Get comprehensive property building information
+        Get property details using REST endpoint
         
         Args:
             property_id: CoStar property ID
-            detail_context: Property context information
-        
+            
         Returns:
-            Building information or None if failed
+            Property details or None if failed
         """
-        query = """
-        query Building_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {
-          propertyDetail {
-            building_Info(propertyId: $propertyId, detailContext: $detailContext) {
-              propertyTypeId
-              propertyDescription
-              building {
-                buildingArea
-                buildingClass
-                year_built: yearBuilt
-                year_renovated: yearRenovated
-                stories
-                parkingDescription {
-                  parkingRatio
-                  parkingType {
-                    type
-                    spaces
-                  }
-                }
-                ceilingHeight
-                elevators
-                construction
-              }
-              walkScore
-              transitScore
-            }
-          }
-        }
-        """
+        url = f"{self.BASE_URL}/properties/{property_id}"
         
-        variables = {
-            "propertyId": property_id,
-            "detailContext": detail_context
-        }
+        self.logger.debug(f"Getting property details for ID: {property_id}")
         
-        response = await self.execute_graphql(query, variables)
-        
-        if response and "propertyDetail" in response:
-            return response["propertyDetail"]["building_Info"]
-        else:
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property details response not JSON for {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property details request failed for {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property details request error for {property_id}: {str(e)}")
             return None
     
     # COMPREHENSIVE EXTRACTION METHODS

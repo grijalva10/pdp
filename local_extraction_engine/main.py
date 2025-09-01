@@ -177,6 +177,11 @@ class DailyOrchestrator:
                 logging.StreamHandler(sys.stdout)
             ]
         )
+        
+        # Set PyDoll network event logs to DEBUG level to reduce noise
+        logging.getLogger('pydoll.connection.managers.events_manager').setLevel(logging.DEBUG)
+        logging.getLogger('pydoll.connection').setLevel(logging.DEBUG)
+        logging.getLogger('pydoll').setLevel(logging.INFO)  # Keep main PyDoll logs at INFO
     
     async def run_daily_extraction(self):
         """

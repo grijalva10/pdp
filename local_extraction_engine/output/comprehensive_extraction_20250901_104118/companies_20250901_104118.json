@@ -1,0 +1,539 @@
+{
+  "30391573": {
+    "CompanyId": 30391573,
+    "CompanyKey": "qckk0gy",
+    "Name": "Happy Pine, Inc.",
+    "DisplayAddress": {
+      "Lines": [
+        "24456 Silver Spur Ln",
+        "Laguna Niguel, CA 92677"
+      ],
+      "Location": {
+        "Latitude": 33.558922,
+        "Longitude": -117.703194
+      },
+      "City": "Laguna Niguel",
+      "Subdivision": "CA",
+      "SubdivisionName": "California",
+      "CountryCode": "US",
+      "StreetNumber": "24456    ",
+      "StreetNumberEndRange": null,
+      "StreetDirection": null,
+      "StreetName": "Silver Spur",
+      "StreetType": "Ln",
+      "StreetSuffix": null,
+      "BuildingNumber": null,
+      "BuildingName": null,
+      "CrossStreetDescription": null,
+      "State": "CA",
+      "PostalCode": "92677",
+      "County": "Orange",
+      "Country": "United States",
+      "PoBox": null,
+      "DeliveryAddress": "24456 Silver Spur Ln",
+      "Suite": null
+    },
+    "PhoneNumbers": [
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 1,
+        "Number": "(949) 837-8979",
+        "NumberRaw": null,
+        "Desc": "(p)"
+      }
+    ],
+    "Website": null,
+    "Contacts": [],
+    "SortOrder": 0,
+    "LogoImage": null,
+    "SICId": null,
+    "NAICId": null,
+    "IndustryTypeId": null,
+    "AvailableInProfessionalDirectory": true,
+    "company_id": 30391573,
+    "company_type": "landlord",
+    "source": "lease_deal_contact",
+    "extraction_timestamp": "2025-09-01T10:41:17.717684"
+  },
+  "122529": {
+    "CompanyId": 122529,
+    "CompanyKey": "y3h67ys",
+    "Name": "Landmark Realty Group",
+    "DisplayAddress": {
+      "Lines": [
+        "2727 Camino del Rio S, Suite 135   ",
+        "San Diego, CA 92108-3750"
+      ],
+      "Location": {
+        "Latitude": 32.769416,
+        "Longitude": -117.13442
+      },
+      "City": "San Diego",
+      "Subdivision": "CA",
+      "SubdivisionName": "California",
+      "CountryCode": "US",
+      "StreetNumber": "2727",
+      "StreetNumberEndRange": null,
+      "StreetDirection": null,
+      "StreetName": "Camino del Rio",
+      "StreetType": null,
+      "StreetSuffix": "S",
+      "BuildingNumber": null,
+      "BuildingName": null,
+      "CrossStreetDescription": null,
+      "State": "CA",
+      "PostalCode": "92108",
+      "County": "San Diego",
+      "Country": "United States",
+      "PoBox": null,
+      "DeliveryAddress": "2727 Camino del Rio S",
+      "Suite": "135   "
+    },
+    "PhoneNumbers": [
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 1,
+        "Number": "(619) 299-6365",
+        "NumberRaw": null,
+        "Desc": "(p)"
+      },
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 3,
+        "Number": "(619) 299-6345",
+        "NumberRaw": null,
+        "Desc": "(f)"
+      }
+    ],
+    "Website": {
+      "Uri": "http://www.nnnexchange.com",
+      "HostName": "www.nnnexchange.com"
+    },
+    "Contacts": [],
+    "SortOrder": 0,
+    "LogoImage": null,
+    "SICId": 469,
+    "NAICId": 983,
+    "IndustryTypeId": 4,
+    "AvailableInProfessionalDirectory": true,
+    "company_id": 122529,
+    "company_type": "landlord",
+    "source": "lease_deal_contact",
+    "extraction_timestamp": "2025-09-01T10:41:17.717697"
+  },
+  "24368668": {
+    "CompanyId": 24368668,
+    "CompanyKey": "mds3myl",
+    "Name": "Andrew Thorburn",
+    "DisplayAddress": {
+      "Lines": [
+        "27092 Burbank",
+        "Foothill Ranch, CA 92610"
+      ],
+      "Location": {
+        "Latitude": 33.67837,
+        "Longitude": -117.658106
+      },
+      "City": "Foothill Ranch",
+      "Subdivision": "CA",
+      "SubdivisionName": "California",
+      "CountryCode": "US",
+      "StreetNumber": "27092",
+      "StreetNumberEndRange": null,
+      "StreetDirection": null,
+      "StreetName": "Burbank",
+      "StreetType": null,
+      "StreetSuffix": null,
+      "BuildingNumber": null,
+      "BuildingName": null,
+      "CrossStreetDescription": null,
+      "State": "CA",
+      "PostalCode": "92610",
+      "County": "Orange",
+      "Country": "United States",
+      "PoBox": null,
+      "DeliveryAddress": "27092 Burbank",
+      "Suite": null
+    },
+    "PhoneNumbers": [
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 1,
+        "Number": "(714) 941-9484",
+        "NumberRaw": null,
+        "Desc": "(p)"
+      }
+    ],
+    "Website": null,
+    "Contacts": [
+      {
+        "Company": {
+          "CompanyId": 24368668,
+          "CompanyKey": "mds3myl",
+          "Name": "Andrew Thorburn",
+          "DisplayAddress": {
+            "Lines": [
+              "27092 Burbank",
+              "Foothill Ranch, CA 92610"
+            ],
+            "Location": {
+              "Latitude": 33.67837,
+              "Longitude": -117.658106
+            },
+            "City": "Foothill Ranch",
+            "Subdivision": "CA",
+            "SubdivisionName": "California",
+            "CountryCode": "US",
+            "StreetNumber": "27092",
+            "StreetNumberEndRange": null,
+            "StreetDirection": null,
+            "StreetName": "Burbank",
+            "StreetType": null,
+            "StreetSuffix": null,
+            "BuildingNumber": null,
+            "BuildingName": null,
+            "CrossStreetDescription": null,
+            "State": "CA",
+            "PostalCode": "92610",
+            "County": "Orange",
+            "Country": "United States",
+            "PoBox": null,
+            "DeliveryAddress": "27092 Burbank",
+            "Suite": null
+          },
+          "PhoneNumbers": [
+            {
+              "CountryCode": null,
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(714) 941-9484",
+              "NumberRaw": null,
+              "Desc": "(p)"
+            }
+          ],
+          "Website": null,
+          "Contacts": null,
+          "ContactsList": null,
+          "SortOrder": 0,
+          "DateAssumedRole": {
+            "Year": "2019",
+            "Month": "11",
+            "Full": "Nov 2019",
+            "Raw": "2019-11-12"
+          },
+          "LogoImage": null,
+          "SICId": null,
+          "NAICId": null,
+          "IndustryTypeId": null,
+          "TickerSymbol": null,
+          "CorporateProfile": null,
+          "AvailableInProfessionalDirectory": true,
+          "ExistsInEnterprise": false
+        },
+        "PersonId": 4730205,
+        "PersonKey": "qbr3yxx",
+        "Name": "Andrew Thorburn",
+        "Title": null,
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(714) 941-9484",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "EmailAddress": "",
+        "SortOrder": 1,
+        "Thumbnail": null,
+        "ContactMethods": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "SortOrder": 0,
+    "LogoImage": null,
+    "SICId": null,
+    "NAICId": null,
+    "IndustryTypeId": null,
+    "AvailableInProfessionalDirectory": true,
+    "company_id": 24368668,
+    "company_type": "landlord",
+    "source": "lease_deal_contact",
+    "extraction_timestamp": "2025-09-01T10:41:17.717706"
+  },
+  "271243": {
+    "CompanyId": 271243,
+    "CompanyKey": "7xd1fdw",
+    "Name": "Lampson Beach Properties",
+    "DisplayAddress": {
+      "Lines": [
+        "440 W 1st St, Suite 201",
+        "Tustin, CA 92780"
+      ],
+      "Location": {
+        "Latitude": 33.74537,
+        "Longitude": -117.82832
+      },
+      "City": "Tustin",
+      "Subdivision": "CA",
+      "SubdivisionName": "California",
+      "CountryCode": "US",
+      "StreetNumber": "440",
+      "StreetNumberEndRange": null,
+      "StreetDirection": "W",
+      "StreetName": "1st",
+      "StreetType": "St",
+      "StreetSuffix": null,
+      "BuildingNumber": null,
+      "BuildingName": null,
+      "CrossStreetDescription": null,
+      "State": "CA",
+      "PostalCode": "92780",
+      "County": "Orange",
+      "Country": "United States",
+      "PoBox": null,
+      "DeliveryAddress": "440 W 1st St",
+      "Suite": "201"
+    },
+    "PhoneNumbers": [
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 1,
+        "Number": "(714) 554-4851",
+        "NumberRaw": null,
+        "Desc": "(p)"
+      }
+    ],
+    "Website": null,
+    "Contacts": [],
+    "SortOrder": 0,
+    "LogoImage": null,
+    "SICId": null,
+    "NAICId": null,
+    "IndustryTypeId": null,
+    "AvailableInProfessionalDirectory": true,
+    "company_id": 271243,
+    "company_type": "landlord",
+    "source": "lease_deal_contact",
+    "extraction_timestamp": "2025-09-01T10:41:17.717709"
+  },
+  "187853821": {
+    "CompanyId": 187853821,
+    "CompanyKey": "htg4md2",
+    "Name": "Jane Yoonjung Park",
+    "DisplayAddress": {
+      "Lines": [
+        "486 Panorama Dr",
+        "Laguna Beach, CA 92651"
+      ],
+      "Location": {
+        "Latitude": 33.553441,
+        "Longitude": -117.801469
+      },
+      "City": "Laguna Beach",
+      "Subdivision": "CA",
+      "SubdivisionName": "California",
+      "CountryCode": "US",
+      "StreetNumber": "486",
+      "StreetNumberEndRange": null,
+      "StreetDirection": null,
+      "StreetName": "Panorama",
+      "StreetType": "Dr",
+      "StreetSuffix": null,
+      "BuildingNumber": null,
+      "BuildingName": null,
+      "CrossStreetDescription": null,
+      "State": "CA",
+      "PostalCode": "92651",
+      "County": "Orange",
+      "Country": "United States",
+      "PoBox": null,
+      "DeliveryAddress": "486 Panorama Dr",
+      "Suite": null
+    },
+    "PhoneNumbers": [
+      {
+        "CountryCode": null,
+        "Extension": null,
+        "NumberType": 1,
+        "Number": "(617) 225-8656",
+        "NumberRaw": null,
+        "Desc": "(p)"
+      }
+    ],
+    "Website": null,
+    "Contacts": [
+      {
+        "Company": {
+          "CompanyId": 187853821,
+          "CompanyKey": "htg4md2",
+          "Name": "Jane Yoonjung Park",
+          "DisplayAddress": {
+            "Lines": [
+              "486 Panorama Dr",
+              "Laguna Beach, CA 92651"
+            ],
+            "Location": {
+              "Latitude": 33.553441,
+              "Longitude": -117.801469
+            },
+            "City": "Laguna Beach",
+            "Subdivision": "CA",
+            "SubdivisionName": "California",
+            "CountryCode": "US",
+            "StreetNumber": "486",
+            "StreetNumberEndRange": null,
+            "StreetDirection": null,
+            "StreetName": "Panorama",
+            "StreetType": "Dr",
+            "StreetSuffix": null,
+            "BuildingNumber": null,
+            "BuildingName": null,
+            "CrossStreetDescription": null,
+            "State": "CA",
+            "PostalCode": "92651",
+            "County": "Orange",
+            "Country": "United States",
+            "PoBox": null,
+            "DeliveryAddress": "486 Panorama Dr",
+            "Suite": null
+          },
+          "PhoneNumbers": [
+            {
+              "CountryCode": null,
+              "Extension": null,
+              "NumberType": 1,
+              "Number": "(617) 225-8656",
+              "NumberRaw": null,
+              "Desc": "(p)"
+            }
+          ],
+          "Website": null,
+          "Contacts": null,
+          "ContactsList": null,
+          "SortOrder": 0,
+          "DateAssumedRole": {
+            "Year": "2020",
+            "Month": "12",
+            "Full": "Dec 2020",
+            "Raw": "2020-12-23"
+          },
+          "LogoImage": null,
+          "SICId": null,
+          "NAICId": null,
+          "IndustryTypeId": null,
+          "TickerSymbol": null,
+          "CorporateProfile": null,
+          "AvailableInProfessionalDirectory": true,
+          "ExistsInEnterprise": false
+        },
+        "PersonId": 119173681,
+        "PersonKey": "wfpjn0h",
+        "Name": "Jane Y. Park",
+        "Title": null,
+        "PhoneNumbers": [
+          {
+            "CountryCode": null,
+            "Extension": null,
+            "NumberType": 1,
+            "Number": "(650) 814-4774",
+            "NumberRaw": null,
+            "Desc": "(p)"
+          }
+        ],
+        "EmailAddress": "",
+        "SortOrder": 1,
+        "Thumbnail": null,
+        "ContactMethods": null,
+        "AvailableInProfessionalDirectory": true
+      }
+    ],
+    "SortOrder": 0,
+    "LogoImage": null,
+    "SICId": null,
+    "NAICId": null,
+    "IndustryTypeId": null,
+    "AvailableInProfessionalDirectory": true,
+    "company_id": 187853821,
+    "company_type": "landlord",
+    "source": "lease_deal_contact",
+    "extraction_timestamp": "2025-09-01T10:41:17.717726"
+  },
+  "tenant_b5f62cdd": {
+    "BuildingType": "Office ",
+    "Name": "Mina Design School",
+    "PhoneNumber": null,
+    "PhoneNumberRaw": null,
+    "IsTelephonePreferenceService": null,
+    "TelephonePreferenceService": "No",
+    "ContactName": null,
+    "ContactPhoneNumber": null,
+    "ContactPhoneNumberRaw": null,
+    "AreaPerEmployee": null,
+    "LocationType": "Single Location",
+    "OfficeType": 5,
+    "YearEstablished": null,
+    "EmployeeCount": {
+      "Display": "0",
+      "Raw": 0
+    },
+    "SIC": {
+      "Summary": null,
+      "Code": null,
+      "CodeVersion": null,
+      "Text": null,
+      "Id": null
+    },
+    "NAICS": {
+      "Summary": null,
+      "Code": null,
+      "CodeVersion": null,
+      "Text": null,
+      "Id": null
+    },
+    "Company": {
+      "Industry": "Professional, Scientific, and Technical Services",
+      "IndustryType": 12,
+      "CompanyType": "Private",
+      "CompanyTypeId": 1,
+      "Stock": null,
+      "Territory": null,
+      "AreaType": 0,
+      "Structure": null,
+      "OrganizationType": 0,
+      "Headquartered": "Irvine, CA",
+      "YearEstablished": null,
+      "LocationCount": {
+        "Display": "1",
+        "Raw": 1
+      },
+      "EmployeeCount": null,
+      "TotalAreaOccupied": {
+        "AlternateDisplay": "1,388",
+        "Display": "1,388 SF",
+        "Value": "1,388",
+        "Code": "[sft_i]",
+        "Raw": 1388
+      },
+      "AverageAreaOccupied": {
+        "AlternateDisplay": "1,388",
+        "Display": "1,388 SF",
+        "Value": "1,388",
+        "Code": "[sft_i]",
+        "Raw": 1388
+      }
+    },
+    "lease_deal_id": 257697771,
+    "property_id": 30549,
+    "extraction_timestamp": "2025-09-01T10:41:17.720670",
+    "company_id": "tenant_b5f62cdd",
+    "company_type": "tenant",
+    "source": "lease_deal_tenant"
+  }
+}

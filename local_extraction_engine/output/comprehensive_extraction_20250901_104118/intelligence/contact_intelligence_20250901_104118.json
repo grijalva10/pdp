@@ -1,0 +1,26 @@
+{
+  "4730205": {
+    "contact_id": 4730205,
+    "name": null,
+    "title": null,
+    "company_id": 24368668,
+    "decision_authority": "unknown",
+    "contact_role_type": "property_owner",
+    "communication_channels": [],
+    "influence_score": 5.0,
+    "targeting_priority": "low",
+    "analysis_timestamp": "2025-09-01T10:41:18.083147"
+  },
+  "119173681": {
+    "contact_id": 119173681,
+    "name": null,
+    "title": null,
+    "company_id": 187853821,
+    "decision_authority": "unknown",
+    "contact_role_type": "property_owner",
+    "communication_channels": [],
+    "influence_score": 5.0,
+    "targeting_priority": "low",
+    "analysis_timestamp": "2025-09-01T10:41:18.083164"
+  }
+}
