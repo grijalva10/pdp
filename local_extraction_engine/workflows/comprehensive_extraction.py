@@ -544,7 +544,7 @@ class ComprehensiveExtractionWorkflow:
                     "created_timestamp": datetime.now().isoformat()
                 })
         
-        # Create company -> lease deal relationships from contact data
+        # Create company -> lease deal relationships from contact data (landlords)
         for contact_data in self.raw_data["lease_deal_contacts"]:
             lease_deal_id = contact_data.get("lease_deal_id")
             for landlord in contact_data.get("Landlord", []):
@@ -557,6 +557,103 @@ class ComprehensiveExtractionWorkflow:
                         "role": "landlord",
                         "created_timestamp": datetime.now().isoformat()
                     })
+        
+        # Create company -> lease deal relationships from tenant data (tenants)
+        for tenant_data in self.raw_data["lease_deal_tenants"]:
+            lease_deal_id = tenant_data.get("lease_deal_id")
+            if tenant_data.get("Name") and lease_deal_id:
+                # Generate same company ID as used in _process_companies
+                company_name = tenant_data.get("Name", "")
+                company_id = f"tenant_{hashlib.md5(company_name.encode()).hexdigest()[:8]}"
+                
+                relationships.append({
+                    "relationship_type": "company_lease_deal",
+                    "company_id": company_id,
+                    "lease_deal_id": lease_deal_id,
+                    "role": "tenant",
+                    "created_timestamp": datetime.now().isoformat()
+                })
+        
+        # Create contact -> company relationships
+        for contact_id, contact in self.processed_data["contacts"].items():
+            company_id = contact.get("company_id")
+            if company_id:
+                relationships.append({
+                    "relationship_type": "contact_company",
+                    "contact_id": contact_id,
+                    "company_id": company_id,
+                    "role": contact.get("role", "unknown"),
+                    "created_timestamp": datetime.now().isoformat()
+                })
+        
+        # Create contact -> lease deal relationships (via contact data)
+        for contact_data in self.raw_data["lease_deal_contacts"]:
+            lease_deal_id = contact_data.get("lease_deal_id")
+            for landlord in contact_data.get("Landlord", []):
+                for contact in landlord.get("Contacts", []):
+                    person_id = contact.get("PersonId")
+                    if person_id and lease_deal_id:
+                        relationships.append({
+                            "relationship_type": "contact_lease_deal",
+                            "contact_id": person_id,
+                            "lease_deal_id": lease_deal_id,
+                            "role": "landlord_contact",
+                            "created_timestamp": datetime.now().isoformat()
+                        })
+        
+        # Create contact -> lease deal relationships (tenant contacts)
+        for tenant_data in self.raw_data["lease_deal_tenants"]:
+            lease_deal_id = tenant_data.get("lease_deal_id")
+            if tenant_data.get("ContactName") and lease_deal_id:
+                # Generate same contact ID as used in _process_contacts
+                contact_name = tenant_data.get("ContactName", "")
+                contact_id = f"tenant_contact_{hashlib.md5(contact_name.encode()).hexdigest()[:8]}"
+                
+                relationships.append({
+                    "relationship_type": "contact_lease_deal",
+                    "contact_id": contact_id,
+                    "lease_deal_id": lease_deal_id,
+                    "role": "tenant_contact",
+                    "created_timestamp": datetime.now().isoformat()
+                })
+        
+        # Create contact -> property relationships (via lease deals)
+        for lease_deal_id, lease_deal in self.processed_data["lease_deals"].items():
+            property_id = lease_deal.get("property_id")
+            if property_id:
+                # Link all contacts associated with this lease deal to the property
+                for relationship in relationships:
+                    if (relationship.get("relationship_type") == "contact_lease_deal" and 
+                        relationship.get("lease_deal_id") == lease_deal_id):
+                        contact_id = relationship.get("contact_id")
+                        relationships.append({
+                            "relationship_type": "contact_property",
+                            "contact_id": contact_id,
+                            "property_id": property_id,
+                            "role": relationship.get("role"),
+                            "created_timestamp": datetime.now().isoformat()
+                        })
+        
+        # Create company -> property relationships (via lease deals)
+        for relationship in relationships:
+            if relationship.get("relationship_type") == "company_lease_deal":
+                company_id = relationship.get("company_id")
+                lease_deal_id = relationship.get("lease_deal_id")
+                role = relationship.get("role")
+                
+                # Find the property for this lease deal
+                for ld_id, lease_deal in self.processed_data["lease_deals"].items():
+                    if ld_id == lease_deal_id:
+                        property_id = lease_deal.get("property_id")
+                        if property_id:
+                            relationships.append({
+                                "relationship_type": "company_property",
+                                "company_id": company_id,
+                                "property_id": property_id,
+                                "role": f"{role}_at_property",
+                                "created_timestamp": datetime.now().isoformat()
+                            })
+                        break
         
         self.processed_data["relationships"] = relationships
     
