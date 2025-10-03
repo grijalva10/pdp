@@ -1,0 +1,356 @@
+{
+  "name": "Production CRE Campaign - Excel Integration",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "cronExpression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily 9 AM (Mon-Fri)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Calculate campaign day\nconst campaignStart = new Date('2025-09-18'); // SET YOUR CAMPAIGN START DATE\nconst today = new Date();\nconst daysSinceStart = Math.floor((today - campaignStart) / (1000 * 60 * 60 * 24)) + 1;\n\nreturn [{\n  json: {\n    campaign_day: daysSinceStart,\n    current_date: today.toISOString().split('T')[0],\n    campaign_start: campaignStart.toISOString().split('T')[0]\n  }\n}];"
+      },
+      "id": "calculate-day",
+      "name": "Calculate Campaign Day",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "operation": "getWorksheetData",
+        "workbook": {
+          "__rl": true,
+          "value": "EXCEL_FILE_ID",
+          "mode": "list"
+        },
+        "worksheet": {
+          "__rl": true,
+          "value": "WORKSHEET_NAME",
+          "mode": "list"
+        },
+        "options": {
+          "dataStartRow": 2,
+          "keyRowLocation": "firstRow"
+        }
+      },
+      "id": "read-excel",
+      "name": "Read Contacts from Excel",
+      "type": "n8n-nodes-base.microsoftExcel",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Get campaign day from previous node\nconst campaignData = $input.first().json;\nconst campaignDay = campaignData.campaign_day;\nconst today = new Date();\nconst allContacts = $input.all().slice(1).map(item => item.json); // Skip first item which is campaign data\nconst emailsToSend = [];\n\nfor (const contact of allContacts) {\n  // Skip if no email\n  if (!contact.email || contact.email === '') continue;\n  \n  // Email 1: Send to today's batch if not sent\n  if (contact.batch_number == campaignDay && contact.email1_sent !== true && contact.email1_sent !== 'TRUE') {\n    emailsToSend.push({\n      ...contact,\n      email_type: 'EMAIL_1',\n      subject: 'Institutional Buyer Seeking Off-Market CA Commercial Properties',\n      body: `Dear ${contact.first_name || 'Property Owner'},\n\nI represent an institutional buyer with significant capital actively acquiring commercial properties throughout California. As a principal broker with Lee & Associates, I'm reaching out regarding potential off-market opportunities.\n\n**Your Property:**\n• ${contact.property_address}\n• Type: ${contact.property_type}\n• Building Size: ${contact.building_size_sqft} sq ft\n• Lot Size: ${contact.lot_size_acres} acres\n\n**Our buyer profile:**\n• All-cash transactions with expedited closing capability\n• No financing contingencies or lengthy approval processes\n• Sale-leaseback options available for owners seeking operational continuity\n• 30-45 day closing timeline for qualified properties\n\nWe're specifically targeting well-positioned commercial assets where owners value speed, certainty, and flexibility. The sale-leaseback option allows you to unlock your property's equity while maintaining operational control through a long-term lease arrangement.\n\nGiven current market conditions and our buyer's aggressive acquisition timeline, I'd welcome a brief conversation to discuss your property and explore if this opportunity aligns with your objectives.\n\nWould you be available for a 15-minute call this week?\n\nBest regards,\n\nJeff Grijalva\nLee & Associates | Newport Beach, CA\n(949) 939-2654\njgrijalva@lee-associates.com`\n    });\n  }\n  \n  // Email 2: Send if 7+ days since Email 1 (independent check)\n  if ((contact.email1_sent === true || contact.email1_sent === 'TRUE') && \n      (contact.email2_sent !== true && contact.email2_sent !== 'TRUE') && \n      contact.email1_sent_date) {\n    const daysSinceEmail1 = Math.floor((today - new Date(contact.email1_sent_date)) / (1000 * 60 * 60 * 24));\n    if (daysSinceEmail1 >= 7) {\n      emailsToSend.push({\n        ...contact,\n        email_type: 'EMAIL_2',\n        subject: 'CA Commercial Market Update + Previous Inquiry',\n        body: `Dear ${contact.first_name || 'Property Owner'},\n\nFollowing up on my message regarding our institutional buyer's interest in California commercial properties.\n\nRecent market activity shows institutional buyers are increasingly focused on off-market opportunities due to competitive on-market conditions. Our buyer has successfully closed three transactions in the past 60 days, demonstrating their capability and commitment.\n\n**Your Property Reminder:**\n• ${contact.property_address}\n• ${contact.property_type} - ${contact.building_size_sqft} sq ft\n\nThe sale-leaseback option continues gaining traction among sophisticated property owners seeking to optimize their capital allocation while maintaining operational flexibility.\n\nIf you'd like to understand how your property might fit our buyer's criteria, I'm available for a brief conversation at your convenience.\n\nBest regards,\n\nJeff Grijalva\nLee & Associates | Newport Beach, CA\n(949) 939-2654\njgrijalva@lee-associates.com`\n      });\n    }\n  }\n  \n  // Email 3: Send if 7+ days since Email 2 (independent check)\n  if ((contact.email2_sent === true || contact.email2_sent === 'TRUE') && \n      (contact.email3_sent !== true && contact.email3_sent !== 'TRUE') && \n      contact.email2_sent_date) {\n    const daysSinceEmail2 = Math.floor((today - new Date(contact.email2_sent_date)) / (1000 * 60 * 60 * 24));\n    if (daysSinceEmail2 >= 7) {\n      emailsToSend.push({\n        ...contact,\n        email_type: 'EMAIL_3',\n        subject: 'Final Outreach - Institutional Buyer Opportunity',\n        body: `Dear ${contact.first_name || 'Property Owner'},\n\nThis will be my final outreach regarding our institutional buyer's interest in acquiring California commercial properties.\n\nOur buyer is finalizing their Q4 acquisition targets and moving quickly on qualified opportunities. The combination of all-cash capability, flexible structuring (including sale-leaseback options), and expedited timelines creates a unique window for property owners.\n\n**Your Property:**\n• ${contact.property_address}\n• ${contact.property_type} - ${contact.building_size_sqft} sq ft\n\nIf you'd like to explore this opportunity confidentially, I'm available through the end of this week for a brief discussion.\n\nOtherwise, I'll respect your decision and remove you from this specific inquiry.\n\nThank you for your time and consideration.\n\nJeff Grijalva\nLee & Associates | Newport Beach, CA\n(949) 939-2654\njgrijalva@lee-associates.com`\n      });\n    }\n  }\n}\n\nreturn [{\n  json: {\n    emails_to_send: emailsToSend,\n    total_emails: emailsToSend.length,\n    campaign_day: campaignDay,\n    summary: `Day ${campaignDay}: ${emailsToSend.length} emails to send`\n  }\n}];"
+      },
+      "id": "filter-emails",
+      "name": "Determine Today's Emails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{$json.total_emails}}",
+              "operation": "larger",
+              "value2": 0
+            }
+          ]
+        }
+      },
+      "id": "check-has-emails",
+      "name": "Has Emails to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "emails_to_send"
+      },
+      "id": "split-emails",
+      "name": "Split Into Individual Emails",
+      "type": "n8n-nodes-base.itemLists",
+      "typeVersion": 1,
+      "position": [1340, 200]
+    },
+    {
+      "parameters": {
+        "amount": "={{Math.floor(Math.random() * 180) + 120}}",
+        "unit": "seconds"
+      },
+      "id": "rate-limit",
+      "name": "Wait 2-5 Minutes",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [1560, 200]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "subject": "={{$json.subject}}",
+        "message": "={{$json.body.replace(/\\\\n/g, '\\n')}}",
+        "additionalFields": {
+          "recipients": "={{$json.email}}",
+          "senderName": "Jeff Grijalva"
+        }
+      },
+      "id": "send-email",
+      "name": "Send Email via Outlook",
+      "type": "n8n-nodes-base.microsoftOutlook",
+      "typeVersion": 1,
+      "position": [1780, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Prepare update data for Excel\nconst emailType = $json.email_type;\nconst sentAt = new Date().toISOString();\nconst contactEmail = $json.email;\n\n// Create update object based on email type\nlet updateData = {\n  email: contactEmail\n};\n\nif (emailType === 'EMAIL_1') {\n  updateData.email1_sent = true;\n  updateData.email1_sent_date = sentAt;\n} else if (emailType === 'EMAIL_2') {\n  updateData.email2_sent = true;\n  updateData.email2_sent_date = sentAt;\n} else if (emailType === 'EMAIL_3') {\n  updateData.email3_sent = true;\n  updateData.email3_sent_date = sentAt;\n}\n\nreturn [{\n  json: {\n    ...updateData,\n    email_type_sent: emailType,\n    sent_timestamp: sentAt,\n    contact_name: `${$json.first_name} ${$json.last_name}`,\n    property_address: $json.property_address\n  }\n}];"
+      },
+      "id": "prepare-update",
+      "name": "Prepare Excel Update",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [2000, 200]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "operation": "updateWorksheet",
+        "workbook": {
+          "__rl": true,
+          "value": "EXCEL_FILE_ID",
+          "mode": "list"
+        },
+        "worksheet": {
+          "__rl": true,
+          "value": "WORKSHEET_NAME",
+          "mode": "list"
+        },
+        "options": {
+          "dataStartRow": 2,
+          "keyRowLocation": "firstRow",
+          "lookupColumn": "email"
+        }
+      },
+      "id": "update-excel",
+      "name": "Update Excel Progress",
+      "type": "n8n-nodes-base.microsoftExcel",
+      "typeVersion": 2,
+      "position": [2220, 200]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "SUCCESS"
+            },
+            {
+              "name": "email_sent",
+              "value": "={{$json.email_type_sent}}"
+            },
+            {
+              "name": "sent_to",
+              "value": "={{$json.contact_name}}"
+            },
+            {
+              "name": "sent_at",
+              "value": "={{$json.sent_timestamp}}"
+            },
+            {
+              "name": "property",
+              "value": "={{$json.property_address}}"
+            }
+          ]
+        }
+      },
+      "id": "log-success",
+      "name": "Log Success",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [2440, 200]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "NO_EMAILS"
+            },
+            {
+              "name": "campaign_day",
+              "value": "={{$json.campaign_day}}"
+            },
+            {
+              "name": "message",
+              "value": "={{$json.summary}}"
+            },
+            {
+              "name": "timestamp",
+              "value": "={{new Date().toISOString()}}"
+            }
+          ]
+        }
+      },
+      "id": "log-no-emails",
+      "name": "Log No Emails Today",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [1340, 400]
+    }
+  ],
+  "connections": {
+    "Daily 9 AM (Mon-Fri)": {
+      "main": [
+        [
+          {
+            "node": "Calculate Campaign Day",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate Campaign Day": {
+      "main": [
+        [
+          {
+            "node": "Read Contacts from Excel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Contacts from Excel": {
+      "main": [
+        [
+          {
+            "node": "Determine Today's Emails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Determine Today's Emails": {
+      "main": [
+        [
+          {
+            "node": "Has Emails to Send?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Emails to Send?": {
+      "main": [
+        [
+          {
+            "node": "Split Into Individual Emails",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log No Emails Today",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Into Individual Emails": {
+      "main": [
+        [
+          {
+            "node": "Wait 2-5 Minutes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 2-5 Minutes": {
+      "main": [
+        [
+          {
+            "node": "Send Email via Outlook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email via Outlook": {
+      "main": [
+        [
+          {
+            "node": "Prepare Excel Update",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Excel Update": {
+      "main": [
+        [
+          {
+            "node": "Update Excel Progress",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Excel Progress": {
+      "main": [
+        [
+          {
+            "node": "Log Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "createdAt": "2025-09-18T00:00:00.000Z",
+  "id": "production-excel-campaign",
+  "settings": {},
+  "staticData": null,
+  "tags": [
+    {
+      "id": "production",
+      "name": "Production"
+    },
+    {
+      "id": "excel-integration",
+      "name": "Excel Integration"
+    }
+  ],
+  "triggerCount": 0,
+  "updatedAt": "2025-09-18T00:00:00.000Z",
+  "versionId": "1"
+}

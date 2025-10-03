@@ -1,0 +1,629 @@
+{
+  "name": "Automated CRE Email Campaign - 30 Day Sequence",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "cronExpression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily 9 AM Trigger (Mon-Fri)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "campaign-start",
+              "name": "campaign_start_date",
+              "value": "{{ $vars.CAMPAIGN_START_DATE || '2025-09-18' }}",
+              "type": "string"
+            },
+            {
+              "id": "current-date",
+              "name": "current_date",
+              "value": "={{ new Date().toISOString().split('T')[0] }}",
+              "type": "string"
+            },
+            {
+              "id": "days-since-start",
+              "name": "days_since_start",
+              "value": "={{ Math.floor((new Date() - new Date($json.campaign_start_date)) / (1000 * 60 * 60 * 24)) + 1 }}",
+              "type": "number"
+            }
+          ]
+        }
+      },
+      "id": "calculate-day",
+      "name": "Calculate Campaign Day",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "// CSV Data - Replace this with your processed_property_contacts.csv content\nconst csvData = `property_address,property_type,building_size_sqft,lot_size_acres,company_name,first_name,last_name,full_name,phone_number,email,batch_number,batch_day,email1_sent,email1_sent_date,email2_sent,email2_sent_date,email3_sent,email3_sent_date,responded,response_date\n\"2151 Michelson Dr - 2151 Michelson, Irvine, CA 92612\",Office,105505,5,Simplex Realty Service Inc,Roger,Doebke,Roger Doebke,(949) 833-8455 (p),rogerdoebke@simplexrealty.com,1,1,false,,false,,false,,false,\n\"5650 El Camino Real - Carlsbad Gateway Center, Carlsbad, CA 92008\",Office,50071,13,Judson Cornish,Judson,Cornish,Judson Cornish,(858) 454-7167 (p),judc@me.com,1,1,false,,false,,false,,false,\n\"915 W Imperial Hwy, Brea, CA 92821\",Office,82250,4,Healthcare Property Advisors,James,McGrade,James McGrade,(714) 871-8886 (p),james.mcgrade@ii-hpa.com,1,1,false,,false,,false,,false,\n\"2560-2566 Catamaran Way, Chula Vista, CA 91914\",Office,12790,13,Tav Parsad LLC,Jasneet,Sabharwal,Jasneet Sabharwal,(858) 761-1566 (p),jasneets@hotmail.com,1,1,false,,false,,false,,false,\n\"870 N Mountain Ave, Upland, CA 91786\",Office,72466,9,\"Sunny Hills Management Company, Inc.\",Donald,Lam,Donald Lam,(626) 430-9066 (p),dlam@sunnyhillspalladium.com,1,1,false,,false,,false,,false,`;\n\n// Parse CSV function\nfunction parseCSV(csvText) {\n  const lines = csvText.trim().split('\\n');\n  const headers = lines[0].split(',').map(h => h.trim().replace(/\"/g, ''));\n  const contacts = [];\n  \n  for (let i = 1; i < lines.length; i++) {\n    const line = lines[i];\n    if (!line.trim()) continue;\n    \n    // Handle CSV parsing with quoted fields\n    const values = [];\n    let currentValue = '';\n    let inQuotes = false;\n    \n    for (let j = 0; j < line.length; j++) {\n      const char = line[j];\n      \n      if (char === '\"') {\n        inQuotes = !inQuotes;\n      } else if (char === ',' && !inQuotes) {\n        values.push(currentValue.trim());\n        currentValue = '';\n      } else {\n        currentValue += char;\n      }\n    }\n    values.push(currentValue.trim()); // Add the last value\n    \n    const contact = {};\n    headers.forEach((header, index) => {\n      let value = values[index] || '';\n      // Clean up the value\n      value = value.replace(/^\"|\"$/g, '').trim();\n      \n      // Convert boolean strings\n      if (value.toLowerCase() === 'false') value = false;\n      if (value.toLowerCase() === 'true') value = true;\n      \n      // Convert numbers\n      if (header === 'batch_number' || header === 'batch_day' || header === 'building_size_sqft' || header === 'lot_size_acres') {\n        value = value ? parseInt(value) : 0;\n      }\n      \n      contact[header] = value;\n    });\n    \n    contacts.push(contact);\n  }\n  \n  return contacts;\n}\n\n// Parse the CSV and return as n8n items\nconst contacts = parseCSV(csvData);\nreturn contacts.map(contact => ({ json: contact }));"
+      },
+      "id": "load-contacts",
+      "name": "Load All Contacts (Paste CSV Here)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "email1-contacts",
+              "name": "email1_batch",
+              "value": "={{ $input.all().filter(contact => contact.json.batch_number === $node['Calculate Campaign Day'].json.days_since_start && !contact.json.email1_sent) }}",
+              "type": "array"
+            },
+            {
+              "id": "email2-contacts",
+              "name": "email2_batch",
+              "value": "={{ $input.all().filter(contact => !contact.json.email2_sent && contact.json.email1_sent && Math.floor((new Date() - new Date(contact.json.email1_sent_date)) / (1000 * 60 * 60 * 24)) >= 7) }}",
+              "type": "array"
+            },
+            {
+              "id": "email3-contacts",
+              "name": "email3_batch",
+              "value": "={{ $input.all().filter(contact => !contact.json.email3_sent && contact.json.email2_sent && Math.floor((new Date() - new Date(contact.json.email2_sent_date)) / (1000 * 60 * 60 * 24)) >= 7) }}",
+              "type": "array"
+            }
+          ]
+        }
+      },
+      "id": "determine-batches",
+      "name": "Determine Today's Batches",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "has-email1",
+              "leftValue": "={{ $json.email1_batch.length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ]
+        }
+      },
+      "id": "check-email1-batch",
+      "name": "Has Email 1 to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1120, 200]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "has-email2",
+              "leftValue": "={{ $json.email2_batch.length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ]
+        }
+      },
+      "id": "check-email2-batch",
+      "name": "Has Email 2 to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1120, 400]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "has-email3",
+              "leftValue": "={{ $json.email3_batch.length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ]
+        }
+      },
+      "id": "check-email3-batch",
+      "name": "Has Email 3 to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1120, 600]
+    },
+    {
+      "parameters": {
+        "fieldsToSplitOut": "email1_batch",
+        "options": {}
+      },
+      "id": "split-email1",
+      "name": "Split Email 1 Contacts",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [1340, 200]
+    },
+    {
+      "parameters": {
+        "fieldsToSplitOut": "email2_batch",
+        "options": {}
+      },
+      "id": "split-email2",
+      "name": "Split Email 2 Contacts",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [1340, 400]
+    },
+    {
+      "parameters": {
+        "fieldsToSplitOut": "email3_batch",
+        "options": {}
+      },
+      "id": "split-email3",
+      "name": "Split Email 3 Contacts",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [1340, 600]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "email1-subject",
+              "name": "subject",
+              "value": "Institutional Buyer Seeking Off-Market CA Commercial Properties",
+              "type": "string"
+            },
+            {
+              "id": "email1-body",
+              "name": "email_body",
+              "value": "Dear {{ $json.first_name || 'Property Owner' }},\\n\\nI represent an institutional buyer with significant capital actively acquiring commercial properties throughout California. As a principal broker with Lee & Associates, I'm reaching out regarding potential off-market opportunities.\\n\\n**Your Property:**\\n• {{ $json.property_address }}\\n• Type: {{ $json.property_type }}\\n• Building Size: {{ $json.building_size_sqft }} sq ft\\n• Lot Size: {{ $json.lot_size_acres }} acres\\n\\n**Our buyer profile:**\\n• All-cash transactions with expedited closing capability\\n• No financing contingencies or lengthy approval processes\\n• Sale-leaseback options available for owners seeking operational continuity\\n• 30-45 day closing timeline for qualified properties\\n\\nWe're specifically targeting well-positioned commercial assets where owners value speed, certainty, and flexibility. The sale-leaseback option allows you to unlock your property's equity while maintaining operational control through a long-term lease arrangement.\\n\\nGiven current market conditions and our buyer's aggressive acquisition timeline, I'd welcome a brief conversation to discuss your property and explore if this opportunity aligns with your objectives.\\n\\nWould you be available for a 15-minute call this week?\\n\\nBest regards,\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*Lee & Associates - North America's largest broker-owned commercial real estate firm*\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*",
+              "type": "string"
+            },
+            {
+              "id": "recipient-email",
+              "name": "to_email",
+              "value": "={{ $json.email }}",
+              "type": "string"
+            },
+            {
+              "id": "email-type",
+              "name": "email_type",
+              "value": "EMAIL_1",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "prepare-email1",
+      "name": "Prepare Email 1",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [1560, 200]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "email2-subject",
+              "name": "subject",
+              "value": "CA Commercial Market Update + Previous Inquiry",
+              "type": "string"
+            },
+            {
+              "id": "email2-body",
+              "name": "email_body",
+              "value": "Dear {{ $json.first_name || 'Property Owner' }},\\n\\nFollowing up on my message regarding our institutional buyer's interest in California commercial properties.\\n\\nRecent market activity shows institutional buyers are increasingly focused on off-market opportunities due to competitive on-market conditions. Our buyer has successfully closed three transactions in the past 60 days, demonstrating their capability and commitment.\\n\\n**Your Property Reminder:**\\n• {{ $json.property_address }}\\n• {{ $json.property_type }} - {{ $json.building_size_sqft }} sq ft\\n\\nThe sale-leaseback option continues gaining traction among sophisticated property owners seeking to optimize their capital allocation while maintaining operational flexibility.\\n\\nIf you'd like to understand how your property might fit our buyer's criteria, I'm available for a brief conversation at your convenience.\\n\\nBest regards,\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*",
+              "type": "string"
+            },
+            {
+              "id": "recipient-email-2",
+              "name": "to_email",
+              "value": "={{ $json.email }}",
+              "type": "string"
+            },
+            {
+              "id": "email-type-2",
+              "name": "email_type",
+              "value": "EMAIL_2",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "prepare-email2",
+      "name": "Prepare Email 2",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [1560, 400]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "email3-subject",
+              "name": "subject",
+              "value": "Final Outreach - Institutional Buyer Opportunity",
+              "type": "string"
+            },
+            {
+              "id": "email3-body",
+              "name": "email_body",
+              "value": "Dear {{ $json.first_name || 'Property Owner' }},\\n\\nThis will be my final outreach regarding our institutional buyer's interest in acquiring California commercial properties.\\n\\nOur buyer is finalizing their Q4 acquisition targets and moving quickly on qualified opportunities. The combination of all-cash capability, flexible structuring (including sale-leaseback options), and expedited timelines creates a unique window for property owners.\\n\\n**Your Property:**\\n• {{ $json.property_address }}\\n• {{ $json.property_type }} - {{ $json.building_size_sqft }} sq ft\\n\\nIf you'd like to explore this opportunity confidentially, I'm available through the end of this week for a brief discussion.\\n\\nOtherwise, I'll respect your decision and remove you from this specific inquiry.\\n\\nThank you for your time and consideration.\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*",
+              "type": "string"
+            },
+            {
+              "id": "recipient-email-3",
+              "name": "to_email",
+              "value": "={{ $json.email }}",
+              "type": "string"
+            },
+            {
+              "id": "email-type-3",
+              "name": "email_type",
+              "value": "EMAIL_3",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "prepare-email3",
+      "name": "Prepare Email 3",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [1560, 600]
+    },
+    {
+      "parameters": {
+        "amount": "={{ Math.floor(Math.random() * 180) + 120 }}",
+        "unit": "seconds"
+      },
+      "id": "rate-limit",
+      "name": "Rate Limit (2-5 min random)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [1780, 400]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "operation": "send",
+        "bodyContentType": "html",
+        "subject": "={{ $json.subject }}",
+        "toRecipients": "={{ $json.to_email }}",
+        "message": "={{ $json.email_body.replace(/\\\\n/g, '<br>').replace(/\\*\\*(.*?)\\*\\*/g, '<strong>$1</strong>').replace(/\\*(.*?)\\*/g, '<em>$1</em>') }}",
+        "additionalFields": {
+          "replyTo": "jgrijalva@lee-associates.com",
+          "senderEmail": "jgrijalva@lee-associates.com"
+        }
+      },
+      "id": "send-email",
+      "name": "Send Email via Outlook",
+      "type": "n8n-nodes-base.microsoftOutlook",
+      "typeVersion": 2.2,
+      "position": [2000, 400]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "log-success",
+              "name": "status",
+              "value": "SUCCESS",
+              "type": "string"
+            },
+            {
+              "id": "log-email-type",
+              "name": "email_type_sent",
+              "value": "={{ $json.email_type }}",
+              "type": "string"
+            },
+            {
+              "id": "log-recipient",
+              "name": "sent_to",
+              "value": "={{ $json.to_email }}",
+              "type": "string"
+            },
+            {
+              "id": "log-timestamp",
+              "name": "sent_at",
+              "value": "={{ new Date().toISOString() }}",
+              "type": "string"
+            },
+            {
+              "id": "log-campaign-day",
+              "name": "campaign_day",
+              "value": "={{ $node['Calculate Campaign Day'].json.days_since_start }}",
+              "type": "number"
+            }
+          ]
+        }
+      },
+      "id": "log-send",
+      "name": "Log Email Send",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [2220, 400]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "filePath": "{{ $vars.CSV_FILE_PATH || '/data/processed_property_contacts.csv' }}",
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "email1_sent": "={{ $json.email_type_sent === 'EMAIL_1' ? true : undefined }}",
+            "email1_sent_date": "={{ $json.email_type_sent === 'EMAIL_1' ? $json.sent_at : undefined }}",
+            "email2_sent": "={{ $json.email_type_sent === 'EMAIL_2' ? true : undefined }}",
+            "email2_sent_date": "={{ $json.email_type_sent === 'EMAIL_2' ? $json.sent_at : undefined }}",
+            "email3_sent": "={{ $json.email_type_sent === 'EMAIL_3' ? true : undefined }}",
+            "email3_sent_date": "={{ $json.email_type_sent === 'EMAIL_3' ? $json.sent_at : undefined }}"
+          }
+        },
+        "options": {
+          "keyColumn": "email"
+        }
+      },
+      "id": "update-csv",
+      "name": "Update CSV Progress",
+      "type": "n8n-nodes-base.csvWrite",
+      "typeVersion": 2,
+      "position": [2440, 400]
+    }
+  ],
+  "connections": {
+    "Daily 9 AM Trigger (Mon-Fri)": {
+      "main": [
+        [
+          {
+            "node": "Calculate Campaign Day",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate Campaign Day": {
+      "main": [
+        [
+          {
+            "node": "Load All Contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load All Contacts": {
+      "main": [
+        [
+          {
+            "node": "Determine Today's Batches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Determine Today's Batches": {
+      "main": [
+        [
+          {
+            "node": "Has Email 1 to Send?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Has Email 2 to Send?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Has Email 3 to Send?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Email 1 to Send?": {
+      "main": [
+        [
+          {
+            "node": "Split Email 1 Contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Email 2 to Send?": {
+      "main": [
+        [
+          {
+            "node": "Split Email 2 Contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Email 3 to Send?": {
+      "main": [
+        [
+          {
+            "node": "Split Email 3 Contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Email 1 Contacts": {
+      "main": [
+        [
+          {
+            "node": "Prepare Email 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Email 2 Contacts": {
+      "main": [
+        [
+          {
+            "node": "Prepare Email 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Email 3 Contacts": {
+      "main": [
+        [
+          {
+            "node": "Prepare Email 3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Email 1": {
+      "main": [
+        [
+          {
+            "node": "Rate Limit (2-5 min random)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Email 2": {
+      "main": [
+        [
+          {
+            "node": "Rate Limit (2-5 min random)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Email 3": {
+      "main": [
+        [
+          {
+            "node": "Rate Limit (2-5 min random)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rate Limit (2-5 min random)": {
+      "main": [
+        [
+          {
+            "node": "Send Email via Outlook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email via Outlook": {
+      "main": [
+        [
+          {
+            "node": "Log Email Send",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Email Send": {
+      "main": [
+        [
+          {
+            "node": "Update CSV Progress",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "createdAt": "2025-09-18T00:00:00.000Z",
+  "id": "automated-cre-campaign",
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "staticData": null,
+  "tags": [
+    {
+      "createdAt": "2025-09-18T00:00:00.000Z",
+      "id": "commercial-real-estate",
+      "name": "Commercial Real Estate"
+    },
+    {
+      "createdAt": "2025-09-18T00:00:00.000Z",
+      "id": "automated-campaign",
+      "name": "Automated Campaign"
+    }
+  ],
+  "triggerCount": 0,
+  "updatedAt": "2025-09-18T00:00:00.000Z",
+  "versionId": "1"
+}

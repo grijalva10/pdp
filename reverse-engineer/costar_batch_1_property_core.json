@@ -1,0 +1,66 @@
+[
+  {
+    "operationName": "Sale_Info",
+    "variables": {
+      "propertyId": 20808117,
+      "detailContext": {
+        "propertyTypeId": 5,
+        "countryCode": "USA",
+        "forSaleId": 5217291,
+        "listingId": 33782369,
+        "latitude": 33.68277,
+        "longitude": -117.62128,
+        "tenXListingId": null,
+        "fundKey": null,
+        "isNoteAuction": false
+      }
+    },
+    "query": "query Sale_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    sale_Info(propertyId: $propertyId, detailContext: $detailContext) {\n      header\n      ...saleICFields\n      ...auctionSaleICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment saleICFields on Sale_Info {\n  propertyId\n  hasForSale\n  hasComp\n  forSale\n  saleType\n  capRate\n  forSalePropertyCount\n  forSalePropertyCountLabel\n  status\n  saleStatus\n  lastSaleComp\n  lastCapRate\n  lastSaleType\n  lastSaleDate\n  lastSalePropertyCount\n  lastSalePropertyCountLabel\n  __typename\n}\n\nfragment auctionSaleICFields on Sale_Info {\n  dateLastUpdated {\n    label\n    value\n    __typename\n  }\n  dateOnMarket {\n    label\n    value\n    __typename\n  }\n  netOperatingIncome {\n    label\n    value\n    __typename\n  }\n  auctionPortfolio {\n    label\n    value\n    __typename\n  }\n  highlights {\n    label\n    values\n    __typename\n  }\n  isBrokerCoOpAvailable\n  isFinancingAvailable\n  brokerCoOpUrl\n  __typename\n}"
+  },
+  {
+    "operationName": "Building",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query Building($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    building_Info(propertyId: $propertyId, detailContext: $detailContext) {\n      ...buildingICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment buildingICFields on Building_Info {\n  propertyTypeId\n  propertyDescription\n  isOpportunityZone\n  building {\n    estimatedRent\n    buildingArea\n    typicalFloor\n    buildingHeight\n    coreFactor\n    slabDistance\n    ceilingHeight\n    floorThickness\n    buildingClass\n    rooms\n    units\n    averageUnitSize\n    columnSpacing\n    cranes\n    docks\n    crossDocks\n    driveIns\n    railSpots\n    railLine\n    levelators\n    power\n    averageRoomSize\n    hotelBrand\n    hotelChain\n    elevators\n    elevatorBanks\n    stories\n    sprinklers\n    floorLoad\n    parkingDescription {\n      parkingRatio\n      parkingType {\n        type\n        spaces\n        cost\n        acres\n        __typename\n      }\n      __typename\n    }\n    ownerOccupied\n    tenancy\n    construction\n    truckWells\n    truckPerWell\n    truckCourt\n    utilities\n    propertyMix {\n      name\n      area\n      percentage\n      __typename\n    }\n    affordableUnits\n    buildings\n    marketSegment\n    apartmentRentType\n    affordableRentSubtype\n    metering\n    roof\n    siding\n    walkup\n    unitsPerLargeLandAreaUnits\n    apartmentOwnershipType\n    numberOfBeds\n    bathBedRatio\n    center\n    buildingDepth\n    location\n    retailLocation\n    breeamRating\n    hospitality {\n      rooms\n      hotelLocationType\n      meetingSpace\n      meetingSpaceMaxContig\n      primaryCorridor\n      isAllSuites\n      __typename\n    }\n    __typename\n  }\n  labSpace\n  land\n  buildingPark\n  expenses {\n    taxes\n    operatingExpenses\n    totalExpenses\n    __typename\n  }\n  walkScore\n  walkScoreLink\n  transitScore\n  transitScoreLink\n  institutionName\n  propertySubtype\n  propertyType\n  countryCode\n  renovations {\n    improvementTypes\n    price\n    pricePerBuildingArea\n    startDate\n    endDate\n    __typename\n  }\n  constructionEvents {\n    eventType\n    eventDate\n    __typename\n  }\n  __typename\n}"
+  },
+  {
+    "operationName": "Land_Info",
+    "variables": {
+      "propertyId": 20808117,
+      "detailContext": {
+        "propertyTypeId": 5,
+        "countryCode": "USA",
+        "forSaleId": 5217291,
+        "listingId": 33782369,
+        "latitude": 33.68277,
+        "longitude": -117.62128,
+        "tenXListingId": null,
+        "fundKey": null,
+        "isNoteAuction": false
+      }
+    },
+    "query": "query Land_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    land_Info(propertyId: $propertyId, detailContext: $detailContext) {\n      ...landICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment landICFields on Land_Info {\n  propertyType\n  countryCode\n  landType\n  locationType\n  zoning\n  areaUnit\n  secondaryAreaUnit\n  grossArea\n  netArea\n  minDivSize\n  topographyType\n  maxUnits\n  unitsPerArea\n  unitsPerSecondaryArea\n  densityAllowed\n  secondaryGrossArea\n  secondaryNetArea\n  dimensions\n  numberOfLots\n  onSiteImprovement\n  offSiteImprovements\n  currentUse\n  currentImprovements\n  proposedUses\n  approvals\n  frontage\n  taxes\n  opex\n  totalExpenses\n  opportunityZone\n  walkScore\n  walkScoreLink\n  transitScore\n  transitScoreLink\n  buildingFar\n  cornerLot\n  __typename\n}"
+  },
+  {
+    "operationName": "Amenities_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query Amenities_Info($propertyId: Int!) {\n  propertyDetail {\n    amenities_Info(propertyId: $propertyId) {\n      ...amenitiesICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment amenitiesICFields on Amenities_Info {\n  propertyType\n  amenities\n  unitAmenities\n  roomAmenities\n  __typename\n}"
+  },
+  {
+    "operationName": "BuildingNotes_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query BuildingNotes_Info($propertyId: Int!) {\n  propertyDetail {\n    buildingNotes_Info(propertyId: $propertyId) {\n      ...buildingNotesICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment buildingNotesICFields on BuildingNotes_Info {\n  propertyTypeId\n  note\n  __typename\n}"
+  },
+  {
+    "operationName": "PropertyForSaleHighlights_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query PropertyForSaleHighlights_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    propertyForSaleHighlights(\n      propertyId: $propertyId\n      detailContext: $detailContext\n    ) {\n      header\n      highlights\n      propertyId\n      tenXListingId\n      __typename\n    }\n    __typename\n  }\n}"
+  }
+]

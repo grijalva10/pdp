@@ -42,9 +42,95 @@ sys.path.append(str(project_root))
 from core.session_manager import CoStarSessionManager
 from core.costar_client import CoStarAPIClient
 from workflows.comprehensive_extraction import ComprehensiveExtractionWorkflow
+from workflows.for_sale_extraction import ForSaleExtractionWorkflow
+from workflows.property_contact_extraction import PropertyContactExtractionWorkflow
 from data_processors.normalizer import DataNormalizer
 from supabase_sync.uploader import SupabaseUploader
 from config.settings_manager import SettingsManager, create_settings_from_args
+
+def _create_simulation_data(config: Dict) -> Dict:
+    """
+    Create comprehensive simulation data for testing CSV export and workflow functionality
+    
+    Args:
+        config: Workflow configuration
+        
+    Returns:
+        Simulated extraction results with realistic data
+    """
+    return {
+        "raw_data": {
+            "property_search": {"searchResult": {"Pins": [{"i": 123456}, {"i": 789012}]}}
+        },
+        "processed_data": {
+            "filtered_contacts": {
+                "trueowner_123456_p001": {
+                    "property_id": 123456,
+                    "contact_type": "true_owner",
+                    "company": {
+                        "company_id": "comp001",
+                        "name": "Sample Real Estate Holdings LLC",
+                        "address": ["123 Business St", "Irvine, CA 92618"]
+                    },
+                    "contact": {
+                        "personId": "p001",
+                        "name": "John Smith",
+                        "email": "john.smith@sampleholdings.com",
+                        "phoneNumbers": ["(949) 555-0123", "(949) 555-0124"]
+                    }
+                },
+                "trueowner_789012_p002": {
+                    "property_id": 789012,
+                    "contact_type": "true_owner",
+                    "company": {
+                        "company_id": "comp002",
+                        "name": "Pacific Commercial Properties",
+                        "address": ["456 Commerce Ave", "Newport Beach, CA 92660"]
+                    },
+                    "contact": {
+                        "personId": "p002",
+                        "name": "Sarah Johnson",
+                        "email": "sarah.johnson@pacificcommercial.com",
+                        "phoneNumbers": ["(714) 555-0456"]
+                    }
+                }
+            },
+            "properties": {
+                123456: {
+                    "property_id": 123456,
+                    "data": {
+                        "propertyDetailHeader": {
+                            "addressHeader": "530 Technology Dr",
+                            "addressLine3": "Irvine, CA 92618",
+                            "propertyType": 5,
+                            "buildingSize": "74,426",
+                            "buildingSizeLabel": "SF RBA",
+                            "landSize": "5.60",
+                            "landSizeLabel": "AC Lot"
+                        }
+                    }
+                },
+                789012: {
+                    "property_id": 789012,
+                    "data": {
+                        "propertyDetailHeader": {
+                            "addressHeader": "1000 Corporate Center",
+                            "addressLine3": "Newport Beach, CA 92660",
+                            "propertyType": 5,
+                            "buildingSize": "125,000",
+                            "buildingSizeLabel": "SF RBA",
+                            "landSize": "8.2",
+                            "landSizeLabel": "AC Lot"
+                        }
+                    }
+                }
+            },
+            "companies": {},
+            "relationships": []
+        },
+        "statistics": {"properties_found": 2, "properties_processed": 2, "filtered_contacts_saved": 2},
+        "configuration": config
+    }
 
 class DailyOrchestrator:
     """
@@ -672,6 +758,236 @@ class DailyOrchestrator:
     
 
 
+async def run_for_sale_extraction(args):
+    """
+    Run for-sale property extraction workflow
+    
+    Args:
+        args: Command line arguments from argparse
+    """
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+        handlers=[
+            logging.FileHandler(f'logs/for_sale_extraction_{datetime.now().strftime("%Y%m%d_%H%M%S")}.log'),
+            logging.StreamHandler(sys.stdout)
+        ]
+    )
+    
+    logger = logging.getLogger(__name__)
+    logger.info("=== Starting For-Sale Property Extraction ===")
+    
+    try:
+        # Parse property types
+        property_type_map = {"office": 5, "retail": 2, "industrial": 7, "flex": 6}
+        property_types = []
+        for prop_type in args.property_types.split(','):
+            prop_type = prop_type.strip().lower()
+            if prop_type in property_type_map:
+                property_types.append(property_type_map[prop_type])
+            else:
+                try:
+                    property_types.append(int(prop_type))
+                except ValueError:
+                    logger.warning(f"Unknown property type: {prop_type}")
+        
+        # Parse bounding box (default to Orange County)
+        if args.bounding_box:
+            coords = args.bounding_box.split(',')
+            if len(coords) == 4:
+                lat1, lon1, lat2, lon2 = map(float, coords)
+                bounding_box = {
+                    "UpperLeft": {"Latitude": lat1, "Longitude": lon1},
+                    "LowerRight": {"Latitude": lat2, "Longitude": lon2}
+                }
+            else:
+                logger.error("Bounding box must be in format: lat1,lon1,lat2,lon2")
+                return
+        else:
+            # Default Orange County bounding box
+            bounding_box = {
+                "UpperLeft": {"Latitude": 34.005742734685086, "Longitude": -118.32404318886717},
+                "LowerRight": {"Latitude": 33.32797749273126, "Longitude": -117.20481101113279}
+            }
+        
+        # Create search criteria
+        search_criteria = ForSaleExtractionWorkflow.create_search_criteria(
+            bounding_box=bounding_box,
+            property_types=property_types,
+            page_size=args.page_size or 100,
+            page_number=1
+        )
+        
+        # Create workflow config
+        config = {
+            "search_criteria": search_criteria,
+            "processing": {
+                "max_properties": args.max_properties,
+                "rate_limit_delay": 1.0,
+                "max_concurrent_requests": 10
+            },
+            "output": {
+                "save_raw_data": True,
+                "create_reports": True
+            }
+        }
+        
+        if args.simulation:
+            logger.info("Running in SIMULATION mode - no actual API calls will be made")
+            # Create simulated results
+            results = {
+                "raw_data": {"for_sale_search": {"searchResult": {"Pins": [{"i": 123456}]}}},
+                "statistics": {"properties_found": 1, "properties_processed": 1},
+                "configuration": config
+            }
+            logger.info("Simulation completed successfully")
+        else:
+            # Initialize session manager
+            session_manager = CoStarSessionManager()
+            
+            # Define the workflow execution function
+            async def run_workflow(authenticated_tab):
+                # Initialize API client and workflow
+                api_client = CoStarAPIClient(authenticated_tab)
+                api_client.initialize()
+                
+                workflow = ForSaleExtractionWorkflow(api_client, config)
+                
+                # Execute extraction
+                nonlocal results
+                results = await workflow.execute_extraction()
+                
+                # Save results if requested
+                if args.save_local:
+                    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+                    output_dir = f"output/for_sale_extraction_{timestamp}"
+                    await workflow.save_extraction_results(output_dir)
+                    logger.info(f"Results saved to {output_dir}")
+            
+            # Initialize results variable
+            results = None
+            
+            # Run workflow with authenticated session
+            await session_manager.run_with_session(run_workflow)
+        
+        logger.info("=== For-Sale Property Extraction Completed ===")
+        
+    except Exception as e:
+        logger.error(f"For-sale extraction failed: {str(e)}")
+        raise
+
+async def run_property_contact_extraction(args):
+    """
+    Run property contact extraction workflow focusing on true owners
+    
+    Args:
+        args: Command line arguments from argparse
+    """
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+        handlers=[
+            logging.FileHandler(f'logs/property_contact_extraction_{datetime.now().strftime("%Y%m%d_%H%M%S")}.log'),
+            logging.StreamHandler(sys.stdout)
+        ]
+    )
+    
+    logger = logging.getLogger(__name__)
+    logger.info("=== Starting Property Contact Extraction ===")
+    
+    try:
+        # Create custom search payload with max_properties or result_limit
+        # If max_properties is specified, use it as the search limit for efficiency
+        search_limit = args.max_properties if args.max_properties else args.result_limit
+        search_payload = PropertyContactExtractionWorkflow.create_custom_search_payload(
+            result_limit=search_limit
+        )
+        
+        # Create workflow config
+        config = {
+            "search_payload": search_payload,
+            "processing": {
+                "max_properties": args.max_properties,
+                "rate_limit_delay": 1.0,
+                "max_concurrent_requests": 10
+            },
+            "filtering": {
+                "require_true_owner": True,
+                "require_company_name": True,
+                "require_contact_name": True,
+                "require_phone": True,
+                "require_email": True
+            },
+            "output": {
+                "save_raw_data": True,
+                "save_processed_data": True
+            }
+        }
+        
+        if args.simulation:
+            logger.info("Running in SIMULATION mode - no actual API calls will be made")
+            results = _create_simulation_data(config)
+            
+            # Save simulation results if requested to test CSV export
+            if args.save_local:
+                # Create a temporary workflow to use its save method
+                workflow = PropertyContactExtractionWorkflow(None, config)
+                workflow.processed_data = results["processed_data"]
+                workflow.stats = results["statistics"]
+                
+                timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+                output_dir = f"output/property_contact_extraction_simulation_{timestamp}"
+                await workflow.save_extraction_results(output_dir)
+                logger.info(f"Simulation results saved to {output_dir}")
+            
+            logger.info("Simulation completed successfully")
+        else:
+            # Initialize session manager
+            session_manager = CoStarSessionManager()
+            
+            # Define the workflow execution function
+            async def run_workflow(authenticated_tab):
+                # Initialize API client and workflow
+                api_client = CoStarAPIClient(authenticated_tab)
+                api_client.initialize()
+                
+                workflow = PropertyContactExtractionWorkflow(api_client, config)
+                
+                # Execute extraction
+                nonlocal results
+                results = await workflow.execute_extraction()
+                
+                # Save results if requested
+                if args.save_local:
+                    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+                    output_dir = f"output/property_contact_extraction_{timestamp}"
+                    await workflow.save_extraction_results(output_dir)
+                    logger.info(f"Results saved to {output_dir}")
+            
+            # Initialize results variable
+            results = None
+            
+            # Run workflow with authenticated session
+            await session_manager.run_with_session(run_workflow)
+        
+        # Log final statistics
+        if results and "statistics" in results:
+            stats = results["statistics"]
+            logger.info("=== EXTRACTION SUMMARY ===")
+            logger.info(f"Properties Found: {stats.get('properties_found', 0)}")
+            logger.info(f"Properties Processed: {stats.get('properties_processed', 0)}")
+            logger.info(f"Contacts Extracted: {stats.get('contacts_extracted', 0)}")
+            logger.info(f"Filtered Contacts Saved: {stats.get('filtered_contacts_saved', 0)}")
+            logger.info(f"API Calls Made: {stats.get('api_calls_made', 0)}")
+            if stats.get('errors'):
+                logger.warning(f"Errors Encountered: {len(stats['errors'])}")
+        
+        logger.info("=== Property Contact Extraction Completed ===")
+        
+    except Exception as e:
+        logger.error(f"Property contact extraction failed: {str(e)}")
+        raise
+
 async def main():
     """Main entry point"""
         
@@ -709,6 +1025,22 @@ async def main():
     comp_ext_parser.add_argument('--max-properties', type=int, help='Limit properties for testing (default: no limit)')
     comp_ext_parser.add_argument('--simulation', action='store_true', help='Run in simulation mode for testing')
     comp_ext_parser.add_argument('--save-local', action='store_true', default=True, help='Save results locally (default: true)')
+    
+    # for-sale-extraction subcommand
+    for_sale_parser = subparsers.add_parser('for-sale-extraction', help='Run for-sale property extraction for investment opportunities')
+    for_sale_parser.add_argument('--bounding-box', type=str, help='Geographic bounds as "lat1,lon1,lat2,lon2" (default: Orange County)')
+    for_sale_parser.add_argument('--property-types', type=str, default='office,retail', help='Property types to extract (default: office,retail)')
+    for_sale_parser.add_argument('--page-size', type=int, default=100, help='Properties per page (default: 100)')
+    for_sale_parser.add_argument('--max-properties', type=int, help='Limit properties for testing (default: no limit)')
+    for_sale_parser.add_argument('--simulation', action='store_true', help='Run in simulation mode for testing')
+    for_sale_parser.add_argument('--save-local', action='store_true', default=True, help='Save results locally (default: true)')
+    
+    # property-contact-extraction subcommand
+    prop_contact_parser = subparsers.add_parser('property-contact-extraction', help='Run property contact extraction focusing on true owners')
+    prop_contact_parser.add_argument('--max-properties', type=int, help='Limit properties for testing (default: no limit)')
+    prop_contact_parser.add_argument('--simulation', action='store_true', help='Run in simulation mode for testing')
+    prop_contact_parser.add_argument('--save-local', action='store_true', default=True, help='Save results locally (default: true)')
+    prop_contact_parser.add_argument('--result-limit', type=int, default=100, help='Maximum number of properties to return from search (default: 100)')
     
     args = parser.parse_args()
     
@@ -781,6 +1113,16 @@ async def main():
         )
         
         await orchestrator.run_comprehensive_extraction()
+        return
+    
+    # Handle for-sale-extraction subcommand
+    if args.command == 'for-sale-extraction':
+        await run_for_sale_extraction(args)
+        return
+    
+    # Handle property-contact-extraction subcommand
+    if args.command == 'property-contact-extraction':
+        await run_property_contact_extraction(args)
         return
     
     # Initialize settings manager

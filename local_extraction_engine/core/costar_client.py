@@ -326,6 +326,68 @@ class CoStarAPIClient:
                 self.logger.debug(f"Response keys: {list(response.keys())}")
             return None
     
+    async def search_properties_list(self, search_payload: Dict) -> Optional[Dict]:
+        """
+        Search for properties using the list-properties endpoint
+        
+        Args:
+            search_payload: Complete search payload in the format:
+                {
+                    "0": {...search_criteria...},
+                    "1": 9999,  # limit
+                    "2": 1,     # page  
+                    "3": {...units...},
+                    "4": false,
+                    "5": []
+                }
+        
+        Returns:
+            Property search response with searchResult.Pins or None if failed
+        """
+        # Use the full URL for list-properties endpoint as specified in user's example
+        url = "https://product.costar.com/bff2/property/search/list-properties"
+        
+        try:
+            self.logger.info(f"Searching properties with list-properties endpoint")
+            self.logger.debug(f"Search payload keys: {list(search_payload.keys())}")
+            
+            # Use direct tab.request.post like other working endpoints
+            response = await self.tab.request.post(url, json=search_payload, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    result = response.json()
+                    self.logger.debug(f"Response JSON parsed successfully")
+                    
+                    if result and "searchResult" in result:
+                        search_result = result["searchResult"]
+                        if "Pins" in search_result:
+                            pins = search_result["Pins"]
+                            self.logger.info(f"Found {len(pins)} properties from search")
+                            return result
+                        else:
+                            self.logger.warning("Search successful but no Pins found in searchResult")
+                            self.logger.debug(f"SearchResult keys: {list(search_result.keys()) if isinstance(search_result, dict) else 'Not a dict'}")
+                            return result
+                    else:
+                        self.logger.error("Invalid property list search response - no searchResult")
+                        self.logger.debug(f"Full response keys: {list(result.keys()) if isinstance(result, dict) else type(result)}")
+                        # Return result anyway so we can debug the structure
+                        return result
+                        
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.error(f"Property list search response not JSON: {content}")
+                    return None
+            else:
+                status = response.status if hasattr(response, 'status') else 'Unknown'
+                self.logger.error(f"Property list search failed with status: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property list search failed: {str(e)}")
+            return None
+    
     async def get_property_tenants(self, property_id: int) -> Optional[Dict]:
         """
         Get tenant roster for a specific property
@@ -682,6 +744,313 @@ class CoStarAPIClient:
                 
         except Exception as e:
             self.logger.error(f"Spaces for lease request error for property {property_id}: {str(e)}")
+            return None
+    
+    # FOR-SALE PROPERTY METHODS
+    
+    async def search_for_sale_properties(self, search_criteria: Dict) -> Optional[Dict]:
+        """
+        Search for for-sale properties using the property search endpoint
+        
+        Args:
+            search_criteria: Search payload with BoundingBox, PropertyTypes, and Sale criteria
+            
+        Returns:
+            Search results with property IDs or None if failed
+        """
+        # Use the for-sale property search endpoint
+        url = "https://product.costar.com/bff2/property/search/placards"
+        
+        self.logger.info(f"Searching for-sale properties with criteria keys: {list(search_criteria.keys())}")
+        
+        try:
+            response = await self.tab.request.post(url, json=search_criteria, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    result = response.json()
+                    if result and "searchResult" in result and "Pins" in result["searchResult"]:
+                        pins = result["searchResult"]["Pins"]
+                        self.logger.info(f"Found {len(pins)} for-sale properties")
+                        return result
+                    else:
+                        self.logger.error("Invalid for-sale property search response - no Pins found")
+                        return None
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.error(f"For-sale property search response not JSON: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.error(f"For-sale property search failed with status: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"For-sale property search error: {str(e)}")
+            return None
+    
+    async def get_property_for_sale_list(self, property_id: int) -> Optional[Dict]:
+        """
+        Get for-sale listings for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            For-sale listing details or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/forSaleList"
+        
+        self.logger.debug(f"Getting for-sale list for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"For-sale list response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"For-sale list request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"For-sale list request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_sale_comparables(self, property_id: int) -> Optional[Dict]:
+        """
+        Get sale comparables for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Sale comparables data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/saleComparables"
+        
+        self.logger.debug(f"Getting sale comparables for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Sale comparables response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Sale comparables request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Sale comparables request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_sale_comp_list(self, property_id: int) -> Optional[Dict]:
+        """
+        Get sale comp list for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Sale comp list data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/saleCompList"
+        
+        self.logger.debug(f"Getting sale comp list for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Sale comp list response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Sale comp list request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Sale comp list request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_tenants(self, property_id: int) -> Optional[Dict]:
+        """
+        Get tenants for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Property tenants data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/tenants"
+        
+        self.logger.debug(f"Getting tenants for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property tenants response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property tenants request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property tenants request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_spaces(self, property_id: int) -> Optional[Dict]:
+        """
+        Get spaces for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Property spaces data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/spaces"
+        
+        self.logger.debug(f"Getting spaces for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property spaces response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property spaces request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property spaces request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_contacts(self, property_id: int) -> Optional[Dict]:
+        """
+        Get contacts for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Property contacts data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/contacts"
+        
+        self.logger.debug(f"Getting contacts for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property contacts response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property contacts request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property contacts request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_unit_mix(self, property_id: int) -> Optional[Dict]:
+        """
+        Get unit mix for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Property unit mix data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/UnitMix"
+        
+        self.logger.debug(f"Getting unit mix for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property unit mix response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property unit mix request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property unit mix request error for property {property_id}: {str(e)}")
+            return None
+    
+    async def get_property_stacking_plan(self, property_id: int) -> Optional[Dict]:
+        """
+        Get stacking plan for a specific property
+        
+        Args:
+            property_id: CoStar property ID
+            
+        Returns:
+            Property stacking plan data or None if failed
+        """
+        url = f"{self.BASE_URL}/properties/{property_id}/stackingPlan"
+        
+        self.logger.debug(f"Getting stacking plan for property ID: {property_id}")
+        
+        try:
+            response = await self.tab.request.get(url, timeout=30)
+            
+            if response and response.ok:
+                try:
+                    return response.json()
+                except (ValueError, json.JSONDecodeError) as json_error:
+                    content = response.text[:200] if hasattr(response, 'text') else "No content"
+                    self.logger.warning(f"Property stacking plan response not JSON for property {property_id}: {content}")
+                    return None
+            else:
+                status = response.status_code if response else "no response"
+                self.logger.warning(f"Property stacking plan request failed for property {property_id}: {status}")
+                return None
+                
+        except Exception as e:
+            self.logger.error(f"Property stacking plan request error for property {property_id}: {str(e)}")
             return None
     
     async def get_buyer_seller_contacts(self, comp_id: int, property_id: int, contact_type: str = "buyer") -> Optional[Dict]:

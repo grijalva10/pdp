@@ -1,0 +1,64 @@
+{
+  "queries_requiring_separate_requests": [
+    {
+      "reason": "Complex request object with user preferences",
+      "operationName": "CMBSFinancials_Loans_Info",
+      "variables": {
+        "request": {
+          "propertyId": 20808117,
+          "getMarketFinancials": true,
+          "userPreferences": {
+            "marketId": null,
+            "subDivisionId": null,
+            "RateBasis": "month",
+            "areaUnit": "AC",
+            "buildingAreaUnit": "SF",
+            "flexTreatment": "Industrial",
+            "reletSpaceName": "Direct",
+            "resultPageSize": "4",
+            "defaultTab": "1",
+            "useNewDetailPage": null,
+            "selectedCultureGlobalized": "en-US",
+            "currencyCode": "USD",
+            "lengthUnit": "FT",
+            "distanceUnit": "MI",
+            "countryInGlobal": "USA"
+          }
+        }
+      }
+    },
+    {
+      "reason": "Requires date range and pagination parameters",
+      "operationName": "Changes",
+      "variables": {
+        "propertyId": 20808117,
+        "request": {
+          "changeType": 0,
+          "fromDate": "1969-12-31",
+          "toDate": "2025-09-01",
+          "sortOption": {
+            "order": 1,
+            "sortField": "ChangeDate"
+          },
+          "pageNumber": 1,
+          "pageSize": 20
+        }
+      }
+    },
+    {
+      "reason": "Requires propertyLoanId from previous loan overview response",
+      "operationName": "NonCmbs_Properties",
+      "variables": {
+        "propertyLoanId": 4148506,
+        "propertyLoanCollateralId": 871439
+      }
+    },
+    {
+      "reason": "Requires propertyLoanId from previous response",
+      "operationName": "NonCmbs_Active_Loan_Contacts_Info",
+      "variables": {
+        "propertyLoanId": 4148506
+      }
+    }
+  ]
+}

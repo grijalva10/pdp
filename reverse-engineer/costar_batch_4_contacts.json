@@ -1,0 +1,28 @@
+[
+  {
+    "operationName": "PropertyContacts_Info",
+    "variables": {
+      "propertyId": 20808117,
+      "detailContext": {
+        "propertyTypeId": 5,
+        "countryCode": "USA",
+        "forSaleId": 5217291,
+        "listingId": 33782369,
+        "latitude": 33.68277,
+        "longitude": -117.62128,
+        "tenXListingId": null,
+        "fundKey": null,
+        "isNoteAuction": false
+      }
+    },
+    "query": "query PropertyContacts_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    propertyContacts_Info(propertyId: $propertyId, detailContext: $detailContext) {\n      ...propertyContactsICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment propertyContactsICFields on PropertyContacts_Info {\n  trueOwner\n  hotelOperator\n  recordedOwner\n  ownerType\n  developer\n  propertyManager\n  architect\n  primaryLeasing\n  leasingCompany\n  sublet\n  saleBroker\n  parentCompany\n  freeHolder\n  __typename\n}"
+  },
+  {
+    "operationName": "ContactsDetail",
+    "variables": {
+      "propertyId": 20808117,
+      "fundKey": null
+    },
+    "query": "query ContactsDetail($propertyId: Int!, $fundKey: String) {\n  propertyDetail {\n    propertyContactDetails_info(propertyId: $propertyId) {\n      ...contactDetailsICFields\n      __typename\n    }\n    propertyDetailHeader(propertyId: $propertyId) {\n      id\n      addressHeader\n      __typename\n    }\n    propertyFund(fundKey: $fundKey, propertyId: $propertyId) {\n      fundKey\n      fundAcquisitionDate\n      fundDetail {\n        fundName\n        desc\n        __typename\n      }\n      fundManagerLocations {\n        website\n        logo\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment contactDetailsICFields on PropertyContactDetails_Info {\n  coStarResearchContact {\n    ...propertyCompanyFields\n    __typename\n  }\n  primaryLeasingCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  leasingCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  subletCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  salesCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  recordedOwner {\n    ...propertyCompanyFields\n    __typename\n  }\n  trueOwner {\n    ...propertyCompanyFields\n    __typename\n  }\n  hotelOperator {\n    ...propertyCompanyFields\n    __typename\n  }\n  assetManager {\n    ...propertyCompanyFields\n    __typename\n  }\n  propertyManager {\n    ...propertyCompanyFields\n    __typename\n  }\n  parentCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  developer {\n    ...propertyCompanyFields\n    __typename\n  }\n  architect {\n    ...propertyCompanyFields\n    __typename\n  }\n  coWorkingCompany {\n    ...propertyCompanyFields\n    __typename\n  }\n  freeHolder {\n    ...propertyCompanyFields\n    __typename\n  }\n  deliveryAddress\n  emailSubject\n  __typename\n}\n\nfragment propertyCompanyFields on PropertyContactDetails_Company {\n  ...companyDetailFields\n  contacts {\n    ...propertyContactFields\n    __typename\n  }\n  __typename\n}\n\nfragment companyDetailFields on PropertyContactDetails_Company {\n  companyId\n  companyKey\n  name\n  address\n  suite\n  website {\n    uri\n    hostName\n    __typename\n  }\n  phoneNumbers\n  logoImage\n  availableInProfessionalDirectory\n  dateAssumedRole\n  bio\n  __typename\n}\n\nfragment propertyContactFields on PropertyContactDetails_Contact {\n  personId\n  personKey\n  title\n  name\n  email\n  phoneNumbers\n  thumbnail\n  availableInProfessionalDirectory\n  withCompanyId\n  withCompanyName\n  withCompanyAddress\n  managerEmailAddress\n  __typename\n}"
+  }
+]

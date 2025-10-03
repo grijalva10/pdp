@@ -1,0 +1,48 @@
+[
+  {
+    "operationName": "ForLease_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query ForLease_Info($propertyId: Int!, $saleDate: String, $compEntityId: Int) {\n  propertyDetail {\n    forLease_Info(\n      propertyId: $propertyId\n      saleDate: $saleDate\n      compEntityId: $compEntityId\n    ) {\n      ...forLeaseICFields\n      __typename\n    }\n    undisclosedAvailability(propertyId: $propertyId) {\n      countryCode\n      postCode\n      postCodeId\n      propertyTypeId\n      propertyType\n      count\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment forLeaseICFields on ForLease_Info {\n  countryCode\n  smallestAvailableArea\n  maxContiguousArea\n  numberOfSpaces\n  vacantArea\n  percentLeased\n  rentRange\n  serviceType\n  isRentRangeEstimated\n  additionalTMIRent\n  serviceCharges\n  taxes\n  spaceUseSummaries {\n    spaceUseLabel\n    availableArea\n    __typename\n  }\n  totalAvailableArea\n  __typename\n}"
+  },
+  {
+    "operationName": "Space_Info",
+    "variables": {
+      "propertyId": 20808117,
+      "detailContext": {
+        "propertyTypeId": 5,
+        "countryCode": "USA",
+        "forSaleId": 5217291,
+        "listingId": 33782369,
+        "latitude": 33.68277,
+        "longitude": -117.62128,
+        "tenXListingId": null,
+        "fundKey": null,
+        "isNoteAuction": false
+      }
+    },
+    "query": "query Space_Info($propertyId: Int!, $detailContext: PropertyDetailContext) {\n  propertyDetail {\n    space_Info(propertyId: $propertyId, detailContext: $detailContext) {\n      ...spaceICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment spaceICFields on Space_Info {\n  allSpaceForLeaseIds\n  totalSpacesCount\n  spaces {\n    floor\n    sfAvailable\n    spaceUse\n    rent\n    serviceType\n    spaceForLeaseId\n    title\n    __typename\n  }\n  __typename\n}"
+  },
+  {
+    "operationName": "PropertyForLeaseHighlights_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query PropertyForLeaseHighlights_Info($propertyId: Int!) {\n  propertyDetail {\n    propertyForLeaseHighlights(propertyId: $propertyId) {\n      header\n      highlights\n      propertyId\n      __typename\n    }\n    __typename\n  }\n}"
+  },
+  {
+    "operationName": "LeaseComps_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query LeaseComps_Info($propertyId: Int!) {\n  propertyDetail {\n    leaseComps_Info(propertyId: $propertyId) {\n      ...leaseCompsICFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment leaseCompsICFields on LeaseComps_Info {\n  totalCount\n  leaseComps {\n    leaseCompId\n    signDate\n    signDateRow\n    floor\n    areaLeased\n    rent\n    serviceType\n    rentType\n    spaceUse\n    leaseType\n    expirationDate\n    tenantName\n    dataSource\n    grossRent\n    additionalTMI\n    __typename\n  }\n  __typename\n}"
+  },
+  {
+    "operationName": "TenantsDetail",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query TenantsDetail($propertyId: Int!) {\n  propertyDetail {\n    tenants_Info(propertyId: $propertyId, maxNumberOfTenants: 0) {\n      ...tenantListICFields\n      __typename\n    }\n    stackingPlan_Info(propertyId: $propertyId) {\n      Items {\n        FloorInfo {\n          FloorName\n          FloorNameId\n          Area\n          __typename\n        }\n        TenantDescription\n        Tenants {\n          TenantId\n          tenantKey\n          TenantName\n          LeaseExpirationDate\n          SpaceOccupied\n          IsMoveOut\n          IsMoveIn\n          DataSource\n          AclId\n          OwnerContactId\n          OwnerContactName\n          LeaseOriginId\n          IsLargestTenant\n          __typename\n        }\n        SpacesInfo {\n          Spaces {\n            SpaceId\n            Suite\n            AvailableArea\n            RentRange\n            SpaceUse\n            FloorNo\n            __typename\n          }\n          AvailableArea\n          RentArea\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment tenantListICFields on Tenants_Info {\n  totalTenants\n  numberOfAnchorTenants\n  headingAreaOccupied\n  tenants {\n    tenantId\n    tenantKey\n    tenantName\n    leaseExpirationDate {\n      display\n      raw\n      __typename\n    }\n    areaOccupied {\n      display\n      fullDisplay\n      raw\n      uom\n      __typename\n    }\n    isAnchor\n    firstOccupancyDate {\n      display\n      raw\n      __typename\n    }\n    industryType\n    storeType\n    numberOfEmployees\n    floorNames {\n      display\n      raw\n      __typename\n    }\n    leaseCompSource\n    moving\n    __typename\n  }\n  __typename\n}"
+  }
+]

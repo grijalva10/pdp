@@ -1,0 +1,38 @@
+[
+  {
+    "operationName": "ForSaleList_Info",
+    "variables": {
+      "propertyId": 20808117,
+      "forSaleKeyId": 0
+    },
+    "query": "query ForSaleList_Info($propertyId: Int!, $forSaleKeyId: Int!) {\n  forSaleDetail {\n    forSaleList_Info(propertyId: $propertyId, forSaleKeyId: $forSaleKeyId) {\n      allCondos\n      allMultifamily\n      allStudent\n      allLand\n      allHospitality\n      showGBA\n      showAddress\n      header\n      headerRow {\n        floor\n        unit\n        address\n        condoType\n        saleType\n        gba\n        size\n        price\n        unitsOrRooms\n        pricePerItem\n        listingCompany\n        beds\n        landPricePrimary\n        landPriceSecondary\n        landAreaPrimary\n        landAreaSecondary\n        __typename\n      }\n      items {\n        forSaleKeyId\n        floor\n        floorRaw\n        unit\n        address\n        addressRaw\n        condoType\n        saleType\n        gba\n        gbaRaw\n        size\n        sizeRaw\n        price\n        priceRaw\n        unitsOrRooms\n        unitsOrRoomsRaw\n        pricePerItem\n        pricePerItemRaw\n        listingCompany\n        beds\n        bedsRaw\n        landPricePrimary\n        landPricePrimaryRaw\n        landPriceSecondary\n        landPriceSecondaryRaw\n        landAreaPrimary\n        landAreaPrimaryRaw\n        landAreaSecondary\n        landAreaSecondaryRaw\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}"
+  },
+  {
+    "operationName": "PriorSales_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query PriorSales_Info($propertyId: Int!, $compId: Int) {\n  saleCompsDetail {\n    priorSales_Info(propertyId: $propertyId, compId: $compId) {\n      noPriorSales\n      noPriorSalesLabel\n      hasCapRate\n      allHospitality\n      allMultifamily\n      allLand\n      allStudent\n      nonArmsLengthLabel\n      compKeysIds\n      compIds\n      compEntityIds\n      hasNonArmsLength\n      header\n      headerRow {\n        saleDate\n        saleType\n        size\n        unitsOrRooms\n        price\n        pricePerItem\n        capRate\n        buyer\n        seller\n        landPricePrimary\n        landPriceSecondary\n        __typename\n      }\n      items {\n        compKeyId\n        saleDate\n        saleDateRaw\n        saleType\n        size\n        sizeRaw\n        unitsOrRooms\n        unitsOrRoomsRaw\n        price\n        priceRaw\n        pricePerItem\n        pricePerItemRaw\n        priceSF\n        priceSFRaw\n        capRate\n        capRateRaw\n        buyer\n        seller\n        priceAC\n        priceACRaw\n        landAC\n        landACRaw\n        landSF\n        landSFRaw\n        landPricePrimary\n        landPricePrimaryRaw\n        landPriceSecondary\n        landPriceSecondaryRaw\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}"
+  },
+  {
+    "operationName": "NearbySaleComparables_Info",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query NearbySaleComparables_Info($propertyId: Int!) {\n  saleCompsDetail {\n    nearbySaleComparables_Info(propertyId: $propertyId) {\n      header\n      noSaleComparables\n      noSaleComparablesLabel\n      headerRow {\n        address\n        name\n        rating\n        year\n        type\n        size\n        unitsOrRooms\n        beds\n        distance\n        saleDate\n        salePrice\n        pricePerItem\n        landPricePrimary\n        landPriceSecondary\n        landAreaPrimary\n        landAreaSecondary\n        capRate\n        percentLeased\n        submarket\n        university\n        itemClass\n        brand\n        __typename\n      }\n      items {\n        compKeyId\n        address\n        addressRaw\n        name\n        rating\n        year\n        yearRaw\n        type\n        size\n        sizeRaw\n        unitsOrRooms\n        unitsOrRoomsRaw\n        beds\n        bedsRaw\n        distance\n        distanceRaw\n        saleDate\n        saleDateRaw\n        salePrice\n        salePriceRaw\n        pricePerItem\n        pricePerItemRaw\n        capRate\n        capRateRaw\n        percentLeased\n        percentLeasedRaw\n        submarket\n        university\n        landPricePrimary\n        landPricePrimaryRaw\n        landPriceSecondary\n        landPriceSecondaryRaw\n        landAreaPrimary\n        landAreaPrimaryRaw\n        landAreaSecondary\n        landAreaSecondaryRaw\n        itemClass\n        brand\n        __typename\n      }\n      hasCapRate\n      hasName\n      allHospitality\n      compKeysIds\n      compIds\n      compEntityIds\n      criteriaModal {\n        title\n        showCriteriaLinkLabel\n        lineOneInfoText\n        items {\n          propertySize {\n            label\n            value\n            __typename\n          }\n          condoType {\n            label\n            value\n            __typename\n          }\n          buildingStatus {\n            label\n            value\n            __typename\n          }\n          excludeAll {\n            label\n            value\n            __typename\n          }\n          radius {\n            label\n            value\n            __typename\n          }\n          propertyType {\n            label\n            value\n            __typename\n          }\n          stars {\n            label\n            value\n            __typename\n          }\n          saleDate {\n            label\n            value\n            __typename\n          }\n          itemClass {\n            label\n            value\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}"
+  },
+  {
+    "operationName": "LoanICContainerOverview",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query LoanICContainerOverview($propertyId: Int!) {\n  propertyDetail {\n    loanOverview(propertyId: $propertyId) {\n      ...LoanOverviewFields\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment LoanOverviewFields on loanOverview {\n  activeLoans {\n    key\n    propertyLoanId\n    propertyLoanCollateralId\n    originationDate\n    __typename\n  }\n  historyCount\n  notesCount\n  hasRecentCMBSLoan\n  hasRecentNonCMBSLoan\n  hasNonCMBSHistory\n  __typename\n}"
+  },
+  {
+    "operationName": "NonCMBSMostRecentLoans",
+    "variables": {
+      "propertyId": 20808117
+    },
+    "query": "query NonCMBSMostRecentLoans($propertyId: Int!) {\n  propertyDetail {\n    loans(\n      propertyId: $propertyId\n      rl: null\n      onlyNonCMBS: true\n      onlyMostRecents: true\n    ) {\n      ...loanICFields\n      propertyLoanCollateralId\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment loanICFields on Loan {\n  originationBalance\n  originationDate\n  maturityDate\n  loanType\n  term\n  documentNumber\n  multiProperties\n  interestRate\n  rateType\n  propertyLoanId\n  updatedDate\n  spread\n  index\n  __typename\n}"
+  }
+]

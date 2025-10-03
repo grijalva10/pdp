@@ -1,0 +1,398 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "2164d173-3b8a-4005-99d2-56047ded3e21",
+      "name": "Daily 9 AM (Mon-Fri)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1408,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "worksheet",
+        "operation": "readRows",
+        "workbook": {
+          "__rl": true,
+          "value": "01VDEPLZ67C3H3FZQJOBB2TYLJ6KQN324T",
+          "mode": "list",
+          "cachedResultName": "CRE_Campaign_Contacts - TEST!!",
+          "cachedResultUrl": "https://leeassoccre-my.sharepoint.com/personal/jgrijalva_lee-associates_com/_layouts/15/Doc.aspx?sourcedoc=%7BB2CF16DF-09E6-4370-A9E1-69F2A0DDEB93%7D&file=CRE_Campaign_Contacts%20-%20TEST!!.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1"
+        },
+        "worksheet": {
+          "__rl": true,
+          "value": "{00000000-0001-0000-0000-000000000000}",
+          "mode": "list",
+          "cachedResultName": "Contacts",
+          "cachedResultUrl": "https://leeassoccre-my.sharepoint.com/personal/jgrijalva_lee-associates_com/_layouts/15/Doc.aspx?sourcedoc=%7B3E4EDBE3-CAEF-4BE7-81A0-1569239C73E2%7D&file=CRE_Campaign_Contacts.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&activeCell=Contacts!A1"
+        },
+        "options": {}
+      },
+      "id": "f03479b4-2790-4ca6-b216-84dd6eca1881",
+      "name": "Read Contacts from Excel",
+      "type": "n8n-nodes-base.microsoftExcel",
+      "typeVersion": 2,
+      "position": [
+        -1184,
+        -96
+      ],
+      "credentials": {
+        "microsoftExcelOAuth2Api": {
+          "id": "tNBCSkjOGbU3CDNd",
+          "name": "Microsoft Excel account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": " // Calculate campaign day and determine emails to send\n  const campaignStart = new Date('2025-09-18'); // SET YOUR CAMPAIGN START DATE\n  const today = new Date();\n  const campaignDay = Math.floor((today.getTime() - campaignStart.getTime()) / (1000 * 60 * 60 * 24)) + 1;\n  const allContacts = $input.all().map(item => item.json);\n  const emailsToSend = [];\n\n  for (const contact of allContacts) {\n    // Skip if no email\n    if (!contact.email || contact.email === '') continue;\n\n    // Email 1: Send to today's batch if not sent\n    if (Number(contact.batch_number) === campaignDay &&\n        String(contact.email1_sent).toLowerCase() !== 'true') {\n      emailsToSend.push({\n        ...contact,\n        email_type: 'EMAIL_1',\n        subject: 'Institutional Buyer Seeking Off-Market CA Commercial Properties',\n        body: `Dear ${contact.first_name || 'Property Owner'},<br><br>\n\n  I represent an institutional buyer with significant capital actively acquiring commercial properties throughout California. As a\n   principal broker with Lee & Associates, I'm reaching out regarding potential off-market opportunities.<br><br>\n\n  <strong>Your Property:</strong><br>\n  &bull; ${contact.property_address}<br>\n  &bull; Type: ${contact.property_type}<br>\n  &bull; Building Size: ${contact.building_size_sqft} sq ft<br>\n  &bull; Lot Size: ${contact.lot_size_acres} acres<br><br>\n\n  <strong>Our buyer profile:</strong><br>\n  &bull; All-cash transactions with expedited closing capability<br>\n  &bull; No financing contingencies or lengthy approval processes<br>\n  &bull; Sale-leaseback options available for owners seeking operational continuity<br>\n  &bull; 30-45 day closing timeline for qualified properties<br><br>\n\n  We're specifically targeting well-positioned commercial assets where owners value speed, certainty, and flexibility. The\n  sale-leaseback option allows you to unlock your property's equity while maintaining operational control through a long-term\n  lease arrangement.<br><br>\n\n  Given current market conditions and our buyer's aggressive acquisition timeline, I'd welcome a brief conversation to discuss\n  your property and explore if this opportunity aligns with your objectives.<br><br>\n\n  Would you be available for a 15-minute call this week?<br><br>\n\n  Best regards,<br><br>\n\n  Jeff Grijalva<br>\n  Lee & Associates | Newport Beach, CA<br>\n  (949) 939-2654<br>\n  jgrijalva@lee-associates.com`\n      });\n    }\n\n    // Email 2: Send if 7+ days since Email 1 (independent check)\n    if (String(contact.email1_sent).toLowerCase() === 'true' &&\n        String(contact.email2_sent).toLowerCase() !== 'true' &&\n        contact.email1_sent_date) {\n      const daysSinceEmail1 = Math.floor((today.getTime() - new Date(contact.email1_sent_date).getTime()) / (1000 * 60 * 60 *\n  24));\n      if (daysSinceEmail1 >= 7) {\n        emailsToSend.push({\n          ...contact,\n          email_type: 'EMAIL_2',\n          subject: 'CA Commercial Market Update + Previous Inquiry',\n          body: `Dear ${contact.first_name || 'Property Owner'},<br><br>\n\n  Following up on my message regarding our institutional buyer's interest in California commercial properties.<br><br>\n\n  Recent market activity shows institutional buyers are increasingly focused on off-market opportunities due to competitive\n  on-market conditions. Our buyer has successfully closed three transactions in the past 60 days, demonstrating their capability\n  and commitment.<br><br>\n\n  <strong>Your Property Reminder:</strong><br>\n  &bull; ${contact.property_address}<br>\n  &bull; ${contact.property_type} - ${contact.building_size_sqft} sq ft<br><br>\n\n  The sale-leaseback option continues gaining traction among sophisticated property owners seeking to optimize their capital\n  allocation while maintaining operational flexibility.<br><br>\n\n  If you'd like to understand how your property might fit our buyer's criteria, I'm available for a brief conversation at your\n  convenience.<br><br>\n\n  Best regards,<br><br>\n\n  Jeff Grijalva<br>\n  Lee & Associates | Newport Beach, CA<br>\n  (949) 939-2654<br>\n  jgrijalva@lee-associates.com`\n        });\n      }\n    }\n\n    // Email 3: Send if 7+ days since Email 2 (independent check)\n    if (String(contact.email2_sent).toLowerCase() === 'true' &&\n        String(contact.email3_sent).toLowerCase() !== 'true' &&\n        contact.email2_sent_date) {\n      const daysSinceEmail2 = Math.floor((today.getTime() - new Date(contact.email2_sent_date).getTime()) / (1000 * 60 * 60 *\n  24));\n      if (daysSinceEmail2 >= 7) {\n        emailsToSend.push({\n          ...contact,\n          email_type: 'EMAIL_3',\n          subject: 'Final Outreach - Institutional Buyer Opportunity',\n          body: `Dear ${contact.first_name || 'Property Owner'},<br><br>\n\n  This will be my final outreach regarding our institutional buyer's interest in acquiring California commercial\n  properties.<br><br>\n\n  Our buyer is finalizing their Q4 acquisition targets and moving quickly on qualified opportunities. The combination of all-cash\n  capability, flexible structuring (including sale-leaseback options), and expedited timelines creates a unique window for\n  property owners.<br><br>\n\n  <strong>Your Property:</strong><br>\n  &bull; ${contact.property_address}<br>\n  &bull; ${contact.property_type} - ${contact.building_size_sqft} sq ft<br><br>\n\n  If you'd like to explore this opportunity confidentially, I'm available through the end of this week for a brief\n  discussion.<br><br>\n\n  Otherwise, I'll respect your decision and remove you from this specific inquiry.<br><br>\n\n  Thank you for your time and consideration.<br><br>\n\n  Jeff Grijalva<br>\n  Lee & Associates | Newport Beach, CA<br>\n  (949) 939-2654<br>\n  jgrijalva@lee-associates.com`\n        });\n      }\n    }\n  }\n\n  return [{\n    json: {\n      emails_to_send: emailsToSend,\n      total_emails: emailsToSend.length,\n      campaign_day: campaignDay,\n      summary: `Day ${campaignDay}: ${emailsToSend.length} emails to send`\n    }\n  }];"
+      },
+      "id": "df22313d-93fd-4677-bc09-fabf5cc0cb94",
+      "name": "Determine Today's Emails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [
+        -960,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{$json.total_emails}}",
+              "operation": "larger"
+            }
+          ]
+        }
+      },
+      "id": "0e596e0d-f064-474f-baff-8887950b5341",
+      "name": "Has Emails to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -736,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "emails_to_send",
+        "options": {}
+      },
+      "id": "2cf57fee-9d17-4777-b82b-2336d38dd1b6",
+      "name": "Split Into Individual Emails",
+      "type": "n8n-nodes-base.itemLists",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        -208
+      ]
+    },
+    {
+      "parameters": {
+        "unit": "seconds"
+      },
+      "id": "714695f8-9a52-4729-9957-e6daf13200d6",
+      "name": "Wait 2-5 Minutes",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [
+        -304,
+        -208
+      ],
+      "webhookId": "8f611462-7678-417f-b08f-cc2b73140513"
+    },
+    {
+      "parameters": {
+        "subject": "={{$json.subject}}",
+        "bodyContent": "={{ $json.body }}",
+        "toRecipients": "={{$json.email}}",
+        "additionalFields": {}
+      },
+      "id": "c14ce02d-9230-4827-b14a-b9e045ca948d",
+      "name": "Send Email via Outlook",
+      "type": "n8n-nodes-base.microsoftOutlook",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -208
+      ],
+      "credentials": {
+        "microsoftOutlookOAuth2Api": {
+          "id": "jSTOrlSrCdXPBcXD",
+          "name": "Microsoft Outlook account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Get the original contact data from the Split node\nconst originalContact = $node[\"Split Into Individual Emails\"].json;\nconst emailType = originalContact.email_type;\nconst sentAt = new Date().toISOString();\n\n// Create update object with all possible fields using original data\nconst updateData = {\n  email: originalContact.email,\n  email_type_sent: emailType,\n  sent_timestamp: sentAt,\n  contact_name: `${originalContact.first_name || ''} ${originalContact.last_name || ''}`.trim() || 'Unknown Contact',\n  property_address: originalContact.property_address || 'Unknown Property',\n  email1_sent: false,\n  email1_sent_date: '',\n  email2_sent: false,\n  email2_sent_date: '',\n  email3_sent: false,\n  email3_sent_date: ''\n};\n\n// Update based on email type\nif (emailType === 'EMAIL_1') {\n  updateData.email1_sent = true;\n  updateData.email1_sent_date = sentAt;\n} else if (emailType === 'EMAIL_2') {\n  updateData.email2_sent = true;\n  updateData.email2_sent_date = sentAt;\n} else if (emailType === 'EMAIL_3') {\n  updateData.email3_sent = true;\n  updateData.email3_sent_date = sentAt;\n}\n\nreturn [{ json: updateData }];"
+      },
+      "id": "e59f8aa3-8bfc-44d4-8022-70a87592c1a0",
+      "name": "Prepare Excel Update",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [
+        144,
+        -208
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "worksheet",
+        "workbook": {
+          "__rl": true,
+          "value": "01VDEPLZ67C3H3FZQJOBB2TYLJ6KQN324T",
+          "mode": "list",
+          "cachedResultName": "CRE_Campaign_Contacts - TEST!!",
+          "cachedResultUrl": "https://leeassoccre-my.sharepoint.com/personal/jgrijalva_lee-associates_com/_layouts/15/Doc.aspx?sourcedoc=%7BB2CF16DF-09E6-4370-A9E1-69F2A0DDEB93%7D&file=CRE_Campaign_Contacts%20-%20TEST!!.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1"
+        },
+        "filters": {}
+      },
+      "id": "01749dfa-72cd-41a0-a914-6270c5fe743c",
+      "name": "Update Excel Progress",
+      "type": "n8n-nodes-base.microsoftExcel",
+      "typeVersion": 2,
+      "position": [
+        368,
+        -208
+      ],
+      "credentials": {
+        "microsoftExcelOAuth2Api": {
+          "id": "tNBCSkjOGbU3CDNd",
+          "name": "Microsoft Excel account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "SUCCESS"
+            },
+            {
+              "name": "email_sent",
+              "value": "={{$json.email_type_sent}}"
+            },
+            {
+              "name": "sent_to",
+              "value": "={{$json.contact_name}}"
+            },
+            {
+              "name": "sent_at",
+              "value": "={{$json.sent_timestamp}}"
+            },
+            {
+              "name": "property",
+              "value": "={{$json.property_address}}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "52009d3e-7add-4e8c-9aec-07e389ba29d6",
+      "name": "Log Success",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        592,
+        -208
+      ]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "NO_EMAILS"
+            },
+            {
+              "name": "campaign_day",
+              "value": "={{$json.campaign_day}}"
+            },
+            {
+              "name": "message",
+              "value": "={{$json.summary}}"
+            },
+            {
+              "name": "timestamp",
+              "value": "={{new Date().toISOString()}}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "577672d5-3fe4-4633-94e0-7a05547b788c",
+      "name": "Log No Emails Today",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        -528,
+        0
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Daily 9 AM (Mon-Fri)": {
+      "main": [
+        [
+          {
+            "node": "Read Contacts from Excel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Contacts from Excel": {
+      "main": [
+        [
+          {
+            "node": "Determine Today's Emails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Determine Today's Emails": {
+      "main": [
+        [
+          {
+            "node": "Has Emails to Send?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Emails to Send?": {
+      "main": [
+        [
+          {
+            "node": "Split Into Individual Emails",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log No Emails Today",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Into Individual Emails": {
+      "main": [
+        [
+          {
+            "node": "Wait 2-5 Minutes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 2-5 Minutes": {
+      "main": [
+        [
+          {
+            "node": "Send Email via Outlook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email via Outlook": {
+      "main": [
+        [
+          {
+            "node": "Prepare Excel Update",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Excel Update": {
+      "main": [
+        [
+          {
+            "node": "Update Excel Progress",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Excel Progress": {
+      "main": [
+        [
+          {
+            "node": "Log Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "873ae167-89eb-482a-ab12-a42c9707186c",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "8eb9f738c14c3c21194f7b4d2972da76bc33adc9a7720a0aff76746906973629"
+  },
+  "id": "ZHkn0HMIkN7T23K9",
+  "tags": [
+    {
+      "name": "Commercial Real Estate",
+      "id": "bkwFNUTHxCphTxYK",
+      "createdAt": "2025-09-18T18:23:24.554Z",
+      "updatedAt": "2025-09-18T18:23:24.554Z"
+    },
+    {
+      "name": "Automated Campaign",
+      "id": "AIJVJsMNGH61rOW7",
+      "createdAt": "2025-09-18T18:23:24.521Z",
+      "updatedAt": "2025-09-18T18:23:24.521Z"
+    },
+    {
+      "name": "Production",
+      "id": "QJo07aqcSgMNa7AY",
+      "createdAt": "2025-09-18T18:42:47.919Z",
+      "updatedAt": "2025-09-18T18:42:47.919Z"
+    },
+    {
+      "name": "Excel Integration",
+      "id": "BSImK57eqRGQ0IUD",
+      "createdAt": "2025-09-18T18:42:47.947Z",
+      "updatedAt": "2025-09-18T18:42:47.947Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "name": "Simple CRE Email Campaign",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "cronExpression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily 9 AM (Mon-Fri)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Your CSV Data - Replace with content from n8n_code_node_content.js\nconst csvData = `property_address,property_type,building_size_sqft,lot_size_acres,company_name,first_name,last_name,full_name,phone_number,email,batch_number,batch_day,email1_sent,email1_sent_date,email2_sent,email2_sent_date,email3_sent,email3_sent_date,responded,response_date\n\"2151 Michelson Dr - 2151 Michelson, Irvine, CA 92612\",Office,105505,5,Simplex Realty Service Inc,Roger,Doebke,Roger Doebke,(949) 833-8455 (p),rogerdoebke@simplexrealty.com,1,1,false,,false,,false,,false,\n\"5650 El Camino Real - Carlsbad Gateway Center, Carlsbad, CA 92008\",Office,50071,13,Judson Cornish,Judson,Cornish,Judson Cornish,(858) 454-7167 (p),judc@me.com,1,1,false,,false,,false,,false,`;\n\n// Calculate campaign day\nconst campaignStart = new Date('2025-09-18'); // Set your start date here\nconst today = new Date();\nconst daysSinceStart = Math.floor((today - campaignStart) / (1000 * 60 * 60 * 24)) + 1;\n\n// Parse CSV\nconst lines = csvData.trim().split('\\n');\nconst headers = lines[0].split(',').map(h => h.trim().replace(/\"/g, ''));\nconst allContacts = [];\n\nfor (let i = 1; i < lines.length; i++) {\n  const line = lines[i];\n  if (!line.trim()) continue;\n  \n  const values = [];\n  let currentValue = '';\n  let inQuotes = false;\n  \n  for (let j = 0; j < line.length; j++) {\n    const char = line[j];\n    if (char === '\"') {\n      inQuotes = !inQuotes;\n    } else if (char === ',' && !inQuotes) {\n      values.push(currentValue.trim());\n      currentValue = '';\n    } else {\n      currentValue += char;\n    }\n  }\n  values.push(currentValue.trim());\n  \n  const contact = {};\n  headers.forEach((header, index) => {\n    let value = values[index] || '';\n    value = value.replace(/^\"|\"$/g, '').trim();\n    if (value.toLowerCase() === 'false') value = false;\n    if (value.toLowerCase() === 'true') value = true;\n    contact[header] = value;\n  });\n  \n  allContacts.push(contact);\n}\n\n// Determine which emails to send today\nconst emailsToSend = [];\n\nfor (const contact of allContacts) {\n  // Email 1: Send to today's batch if not sent\n  if (contact.batch_number === daysSinceStart && !contact.email1_sent) {\n    emailsToSend.push({\n      ...contact,\n      email_type: 'EMAIL_1',\n      subject: 'Institutional Buyer Seeking Off-Market CA Commercial Properties',\n      email_body: `Dear ${contact.first_name || 'Property Owner'},\\n\\nI represent an institutional buyer with significant capital actively acquiring commercial properties throughout California. As a principal broker with Lee & Associates, I'm reaching out regarding potential off-market opportunities.\\n\\n**Your Property:**\\n• ${contact.property_address}\\n• Type: ${contact.property_type}\\n• Building Size: ${contact.building_size_sqft} sq ft\\n• Lot Size: ${contact.lot_size_acres} acres\\n\\n**Our buyer profile:**\\n• All-cash transactions with expedited closing capability\\n• No financing contingencies or lengthy approval processes\\n• Sale-leaseback options available for owners seeking operational continuity\\n• 30-45 day closing timeline for qualified properties\\n\\nWe're specifically targeting well-positioned commercial assets where owners value speed, certainty, and flexibility. The sale-leaseback option allows you to unlock your property's equity while maintaining operational control through a long-term lease arrangement.\\n\\nGiven current market conditions and our buyer's aggressive acquisition timeline, I'd welcome a brief conversation to discuss your property and explore if this opportunity aligns with your objectives.\\n\\nWould you be available for a 15-minute call this week?\\n\\nBest regards,\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*Lee & Associates - North America's largest broker-owned commercial real estate firm*\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*`\n    });\n  }\n  \n  // Email 2: Send if 7+ days since Email 1\n  if (contact.email1_sent && !contact.email2_sent && contact.email1_sent_date) {\n    const daysSinceEmail1 = Math.floor((today - new Date(contact.email1_sent_date)) / (1000 * 60 * 60 * 24));\n    if (daysSinceEmail1 >= 7) {\n      emailsToSend.push({\n        ...contact,\n        email_type: 'EMAIL_2',\n        subject: 'CA Commercial Market Update + Previous Inquiry',\n        email_body: `Dear ${contact.first_name || 'Property Owner'},\\n\\nFollowing up on my message regarding our institutional buyer's interest in California commercial properties.\\n\\nRecent market activity shows institutional buyers are increasingly focused on off-market opportunities due to competitive on-market conditions. Our buyer has successfully closed three transactions in the past 60 days, demonstrating their capability and commitment.\\n\\n**Your Property Reminder:**\\n• ${contact.property_address}\\n• ${contact.property_type} - ${contact.building_size_sqft} sq ft\\n\\nThe sale-leaseback option continues gaining traction among sophisticated property owners seeking to optimize their capital allocation while maintaining operational flexibility.\\n\\nIf you'd like to understand how your property might fit our buyer's criteria, I'm available for a brief conversation at your convenience.\\n\\nBest regards,\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*`\n      });\n    }\n  }\n  \n  // Email 3: Send if 7+ days since Email 2\n  if (contact.email2_sent && !contact.email3_sent && contact.email2_sent_date) {\n    const daysSinceEmail2 = Math.floor((today - new Date(contact.email2_sent_date)) / (1000 * 60 * 60 * 24));\n    if (daysSinceEmail2 >= 7) {\n      emailsToSend.push({\n        ...contact,\n        email_type: 'EMAIL_3',\n        subject: 'Final Outreach - Institutional Buyer Opportunity',\n        email_body: `Dear ${contact.first_name || 'Property Owner'},\\n\\nThis will be my final outreach regarding our institutional buyer's interest in acquiring California commercial properties.\\n\\nOur buyer is finalizing their Q4 acquisition targets and moving quickly on qualified opportunities. The combination of all-cash capability, flexible structuring (including sale-leaseback options), and expedited timelines creates a unique window for property owners.\\n\\n**Your Property:**\\n• ${contact.property_address}\\n• ${contact.property_type} - ${contact.building_size_sqft} sq ft\\n\\nIf you'd like to explore this opportunity confidentially, I'm available through the end of this week for a brief discussion.\\n\\nOtherwise, I'll respect your decision and remove you from this specific inquiry.\\n\\nThank you for your time and consideration.\\n\\nJeff Grijalva\\nLee & Associates | Newport Beach, CA\\n(949) 939-2654\\njgrijalva@lee-associates.com\\n\\n*This communication is intended for the named recipient only and may contain confidential and proprietary information. Any unauthorized review, use, disclosure or distribution is prohibited. Lee & Associates Commercial Real Estate Services, LLC. Licensed Real Estate Broker. Equal Housing Opportunity.*`\n      });\n    }\n  }\n}\n\n// Return emails to send\nreturn emailsToSend.map(email => ({ json: email }));"
+      },
+      "id": "load-and-filter",
+      "name": "Load Contacts & Determine Emails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{$json.email}}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "id": "check-has-emails",
+      "name": "Has Emails to Send?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "amount": "={{Math.floor(Math.random() * 180) + 120}}",
+        "unit": "seconds"
+      },
+      "id": "rate-limit",
+      "name": "Wait 2-5 Minutes",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "subject": "={{$json.subject}}",
+        "message": "={{$json.email_body.replace(/\\\\n/g, '\\n')}}",
+        "additionalFields": {
+          "recipients": "={{$json.email}}",
+          "senderName": "Jeff Grijalva"
+        }
+      },
+      "id": "send-email",
+      "name": "Send Email",
+      "type": "n8n-nodes-base.microsoftOutlook",
+      "typeVersion": 1,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "SENT"
+            },
+            {
+              "name": "email_type",
+              "value": "={{$json.email_type}}"
+            },
+            {
+              "name": "sent_to",
+              "value": "={{$json.email}}"
+            },
+            {
+              "name": "sent_at",
+              "value": "={{new Date().toISOString()}}"
+            }
+          ]
+        }
+      },
+      "id": "log-send",
+      "name": "Log Email Sent",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [1340, 300]
+    }
+  ],
+  "connections": {
+    "Daily 9 AM (Mon-Fri)": {
+      "main": [
+        [
+          {
+            "node": "Load Contacts & Determine Emails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Contacts & Determine Emails": {
+      "main": [
+        [
+          {
+            "node": "Has Emails to Send?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Emails to Send?": {
+      "main": [
+        [
+          {
+            "node": "Wait 2-5 Minutes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 2-5 Minutes": {
+      "main": [
+        [
+          {
+          "node": "Send Email",
+          "type": "main",
+          "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email": {
+      "main": [
+        [
+          {
+            "node": "Log Email Sent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "createdAt": "2025-09-18T00:00:00.000Z",
+  "id": "simple-cre-campaign",
+  "settings": {},
+  "staticData": null,
+  "tags": [],
+  "triggerCount": 0,
+  "updatedAt": "2025-09-18T00:00:00.000Z",
+  "versionId": "1"
+}

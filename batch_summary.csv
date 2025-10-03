@@ -1,0 +1,43 @@
+batch_number,contact_count,send_date
+1,64,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"
+2,44,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"
+3,46,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"
+4,41,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"
+5,38,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"
+6,11,"Day 0    1
+1    2
+2    3
+3    4
+4    5
+5    6
+Name: batch_number, dtype: int64"

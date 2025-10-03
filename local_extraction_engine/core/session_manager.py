@@ -171,18 +171,31 @@ class CoStarSessionManager:
         try:
             cookies = await self.browser.get_cookies()
             
-            # Convert Cookie objects to serializable format
+            # Handle cookies as dictionaries (PyDoll returns dict objects)
             cookie_list = []
             for cookie in cookies:
-                cookie_dict = {
-                    'name': cookie.name,
-                    'value': cookie.value,
-                    'domain': cookie.domain,
-                    'path': cookie.path,
-                    'secure': getattr(cookie, 'secure', False),
-                    'httpOnly': getattr(cookie, 'httpOnly', False),
-                    'expires': getattr(cookie, 'expires', None)
-                }
+                # Cookie is already a dictionary from PyDoll
+                if isinstance(cookie, dict):
+                    cookie_dict = {
+                        'name': cookie.get('name'),
+                        'value': cookie.get('value'),
+                        'domain': cookie.get('domain'),
+                        'path': cookie.get('path', '/'),
+                        'secure': cookie.get('secure', False),
+                        'httpOnly': cookie.get('httpOnly', False),
+                        'expires': cookie.get('expires', None)
+                    }
+                else:
+                    # Fallback for object format (if ever needed)
+                    cookie_dict = {
+                        'name': getattr(cookie, 'name', None),
+                        'value': getattr(cookie, 'value', None),
+                        'domain': getattr(cookie, 'domain', None),
+                        'path': getattr(cookie, 'path', '/'),
+                        'secure': getattr(cookie, 'secure', False),
+                        'httpOnly': getattr(cookie, 'httpOnly', False),
+                        'expires': getattr(cookie, 'expires', None)
+                    }
                 cookie_list.append(cookie_dict)
             
             cookie_data = {
